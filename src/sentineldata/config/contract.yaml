@@ -1,0 +1,59 @@
+# Data contract for the dataset. Detection code reads this file; nothing about taxis is
+# hard-coded in the check engine, so a new dataset starts with a new contract.
+dataset: yellow_trips
+event_time: tpep_pickup_datetime
+windows_per_day: 4            # one micro-batch covers six hours
+freshness_sla_minutes: 60     # a batch may land this long after its window closes
+
+columns:
+  VendorID:              {type: int,       nullable: true}
+  tpep_pickup_datetime:  {type: timestamp, nullable: false}
+  tpep_dropoff_datetime: {type: timestamp, nullable: false}
+  passenger_count:       {type: int,       nullable: true}
+  trip_distance:         {type: float,     nullable: false}
+  RatecodeID:            {type: int,       nullable: true}
+  store_and_fwd_flag:    {type: string,    nullable: true}
+  PULocationID:          {type: int,       nullable: false}
+  DOLocationID:          {type: int,       nullable: false}
+  payment_type:          {type: int,       nullable: true}
+  fare_amount:           {type: float,     nullable: false}
+  extra:                 {type: float,     nullable: false}
+  mta_tax:               {type: float,     nullable: false}
+  tip_amount:            {type: float,     nullable: false}
+  tolls_amount:          {type: float,     nullable: false}
+  improvement_surcharge: {type: float,     nullable: false}
+  total_amount:          {type: float,     nullable: false}
+  congestion_surcharge:  {type: float,     nullable: true}
+
+# Row rules. A failing row is set aside when `reject` is true. The whole batch is blocked
+# when the failing share goes above `max_fail_rate`.
+rules:
+  - {name: pickup_inside_window,  kind: in_window, column: tpep_pickup_datetime, reject: true, max_fail_rate: 0.01}
+  # Vendor-less records carry a source defect (see docs/FINDINGS.md). January batches reach 1.6%.
+  - {name: dropoff_after_pickup,  kind: not_before, column: tpep_dropoff_datetime, other: tpep_pickup_datetime, reject: true, max_fail_rate: 0.025}
+  - {name: distance_in_range,     kind: range, column: trip_distance, min: 0, max: 200, reject: true, max_fail_rate: 0.01}
+  - {name: fare_in_range,         kind: range, column: fare_amount, min: -1000, max: 1000, reject: true, max_fail_rate: 0.01}
+  - {name: pickup_zone_known,     kind: range, column: PULocationID, min: 1, max: 265, reject: true, max_fail_rate: 0.01}
+  - {name: dropoff_zone_known,    kind: range, column: DOLocationID, min: 1, max: 265, reject: true, max_fail_rate: 0.01}
+  # The congestion surcharge is booked inconsistently by vendors, hence the tolerance.
+  - {name: total_matches_parts,   kind: sum_matches, column: total_amount, tolerance: 8.0, reject: false, max_fail_rate: 0.02,
+     parts: [fare_amount, extra, mta_tax, tip_amount, tolls_amount, improvement_surcharge]}
+
+max_duplicate_row_rate: 0.01
+max_tail_gap_minutes: 15      # trips begin until the last minute of every healthy window
+
+# Columns watched by the statistical layer. `on_drift: warn` publishes the batch and opens a
+# warning: a change in where people travel is news, not corruption. Money columns can block.
+monitored:
+  fare_amount:     {kind: numeric,     on_drift: block}
+  total_amount:    {kind: numeric,     on_drift: block}
+  tip_amount:      {kind: numeric,     on_drift: warn}
+  trip_distance:   {kind: numeric,     on_drift: warn}
+  duration_min:    {kind: numeric,     on_drift: warn}
+  passenger_count: {kind: categorical, on_drift: warn}
+  payment_type:    {kind: categorical, on_drift: warn}
+  PULocationID:    {kind: categorical, on_drift: warn}
+  DOLocationID:    {kind: categorical, on_drift: warn}
+  window_position: {kind: categorical, on_drift: warn}   # which twelfth of the window the trip began in
+
+money_columns: [fare_amount, extra, mta_tax, tip_amount, tolls_amount, improvement_surcharge, total_amount, congestion_surcharge]

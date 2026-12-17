@@ -1,0 +1,765 @@
+batch,scenario,setting,cause,checks,rules,rules+statistics,rules+statistics+model,truth
+2021-02-01-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-01-w1,clean,,demand_change,distribution_shift:tip_amount distribution_shift:window_position unusual_rows:fare_amount volume_change,PUBLISH,QUARANTINE,QUARANTINE,
+2021-02-01-w2,clean,,missing_values,distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:tip_amount dropoff_after_pickup:tpep_dropoff_datetime null_rate_change:RatecodeID null_rate_change:VendorID null_rate_change:passenger_count null_rate_change:payment_type null_rate_change:store_and_fwd_flag unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,
+2021-02-01-w3,clean,,missing_values,distribution_shift:PULocationID distribution_shift:payment_type distribution_shift:tip_amount null_rate_change:RatecodeID null_rate_change:VendorID null_rate_change:passenger_count null_rate_change:payment_type null_rate_change:store_and_fwd_flag unusual_rows:fare_amount volume_change,PUBLISH,QUARANTINE,QUARANTINE,
+2021-02-02-w0,clean,,missing_values,distribution_shift:PULocationID distribution_shift:trip_distance dropoff_after_pickup:tpep_dropoff_datetime null_rate_change:RatecodeID null_rate_change:VendorID null_rate_change:passenger_count null_rate_change:payment_type null_rate_change:store_and_fwd_flag unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,
+2021-02-02-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-02-w2,clean,,demand_change,volume_change,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-02-02-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-03-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-03-w1,clean,,input_drift,distribution_shift:duration_min,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-02-03-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-03-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-04-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-04-w1,clean,,input_drift,distribution_shift:duration_min,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-02-04-w2,clean,,input_drift,distribution_shift:duration_min,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-02-04-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-05-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-05-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-05-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-05-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-06-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-06-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-06-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-06-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-07-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-07-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-07-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-07-w3,clean,,input_drift,distribution_shift:window_position,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-02-08-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-08-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-08-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-08-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-09-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-09-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-09-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-09-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-10-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-10-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-10-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-10-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-11-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-11-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-11-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-11-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-12-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-12-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-12-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-12-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-13-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-13-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-13-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-13-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-14-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-14-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-14-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-14-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-15-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-15-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-15-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-15-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-16-w0,clean,,input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-02-16-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-16-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-16-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-17-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-17-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-17-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-17-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-18-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-18-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-18-w2,clean,,demand_change,volume_change,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-02-18-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-19-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-19-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-19-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-19-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-20-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-20-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-20-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-20-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-21-w0,clean,,demand_change,volume_change,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-02-21-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-21-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-21-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-22-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-22-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-22-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-22-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-23-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-23-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-23-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-23-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-24-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-24-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-24-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-24-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-25-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-25-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-25-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-25-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-26-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-26-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-26-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-26-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-27-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-27-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-27-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-27-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-28-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-28-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-28-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-02-28-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-01-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-01-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-01-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-01-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-02-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-02-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-02-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-02-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-03-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-03-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-03-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-03-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-04-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-04-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-04-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-04-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-05-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-05-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-05-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-05-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-06-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-06-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-06-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-06-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-07-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-07-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-07-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-07-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-08-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-08-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-08-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-08-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-09-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-09-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-09-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-09-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-10-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-10-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-10-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-10-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-11-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-11-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-11-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-11-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-12-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-12-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-12-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-12-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-13-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-13-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-13-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-13-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-14-w0,clean,,input_drift,distribution_shift:window_position,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,
+2021-03-14-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-14-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-14-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-15-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-15-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-15-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-15-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-16-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-16-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-16-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-16-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-17-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-17-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-17-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-17-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-18-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-18-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-18-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-18-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-19-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-19-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-19-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-19-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-20-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-20-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-20-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-20-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-21-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-21-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-21-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-21-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-22-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-22-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-22-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-22-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-23-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-23-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-23-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-23-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-24-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-24-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-24-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-24-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-25-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-25-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-25-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-25-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-26-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-26-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-26-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-26-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-27-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-27-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-27-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-27-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-28-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-28-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-28-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-28-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-29-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-29-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-29-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-29-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-30-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-30-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-30-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-30-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-31-w0,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-31-w1,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-31-w2,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-31-w3,clean,,,,PUBLISH,PUBLISH,PUBLISH,
+2021-03-26-w2,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-26-w3,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-27-w3,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-13-w1,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-07-w3,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-18-w2,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-16-w3,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-29-w0,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-13-w2,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-03-w0,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-01-w1,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-03-w1,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-09-w3,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-05-w0,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-21-w0,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-18-w1,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-19-w3,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-30-w0,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-05-w3,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-11-w1,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-11-w2,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-26-w0,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-04-w1,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-20-w2,missing_column,"{""column"": ""total_amount""}",schema_change,missing_column:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-07-w2,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-16-w0,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-18-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-08-w0,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-19-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-04-w1,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-07-w0,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-25-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-16-w2,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-02-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-08-w1,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-13-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-11-w2,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-13-w2,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-01-w0,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-13-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-26-w1,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-18-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-06-w2,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-22-w2,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-15-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-24-w3,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-24-w0,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-26-w1,missing_column,"{""column"": ""PULocationID""}",schema_change,missing_column:PULocationID,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-17-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-08-w0,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-15-w0,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-16-w2,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-02-w2,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-01-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-03-w0,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-08-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-14-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-07-w2,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-31-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-30-w3,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-03-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-19-w0,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-09-w2,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-18-w3,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-01-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-02-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-07-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-21-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-15-w2,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-13-w1,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-27-w0,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-02-11-w3,type_changed,"{""column"": ""fare_amount""}",schema_change,type_changed:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,schema_change
+2021-03-26-w0,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-24-w3,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-16-w3,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-26-w2,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-28-w1,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-10-w0,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-14-w3,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-24-w2,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-17-w1,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-25-w2,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-17-w2,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-04-w1,null_burst,"{""share"": 0.05}",missing_values,distribution_shift:duration_min nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-18-w2,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-05-w3,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-06-w1,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-12-w0,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-10-w1,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-01-w3,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-17-w2,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-15-w0,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-30-w2,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-09-w3,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-13-w1,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-30-w3,null_burst,"{""share"": 0.05}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-26-w1,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-22-w2,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-18-w0,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-28-w3,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-12-w1,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-13-w1,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-28-w1,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-09-w2,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-12-w1,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-26-w3,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-17-w1,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-03-w1,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-19-w0,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-07-w3,null_burst,"{""share"": 0.3}",missing_values,distribution_shift:window_position nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-23-w0,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-01-w2,null_burst,"{""share"": 0.3}",missing_values,distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:tip_amount dropoff_after_pickup:tpep_dropoff_datetime null_rate_change:RatecodeID null_rate_change:VendorID null_rate_change:passenger_count null_rate_change:payment_type null_rate_change:store_and_fwd_flag nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-01-w3,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-08-w3,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-19-w3,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-23-w2,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-30-w2,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-08-w0,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-05-w3,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-03-05-w1,null_burst,"{""share"": 0.3}",missing_values,nulls_in_required_column:PULocationID nulls_in_required_column:fare_amount total_matches_parts:total_amount,QUARANTINE,QUARANTINE,QUARANTINE,missing_values
+2021-02-06-w3,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-28-w2,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-21-w3,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-03-10-w1,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-07-w0,optional_null_burst,"{""share"": 0.1}",,,PUBLISH,PUBLISH,PUBLISH,missing_values
+2021-03-19-w0,optional_null_burst,"{""share"": 0.1}",,,PUBLISH,PUBLISH,PUBLISH,missing_values
+2021-02-07-w1,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-11-w1,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-26-w1,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-11-w0,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-03-23-w2,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-24-w1,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-14-w0,optional_null_burst,"{""share"": 0.1}",,,PUBLISH,PUBLISH,PUBLISH,missing_values
+2021-02-09-w3,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-06-w0,optional_null_burst,"{""share"": 0.1}",,,PUBLISH,PUBLISH,PUBLISH,missing_values
+2021-02-08-w1,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-02-w3,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-22-w3,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-03-20-w1,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-22-w2,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-03-07-w2,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-02-03-w3,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-03-08-w3,optional_null_burst,"{""share"": 0.1}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,missing_values
+2021-03-21-w0,optional_null_burst,"{""share"": 0.1}",,,PUBLISH,PUBLISH,PUBLISH,missing_values
+2021-03-30-w1,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-18-w2,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type volume_change,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-19-w1,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-02-w2,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type volume_change,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-08-w0,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-10-w1,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-20-w0,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-16-w3,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-27-w2,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-12-w1,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-31-w3,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-08-w0,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-03-w1,optional_null_burst,"{""share"": 0.3}",missing_values,distribution_shift:duration_min null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-01-w1,optional_null_burst,"{""share"": 0.3}",missing_values,distribution_shift:tip_amount distribution_shift:window_position null_rate_change:passenger_count null_rate_change:payment_type unusual_rows:fare_amount volume_change,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-29-w3,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-22-w2,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-28-w3,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-11-w1,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-26-w2,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-05-w2,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-03-w2,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-23-w3,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-03-07-w3,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-16-w1,optional_null_burst,"{""share"": 0.3}",missing_values,null_rate_change:passenger_count null_rate_change:payment_type,PUBLISH,QUARANTINE,QUARANTINE,missing_values
+2021-02-17-w0,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-11-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-05-w3,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-18-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-22-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-12-w2,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-23-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-28-w2,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-10-w2,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-23-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-06-w3,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-25-w0,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-11-w3,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-07-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-21-w2,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-05-w0,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-11-w2,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-15-w2,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-02-w3,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-11-w2,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-04-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-05-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-10-w2,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-10-w1,unit_error,"{""share"": 0.1}",unit_error,fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-02-w1,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-15-w1,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-15-w1,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-22-w2,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-14-w0,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance distribution_shift:window_position fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-27-w1,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-08-w1,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-08-w2,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-11-w1,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-04-w0,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-22-w3,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-05-w2,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-12-w3,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-28-w0,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-19-w0,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-28-w3,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-18-w1,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-23-w3,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-14-w0,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-03-17-w1,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-01-w3,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:payment_type distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-24-w2,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-18-w2,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-04-w3,unit_error,"{""share"": 1.0}",unit_error,distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount distribution_shift:trip_distance fare_in_range:fare_amount total_matches_parts:total_amount unusual_rows:fare_amount,QUARANTINE,QUARANTINE,QUARANTINE,unit_error
+2021-02-13-w3,currency_error,"{""factor"": 0.92}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-02-27-w0,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-09-w2,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-06-w0,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-20-w1,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-11-w2,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-27-w1,currency_error,"{""factor"": 0.92}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-05-w3,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-03-w3,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-04-w3,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-15-w1,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-22-w2,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-14-w2,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-23-w2,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-21-w1,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-19-w0,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-20-w3,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-08-w1,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-02-w1,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-17-w0,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-10-w3,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-18-w0,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-22-w0,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-27-w2,currency_error,"{""factor"": 0.92}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-02-27-w0,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-28-w2,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-02-18-w0,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-20-w1,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-27-w1,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-21-w1,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-02-15-w1,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-16-w0,currency_error,"{""factor"": 0.85}",unknown,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-10-w2,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-18-w3,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-14-w1,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-06-w3,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-03-w2,currency_error,"{""factor"": 0.85}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-15-w3,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-02-20-w0,currency_error,"{""factor"": 0.85}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-02-w3,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-22-w3,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-04-w2,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-02-19-w0,currency_error,"{""factor"": 0.85}",,,PUBLISH,PUBLISH,PUBLISH,currency_error
+2021-03-01-w3,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-02-26-w2,currency_error,"{""factor"": 0.85}",unknown,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-03-02-w2,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-02-19-w2,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,currency_error
+2021-02-28-w2,currency_error,"{""factor"": 0.85}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-18-w0,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-15-w2,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-29-w1,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-06-w3,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-24-w3,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-20-w3,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-07-w0,currency_error,"{""factor"": 1.35}",unknown,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-25-w3,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-01-w3,currency_error,"{""factor"": 1.35}",missing_values,distribution_shift:PULocationID distribution_shift:fare_amount distribution_shift:payment_type distribution_shift:tip_amount distribution_shift:total_amount null_rate_change:RatecodeID null_rate_change:VendorID null_rate_change:passenger_count null_rate_change:payment_type null_rate_change:store_and_fwd_flag unusual_rows:fare_amount volume_change,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-07-w2,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-09-w2,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-25-w3,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-26-w3,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-07-w1,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-18-w1,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-17-w1,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-20-w0,currency_error,"{""factor"": 1.35}",unknown,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-24-w1,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-17-w0,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-18-w1,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-11-w0,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-15-w2,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-02-04-w3,currency_error,"{""factor"": 1.35}",currency_error,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-27-w0,currency_error,"{""factor"": 1.35}",unknown,distribution_shift:fare_amount distribution_shift:tip_amount distribution_shift:total_amount,PUBLISH,QUARANTINE,QUARANTINE,currency_error
+2021-03-20-w2,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-21-w2,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-09-w0,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-17-w0,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-25-w0,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-07-w3,duplicate_rows,"{""share"": 0.05}",duplicate_rows,distribution_shift:window_position duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-22-w3,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-07-w1,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-20-w3,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-02-w1,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-31-w2,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-13-w1,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-16-w1,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-26-w3,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-05-w3,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-18-w3,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-20-w1,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-14-w0,duplicate_rows,"{""share"": 0.05}",duplicate_rows,distribution_shift:window_position duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-11-w0,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-01-w3,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-09-w3,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-10-w1,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-08-w2,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-24-w1,duplicate_rows,"{""share"": 0.05}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-15-w3,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-06-w1,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-13-w2,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-09-w0,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-18-w3,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-21-w0,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-09-w1,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-18-w1,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-03-w1,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-25-w0,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-22-w2,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-16-w0,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-08-w3,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-18-w2,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows volume_change,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-22-w1,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-25-w1,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-27-w0,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-23-w0,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-03-w3,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-29-w1,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-17-w3,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-10-w3,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-02-08-w0,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-05-w0,duplicate_rows,"{""share"": 0.2}",duplicate_rows,duplicate_rows,QUARANTINE,QUARANTINE,QUARANTINE,duplicate_rows
+2021-03-19-w1,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-21-w3,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-27-w1,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-28-w2,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-10-w1,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-27-w2,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-09-w2,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-11-w3,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-22-w0,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-26-w3,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-29-w3,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-12-w0,misjoined_amounts,"{""share"": 0.3}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-23-w2,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-20-w0,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-14-w2,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-02-w1,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-23-w0,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-02-w3,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-31-w0,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-03-w3,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-09-w0,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-07-w0,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-10-w3,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-13-w3,misjoined_amounts,"{""share"": 0.3}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-24-w0,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-16-w3,misjoined_amounts,"{""share"": 1.0}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-30-w3,misjoined_amounts,"{""share"": 1.0}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-24-w1,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-31-w3,misjoined_amounts,"{""share"": 1.0}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-02-10-w3,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-19-w0,misjoined_amounts,"{""share"": 1.0}",,,PUBLISH,PUBLISH,PUBLISH,misjoined_records
+2021-03-03-w0,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-02-15-w1,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-02-w3,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-26-w1,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-23-w1,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-02-09-w0,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-26-w2,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-02-09-w2,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-02-02-w1,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-22-w0,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-02-w1,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-03-w3,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-02-12-w0,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-25-w2,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-02-01-w1,misjoined_amounts,"{""share"": 1.0}",demand_change,distribution_shift:tip_amount distribution_shift:window_position unusual_rows:fare_amount volume_change,PUBLISH,QUARANTINE,QUARANTINE,misjoined_records
+2021-03-28-w2,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-02-15-w0,misjoined_amounts,"{""share"": 1.0}",misjoined_records,unusual_rows:fare_amount,PUBLISH,PUBLISH,PUBLISH_WITH_WARNING,misjoined_records
+2021-03-01-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-10-w0,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-05-w0,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-25-w3,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-26-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-24-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-13-w2,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-12-w2,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-14-w3,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-31-w3,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-04-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:duration_min distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-16-w3,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-06-w0,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-10-w3,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-13-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-10-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-15-w2,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-29-w0,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-23-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-02-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-23-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-04-w3,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-30-w0,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-14-w1,timezone_shift,"{""hours"": 1}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-22-w1,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-09-w3,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-20-w0,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:PULocationID distribution_shift:payment_type distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-18-w2,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-19-w3,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-16-w1,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-28-w3,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-09-w2,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-31-w1,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-03-w2,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-23-w1,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:fare_amount distribution_shift:total_amount distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-25-w2,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-14-w0,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-09-w1,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:DOLocationID distribution_shift:PULocationID distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-28-w3,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-22-w3,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-13-w0,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:PULocationID distribution_shift:trip_distance distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-27-w0,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:PULocationID distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-05-w3,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-25-w0,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-01-w0,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:duration_min distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-05-w0,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-11-w2,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-02-03-w3,timezone_shift,"{""hours"": 5}",timezone_shift,distribution_shift:window_position pickup_inside_window:tpep_pickup_datetime volume_change,QUARANTINE,QUARANTINE,QUARANTINE,timezone_shift
+2021-03-01-w3,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-29-w1,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-09-w0,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-27-w2,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-29-w3,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-12-w3,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-16-w0,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:PULocationID distribution_shift:fare_amount distribution_shift:trip_distance distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-04-w3,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-03-w3,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-05-w2,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-20-w1,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-09-w3,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-16-w3,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-17-w2,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-28-w0,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-07-w0,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:fare_amount distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-04-w1,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:duration_min distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-31-w0,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-15-w0,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-01-w3,truncated_file,"{""keep"": 0.75}",missing_values,distribution_shift:PULocationID distribution_shift:payment_type distribution_shift:tip_amount distribution_shift:window_position null_rate_change:RatecodeID null_rate_change:VendorID null_rate_change:passenger_count null_rate_change:payment_type null_rate_change:store_and_fwd_flag volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-19-w0,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-09-w2,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-21-w1,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-23-w2,truncated_file,"{""keep"": 0.75}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-20-w0,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-06-w1,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-14-w1,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-09-w0,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-21-w0,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:fare_amount distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-10-w0,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-16-w1,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-11-w2,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-19-w0,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-19-w2,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-09-w2,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-03-w2,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-02-w3,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-20-w1,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-07-w2,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:duration_min distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-17-w3,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-28-w0,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-01-w1,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-08-w2,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-10-w2,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-05-w0,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-05-w1,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-03-w3,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-02-23-w3,truncated_file,"{""keep"": 0.5}",truncated_delivery,distribution_shift:window_position volume_change window_incomplete:tpep_pickup_datetime,QUARANTINE,QUARANTINE,QUARANTINE,truncated_delivery
+2021-03-27-w0,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-03-16-w0,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-16-w2,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-23-w0,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-03-28-w2,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-13-w0,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-03-21-w2,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-11-w1,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-31-w2,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-26-w3,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-02-07-w3,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID distribution_shift:window_position,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-17-w1,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-07-w2,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-08-w3,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-02-18-w0,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-03-25-w2,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-21-w0,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-02-28-w2,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-19-w3,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-02-01-w2,zone_drift,"{""share"": 0.15}",missing_values,distribution_shift:PULocationID distribution_shift:duration_min distribution_shift:tip_amount dropoff_after_pickup:tpep_dropoff_datetime null_rate_change:RatecodeID null_rate_change:VendorID null_rate_change:passenger_count null_rate_change:payment_type null_rate_change:store_and_fwd_flag unusual_rows:fare_amount volume_change,QUARANTINE,QUARANTINE,QUARANTINE,input_drift
+2021-02-17-w0,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-02-19-w3,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-02-24-w0,zone_drift,"{""share"": 0.15}",,,PUBLISH,PUBLISH,PUBLISH,input_drift
+2021-02-14-w1,zone_drift,"{""share"": 0.15}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-22-w1,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-06-w1,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-10-w1,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-13-w3,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-06-w0,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-11-w1,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-16-w2,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-28-w3,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-21-w0,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-05-w1,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-02-w3,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-07-w1,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-17-w2,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-04-w2,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-11-w3,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-26-w3,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-21-w1,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-07-w3,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID distribution_shift:window_position,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-16-w2,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-21-w0,zone_drift,"{""share"": 0.35}",demand_change,distribution_shift:PULocationID volume_change,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-17-w1,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-03-w0,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-02-03-w0,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift
+2021-03-27-w0,zone_drift,"{""share"": 0.35}",input_drift,distribution_shift:PULocationID,PUBLISH,PUBLISH_WITH_WARNING,PUBLISH_WITH_WARNING,input_drift

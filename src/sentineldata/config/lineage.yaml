@@ -1,0 +1,22 @@
+# Column-level lineage. `columns` lists the upstream columns a node really reads, so an
+# incident in passenger_count is not reported as a revenue problem.
+nodes:
+  raw.yellow_trips:          {type: dataset,   owner: ingestion}
+  validated.yellow_trips:    {type: dataset,   owner: data-engineering}
+  marts.daily_revenue:       {type: table,     owner: data-engineering}
+  marts.zone_demand:         {type: table,     owner: data-engineering}
+  dashboard.revenue:         {type: dashboard, owner: finance}
+  report.monthly_finance:    {type: report,    owner: finance}
+  dashboard.operations:      {type: dashboard, owner: operations}
+  model.demand_forecaster:   {type: ml_model,  owner: data-science}
+  model.fare_estimator:      {type: ml_model,  owner: data-science}
+
+edges:
+  - {from: raw.yellow_trips,       to: validated.yellow_trips,  columns: "*"}
+  - {from: validated.yellow_trips, to: marts.daily_revenue,     columns: [tpep_pickup_datetime, payment_type, fare_amount, tip_amount, total_amount]}
+  - {from: validated.yellow_trips, to: marts.zone_demand,       columns: [tpep_pickup_datetime, PULocationID]}
+  - {from: validated.yellow_trips, to: model.fare_estimator,    columns: [trip_distance, tpep_pickup_datetime, tpep_dropoff_datetime, PULocationID, DOLocationID, fare_amount]}
+  - {from: marts.daily_revenue,    to: dashboard.revenue,       columns: "*"}
+  - {from: marts.daily_revenue,    to: report.monthly_finance,  columns: "*"}
+  - {from: marts.zone_demand,      to: dashboard.operations,    columns: "*"}
+  - {from: marts.zone_demand,      to: model.demand_forecaster, columns: "*"}

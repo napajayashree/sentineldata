@@ -1,0 +1,395 @@
+{
+ "clean_batches": 236,
+ "failure_batches": 528,
+ "seconds": 48.0,
+ "configs": {
+  "rules": {
+   "recall": 0.5928,
+   "precision": 0.9937,
+   "false_alarm_rate": 0.0085,
+   "true_positives": 313,
+   "false_positives": 2,
+   "clean_quarantined": 2
+  },
+  "rules+statistics": {
+   "recall": 0.8333,
+   "precision": 0.9713,
+   "false_alarm_rate": 0.0551,
+   "true_positives": 440,
+   "false_positives": 13,
+   "clean_quarantined": 4
+  },
+  "rules+statistics+model": {
+   "recall": 0.8712,
+   "precision": 0.9725,
+   "false_alarm_rate": 0.0551,
+   "true_positives": 460,
+   "false_positives": 13,
+   "clean_quarantined": 4
+  }
+ },
+ "diagnosis": {
+  "caught": 460,
+  "correct": 450,
+  "accuracy": 0.9783
+ },
+ "scenarios": [
+  {
+   "scenario": "missing_column",
+   "setting": "{\"column\": \"total_amount\"}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "missing_column",
+   "setting": "{\"column\": \"PULocationID\"}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "type_changed",
+   "setting": "{\"column\": \"fare_amount\"}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "null_burst",
+   "setting": "{\"share\": 0.05}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "null_burst",
+   "setting": "{\"share\": 0.3}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "optional_null_burst",
+   "setting": "{\"share\": 0.1}",
+   "batches": 24,
+   "rules": 0.0,
+   "rules+statistics": 0.7917,
+   "rules+statistics+model": 0.7917,
+   "quarantined": 0.0,
+   "diagnosis": 0.7917
+  },
+  {
+   "scenario": "optional_null_burst",
+   "setting": "{\"share\": 0.3}",
+   "batches": 24,
+   "rules": 0.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "unit_error",
+   "setting": "{\"share\": 0.1}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "unit_error",
+   "setting": "{\"share\": 1.0}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "currency_error",
+   "setting": "{\"factor\": 0.92}",
+   "batches": 24,
+   "rules": 0.0,
+   "rules+statistics": 0.0833,
+   "rules+statistics+model": 0.0833,
+   "quarantined": 0.0,
+   "diagnosis": 0.0833
+  },
+  {
+   "scenario": "currency_error",
+   "setting": "{\"factor\": 0.85}",
+   "batches": 24,
+   "rules": 0.0,
+   "rules+statistics": 0.875,
+   "rules+statistics+model": 0.875,
+   "quarantined": 0.0833,
+   "diagnosis": 0.7917
+  },
+  {
+   "scenario": "currency_error",
+   "setting": "{\"factor\": 1.35}",
+   "batches": 24,
+   "rules": 0.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 0.8333
+  },
+  {
+   "scenario": "duplicate_rows",
+   "setting": "{\"share\": 0.05}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "duplicate_rows",
+   "setting": "{\"share\": 0.2}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "misjoined_amounts",
+   "setting": "{\"share\": 0.3}",
+   "batches": 24,
+   "rules": 0.0,
+   "rules+statistics": 0.0,
+   "rules+statistics+model": 0.0417,
+   "quarantined": 0.0,
+   "diagnosis": 0.0417
+  },
+  {
+   "scenario": "misjoined_amounts",
+   "setting": "{\"share\": 1.0}",
+   "batches": 24,
+   "rules": 0.0,
+   "rules+statistics": 0.0417,
+   "rules+statistics+model": 0.8333,
+   "quarantined": 0.0417,
+   "diagnosis": 0.7917
+  },
+  {
+   "scenario": "timezone_shift",
+   "setting": "{\"hours\": 1}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "timezone_shift",
+   "setting": "{\"hours\": 5}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "truncated_file",
+   "setting": "{\"keep\": 0.75}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 0.9583
+  },
+  {
+   "scenario": "truncated_file",
+   "setting": "{\"keep\": 0.5}",
+   "batches": 24,
+   "rules": 1.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 1.0,
+   "diagnosis": 1.0
+  },
+  {
+   "scenario": "zone_drift",
+   "setting": "{\"share\": 0.15}",
+   "batches": 24,
+   "rules": 0.0417,
+   "rules+statistics": 0.5417,
+   "rules+statistics+model": 0.5417,
+   "quarantined": 0.0417,
+   "diagnosis": 0.5
+  },
+  {
+   "scenario": "zone_drift",
+   "setting": "{\"share\": 0.35}",
+   "batches": 24,
+   "rules": 0.0,
+   "rules+statistics": 1.0,
+   "rules+statistics+model": 1.0,
+   "quarantined": 0.0,
+   "diagnosis": 0.9583
+  }
+ ],
+ "false_alarms": [
+  {
+   "batch": "2021-02-01-w1",
+   "decision": "QUARANTINE",
+   "cause": "demand_change",
+   "checks": [
+    "distribution_shift:tip_amount",
+    "distribution_shift:window_position",
+    "unusual_rows:fare_amount",
+    "volume_change"
+   ]
+  },
+  {
+   "batch": "2021-02-01-w2",
+   "decision": "QUARANTINE",
+   "cause": "missing_values",
+   "checks": [
+    "distribution_shift:PULocationID",
+    "distribution_shift:duration_min",
+    "distribution_shift:tip_amount",
+    "dropoff_after_pickup:tpep_dropoff_datetime",
+    "null_rate_change:RatecodeID",
+    "null_rate_change:VendorID",
+    "null_rate_change:passenger_count",
+    "null_rate_change:payment_type",
+    "null_rate_change:store_and_fwd_flag",
+    "unusual_rows:fare_amount",
+    "volume_change"
+   ]
+  },
+  {
+   "batch": "2021-02-01-w3",
+   "decision": "QUARANTINE",
+   "cause": "missing_values",
+   "checks": [
+    "distribution_shift:PULocationID",
+    "distribution_shift:payment_type",
+    "distribution_shift:tip_amount",
+    "null_rate_change:RatecodeID",
+    "null_rate_change:VendorID",
+    "null_rate_change:passenger_count",
+    "null_rate_change:payment_type",
+    "null_rate_change:store_and_fwd_flag",
+    "unusual_rows:fare_amount",
+    "volume_change"
+   ]
+  },
+  {
+   "batch": "2021-02-02-w0",
+   "decision": "QUARANTINE",
+   "cause": "missing_values",
+   "checks": [
+    "distribution_shift:PULocationID",
+    "distribution_shift:trip_distance",
+    "dropoff_after_pickup:tpep_dropoff_datetime",
+    "null_rate_change:RatecodeID",
+    "null_rate_change:VendorID",
+    "null_rate_change:passenger_count",
+    "null_rate_change:payment_type",
+    "null_rate_change:store_and_fwd_flag",
+    "unusual_rows:fare_amount",
+    "volume_change"
+   ]
+  },
+  {
+   "batch": "2021-02-02-w2",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "demand_change",
+   "checks": [
+    "volume_change"
+   ]
+  },
+  {
+   "batch": "2021-02-03-w1",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "input_drift",
+   "checks": [
+    "distribution_shift:duration_min"
+   ]
+  },
+  {
+   "batch": "2021-02-04-w1",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "input_drift",
+   "checks": [
+    "distribution_shift:duration_min"
+   ]
+  },
+  {
+   "batch": "2021-02-04-w2",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "input_drift",
+   "checks": [
+    "distribution_shift:duration_min"
+   ]
+  },
+  {
+   "batch": "2021-02-07-w3",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "input_drift",
+   "checks": [
+    "distribution_shift:window_position"
+   ]
+  },
+  {
+   "batch": "2021-02-16-w0",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "input_drift",
+   "checks": [
+    "distribution_shift:PULocationID"
+   ]
+  },
+  {
+   "batch": "2021-02-18-w2",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "demand_change",
+   "checks": [
+    "volume_change"
+   ]
+  },
+  {
+   "batch": "2021-02-21-w0",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "demand_change",
+   "checks": [
+    "volume_change"
+   ]
+  },
+  {
+   "batch": "2021-03-14-w0",
+   "decision": "PUBLISH_WITH_WARNING",
+   "cause": "input_drift",
+   "checks": [
+    "distribution_shift:window_position"
+   ]
+  }
+ ]
+}

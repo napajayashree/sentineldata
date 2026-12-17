@@ -1,0 +1,8 @@
+-r requirements.txt
+cfn-lint==1.63.0
+duckdb==2.0.1
+matplotlib==3.11.2
+moto[s3,sqs,sns,dynamodb,stepfunctions]==5.2.7
+pytest==9.1.1
+ruff==0.17.7
+-r dashboard/requirements.txt

@@ -1,0 +1,348 @@
+[
+ {
+  "scenario": "duplicate_upload",
+  "passed": true,
+  "seconds": 1.15,
+  "checks": [
+   {
+    "check": "copy recognised despite new name and row order",
+    "ok": true
+   },
+   {
+    "check": "closed without a person",
+    "ok": true
+   },
+   {
+    "check": "revenue not counted twice",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "repeated_event",
+  "passed": true,
+  "seconds": 1.04,
+  "checks": [
+   {
+    "check": "five notifications, one workflow",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "missing_column",
+  "passed": true,
+  "seconds": 1.15,
+  "checks": [
+   {
+    "check": "bad batch quarantined",
+    "ok": true
+   },
+   {
+    "check": "downstream tables untouched",
+    "ok": true
+   },
+   {
+    "check": "cause named: schema_change",
+    "ok": true
+   },
+   {
+    "check": "corrected file published",
+    "ok": true
+   },
+   {
+    "check": "incident closed with verification",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "missing_values",
+  "passed": true,
+  "seconds": 1.14,
+  "checks": [
+   {
+    "check": "bad batch quarantined",
+    "ok": true
+   },
+   {
+    "check": "downstream tables untouched",
+    "ok": true
+   },
+   {
+    "check": "cause named: missing_values",
+    "ok": true
+   },
+   {
+    "check": "corrected file published",
+    "ok": true
+   },
+   {
+    "check": "incident closed with verification",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "fares_in_cents",
+  "passed": true,
+  "seconds": 1.18,
+  "checks": [
+   {
+    "check": "bad batch quarantined",
+    "ok": true
+   },
+   {
+    "check": "downstream tables untouched",
+    "ok": true
+   },
+   {
+    "check": "cause named: unit_error",
+    "ok": true
+   },
+   {
+    "check": "corrected file published",
+    "ok": true
+   },
+   {
+    "check": "incident closed with verification",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "wrong_currency",
+  "passed": true,
+  "seconds": 1.26,
+  "checks": [
+   {
+    "check": "bad batch quarantined",
+    "ok": true
+   },
+   {
+    "check": "downstream tables untouched",
+    "ok": true
+   },
+   {
+    "check": "cause named: currency_error",
+    "ok": true
+   },
+   {
+    "check": "corrected file published",
+    "ok": true
+   },
+   {
+    "check": "incident closed with verification",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "truncated_file",
+  "passed": true,
+  "seconds": 1.13,
+  "checks": [
+   {
+    "check": "bad batch quarantined",
+    "ok": true
+   },
+   {
+    "check": "downstream tables untouched",
+    "ok": true
+   },
+   {
+    "check": "cause named: truncated_delivery",
+    "ok": true
+   },
+   {
+    "check": "corrected file published",
+    "ok": true
+   },
+   {
+    "check": "incident closed with verification",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "late_batch",
+  "passed": true,
+  "seconds": 1.12,
+  "checks": [
+   {
+    "check": "no alert inside the agreed delay",
+    "ok": true
+   },
+   {
+    "check": "alert after the agreed delay",
+    "ok": true
+   },
+   {
+    "check": "alerted once only",
+    "ok": true
+   },
+   {
+    "check": "incident closed on arrival",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "brief_outage",
+  "passed": true,
+  "seconds": 0.97,
+  "checks": [
+   {
+    "check": "four failed calls retried",
+    "ok": true
+   },
+   {
+    "check": "workflow still succeeded",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "lasting_outage",
+  "passed": true,
+  "seconds": 1.17,
+  "checks": [
+   {
+    "check": "workflow failed after 3 retries",
+    "ok": true
+   },
+   {
+    "check": "incident opened",
+    "ok": true
+   },
+   {
+    "check": "second delivery published",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "poison_message",
+  "passed": true,
+  "seconds": 0.91,
+  "checks": [
+   {
+    "check": "bad message in the dead-letter queue",
+    "ok": true
+   },
+   {
+    "check": "good message unaffected",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "input_drift",
+  "passed": true,
+  "seconds": 0.98,
+  "checks": [
+   {
+    "check": "published with a warning",
+    "ok": true
+   },
+   {
+    "check": "models listed as affected",
+    "ok": true
+   },
+   {
+    "check": "revenue not listed as affected",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "bad_batch_got_through",
+  "passed": true,
+  "seconds": 1.64,
+  "checks": [
+   {
+    "check": "error missed by detection (known limit)",
+    "ok": true
+   },
+   {
+    "check": "tables are wrong while it is live",
+    "ok": true
+   },
+   {
+    "check": "batch removed from downstream tables",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "scenario": "changed_after_publish",
+  "passed": true,
+  "seconds": 1.35,
+  "checks": [
+   {
+    "check": "new version held for approval",
+    "ok": true
+   },
+   {
+    "check": "refused without an identity",
+    "ok": true
+   },
+   {
+    "check": "approver recorded",
+    "ok": true
+   },
+   {
+    "check": "tables equal the reference",
+    "ok": true
+   }
+  ]
+ }
+]

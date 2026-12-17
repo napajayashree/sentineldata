@@ -1,0 +1,16 @@
+{
+ "rows": 4865742,
+ "batches": 360,
+ "lambda_gb_seconds": 428.1,
+ "usd": {
+  "Lambda": 0.0076,
+  "Step Functions": 0.1021,
+  "S3 requests": 0.0157,
+  "S3 storage (0.5 GB, one month)": 0.0115,
+  "DynamoDB": 0.0111,
+  "SQS": 0.0004,
+  "ECR image (1 GB, one month)": 0.1,
+  "CloudWatch alarms (2, one month)": 0.2
+ },
+ "total_usd": 0.45
+}

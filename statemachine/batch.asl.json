@@ -1,0 +1,101 @@
+{
+  "Comment": "One delivery of one batch: validate, detect, publish or quarantine, then settle incidents.",
+  "StartAt": "Route",
+  "States": {
+    "Route": {
+      "Type": "Choice",
+      "Choices": [
+        {"Variable": "$.mode", "StringEquals": "release", "Next": "Publish"},
+        {"Variable": "$.mode", "StringEquals": "recall", "Next": "Recall"}
+      ],
+      "Default": "Validate"
+    },
+    "Validate": {
+      "Type": "Task", "Resource": "${ValidateFunctionArn}", "ResultPath": "$.validation", "Next": "Usable?",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "RecordFailure"}]
+    },
+    "Usable?": {
+      "Type": "Choice",
+      "Choices": [
+        {"Variable": "$.validation.outcome", "StringEquals": "DUPLICATE", "Next": "Investigate"},
+        {"Variable": "$.validation.outcome", "StringEquals": "UNUSABLE", "Next": "Quarantine"}
+      ],
+      "Default": "DetectAnomalies"
+    },
+    "DetectAnomalies": {
+      "Type": "Task", "Resource": "${DetectFunctionArn}", "ResultPath": "$.detection", "Next": "Safe?",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "RecordFailure"}]
+    },
+    "Safe?": {
+      "Type": "Choice",
+      "Choices": [{"Variable": "$.detection.decision", "StringEquals": "QUARANTINE", "Next": "Quarantine"}],
+      "Default": "Publish"
+    },
+    "Quarantine": {
+      "Type": "Task", "Resource": "${QuarantineFunctionArn}", "ResultPath": "$.quarantine", "Next": "Investigate",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "RecordFailure"}]
+    },
+    "Recall": {
+      "Type": "Task", "Resource": "${RecallFunctionArn}", "ResultPath": "$.recall", "Next": "RebuildMarts",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "RecordFailure"}]
+    },
+    "Publish": {
+      "Type": "Task", "Resource": "${PublishFunctionArn}", "ResultPath": "$.publish", "Next": "RebuildMarts",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "RecordFailure"}]
+    },
+    "RebuildMarts": {
+      "Type": "Task", "Resource": "${RebuildFunctionArn}", "ResultPath": "$.marts", "Next": "Recalled?",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "RecordFailure"}]
+    },
+    "Recalled?": {
+      "Type": "Choice",
+      "Choices": [{"Variable": "$.mode", "StringEquals": "recall", "Next": "Investigate"}],
+      "Default": "CloseIncidents"
+    },
+    "CloseIncidents": {
+      "Type": "Task", "Resource": "${CloseFunctionArn}", "ResultPath": "$.closed", "Next": "NeedsReview?",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "RecordFailure"}]
+    },
+    "NeedsReview?": {
+      "Type": "Choice",
+      "Choices": [{
+        "And": [
+          {"Variable": "$.mode", "StringEquals": "ingest"},
+          {"Variable": "$.detection.decision", "StringEquals": "PUBLISH_WITH_WARNING"}
+        ],
+        "Next": "Investigate"
+      }],
+      "Default": "Done"
+    },
+    "Investigate": {
+      "Type": "Task", "Resource": "${InvestigateFunctionArn}", "ResultPath": "$.incident", "Next": "Notify",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "RecordFailure"}]
+    },
+    "Notify": {
+      "Type": "Task", "Resource": "arn:aws:states:::sns:publish",
+      "Parameters": {"TopicArn": "${AlertTopicArn}", "Subject.$": "$.incident.subject", "Message.$": "$.incident.message"},
+      "ResultPath": null, "Next": "Done",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3, "JitterStrategy": "FULL"}]
+    },
+    "Done": {"Type": "Succeed"},
+    "RecordFailure": {
+      "Type": "Task", "Resource": "${RecordFailureFunctionArn}", "ResultPath": "$.incident", "Next": "NotifyFailure",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 5, "BackoffRate": 2, "MaxAttempts": 5}]
+    },
+    "NotifyFailure": {
+      "Type": "Task", "Resource": "arn:aws:states:::sns:publish",
+      "Parameters": {"TopicArn": "${AlertTopicArn}", "Subject.$": "$.incident.subject", "Message.$": "$.incident.message"},
+      "ResultPath": null, "Next": "Failed",
+      "Retry": [{"ErrorEquals": ["States.ALL"], "IntervalSeconds": 2, "BackoffRate": 2, "MaxAttempts": 3}]
+    },
+    "Failed": {"Type": "Fail", "Error": "BatchFailed", "Cause": "A step ran out of retries. See the incident."}
+  }
+}

@@ -1,0 +1,7163 @@
+{
+"overview": {
+"batches": {
+"PUBLISHED": 360
+},
+"rows_published": 4647968,
+"incidents": {
+"open": 1,
+"total": 25,
+"critical": 1
+},
+"latest_batch": "2021-03-31-w3"
+},
+"batches": [
+{
+"batch_id": "2021-03-31-w3",
+"status": "PUBLISHED",
+"claim_id": "bd17d751b6f2c4208a72ea64",
+"rows_published": 17193,
+"unusual_share": 0.0115,
+"released_by": "",
+"published_at": "2026-12-16T23:17:44.427+00:00",
+"updated_at": "2026-12-16T23:17:44.427+00:00"
+},
+{
+"batch_id": "2021-03-31-w2",
+"status": "PUBLISHED",
+"claim_id": "fdcfeda56da829b03818de41",
+"rows_published": 29136,
+"unusual_share": 0.0155,
+"released_by": "",
+"published_at": "2026-12-16T23:17:43.880+00:00",
+"updated_at": "2026-12-16T23:17:43.880+00:00"
+},
+{
+"batch_id": "2021-03-31-w1",
+"status": "PUBLISHED",
+"claim_id": "01f760c54fdfdb4e5789e9b2",
+"rows_published": 19456,
+"unusual_share": 0.01225,
+"released_by": "",
+"published_at": "2026-12-16T23:17:43.345+00:00",
+"updated_at": "2026-12-16T23:17:43.345+00:00"
+},
+{
+"batch_id": "2021-03-31-w0",
+"status": "PUBLISHED",
+"claim_id": "5829cfcad57297f53beb21a1",
+"rows_published": 1517,
+"unusual_share": 0.029,
+"released_by": "",
+"published_at": "2026-12-16T23:17:42.885+00:00",
+"updated_at": "2026-12-16T23:17:42.885+00:00"
+},
+{
+"batch_id": "2021-03-30-w3",
+"status": "PUBLISHED",
+"claim_id": "0db0880e082a456f4f7139e1",
+"rows_published": 18196,
+"unusual_share": 0.01175,
+"released_by": "",
+"published_at": "2026-12-16T23:17:42.490+00:00",
+"updated_at": "2026-12-16T23:17:42.490+00:00"
+},
+{
+"batch_id": "2021-03-30-w2",
+"status": "PUBLISHED",
+"claim_id": "44b1fc275978e7c3682d57d0",
+"rows_published": 28791,
+"unusual_share": 0.0125,
+"released_by": "",
+"published_at": "2026-12-16T23:17:42.007+00:00",
+"updated_at": "2026-12-16T23:17:42.007+00:00"
+},
+{
+"batch_id": "2021-03-30-w1",
+"status": "PUBLISHED",
+"claim_id": "522a12e50ed0d5b1cbc0afb9",
+"rows_published": 18211,
+"unusual_share": 0.013,
+"released_by": "",
+"published_at": "2026-12-16T23:17:41.506+00:00",
+"updated_at": "2026-12-16T23:17:41.506+00:00"
+},
+{
+"batch_id": "2021-03-30-w0",
+"status": "PUBLISHED",
+"claim_id": "9265f1f8d3998ddeba682d38",
+"rows_published": 1318,
+"unusual_share": 0.03263,
+"released_by": "",
+"published_at": "2026-12-16T23:17:41.063+00:00",
+"updated_at": "2026-12-16T23:17:41.063+00:00"
+},
+{
+"batch_id": "2021-03-29-w3",
+"status": "PUBLISHED",
+"claim_id": "81c4533c7c61109b407d0986",
+"rows_published": 13951,
+"unusual_share": 0.0145,
+"released_by": "",
+"published_at": "2026-12-16T23:17:40.711+00:00",
+"updated_at": "2026-12-16T23:17:40.711+00:00"
+},
+{
+"batch_id": "2021-03-29-w2",
+"status": "PUBLISHED",
+"claim_id": "843cfee846f6c9b7eb3dba4e",
+"rows_published": 25206,
+"unusual_share": 0.01025,
+"released_by": "",
+"published_at": "2026-12-16T23:17:40.257+00:00",
+"updated_at": "2026-12-16T23:17:40.257+00:00"
+},
+{
+"batch_id": "2021-03-29-w1",
+"status": "PUBLISHED",
+"claim_id": "55aea1aca631249133b6a7a0",
+"rows_published": 17418,
+"unusual_share": 0.01325,
+"released_by": "",
+"published_at": "2026-12-16T23:17:39.804+00:00",
+"updated_at": "2026-12-16T23:17:39.804+00:00"
+},
+{
+"batch_id": "2021-03-29-w0",
+"status": "PUBLISHED",
+"claim_id": "cef10cc777b6739e9237668d",
+"rows_published": 1403,
+"unusual_share": 0.03279,
+"released_by": "",
+"published_at": "2026-12-16T23:17:39.383+00:00",
+"updated_at": "2026-12-16T23:17:39.383+00:00"
+},
+{
+"batch_id": "2021-03-28-w3",
+"status": "PUBLISHED",
+"claim_id": "e51d6e363eb07a290ecb2550",
+"rows_published": 10396,
+"unusual_share": 0.01975,
+"released_by": "",
+"published_at": "2026-12-16T23:17:39.032+00:00",
+"updated_at": "2026-12-16T23:17:39.032+00:00"
+},
+{
+"batch_id": "2021-03-28-w2",
+"status": "PUBLISHED",
+"claim_id": "1ca70b7e5ba6a52fe657faaa",
+"rows_published": 17419,
+"unusual_share": 0.0135,
+"released_by": "",
+"published_at": "2026-12-16T23:17:38.584+00:00",
+"updated_at": "2026-12-16T23:17:38.584+00:00"
+},
+{
+"batch_id": "2021-03-28-w1",
+"status": "PUBLISHED",
+"claim_id": "c3f5b14e31d9c5dd58e7174b",
+"rows_published": 8715,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:17:38.145+00:00",
+"updated_at": "2026-12-16T23:17:38.145+00:00"
+},
+{
+"batch_id": "2021-03-28-w0",
+"status": "PUBLISHED",
+"claim_id": "60d529fa727bd68c7dd35121",
+"rows_published": 3783,
+"unusual_share": 0.0304,
+"released_by": "",
+"published_at": "2026-12-16T23:17:37.707+00:00",
+"updated_at": "2026-12-16T23:17:37.707+00:00"
+},
+{
+"batch_id": "2021-03-27-w3",
+"status": "PUBLISHED",
+"claim_id": "3c28d7b69530307c957d0175",
+"rows_published": 22644,
+"unusual_share": 0.01075,
+"released_by": "",
+"published_at": "2026-12-16T23:17:37.276+00:00",
+"updated_at": "2026-12-16T23:17:37.276+00:00"
+},
+{
+"batch_id": "2021-03-27-w2",
+"status": "PUBLISHED",
+"claim_id": "d79be0b155dc4167d0806a08",
+"rows_published": 29686,
+"unusual_share": 0.012,
+"released_by": "",
+"published_at": "2026-12-16T23:17:36.729+00:00",
+"updated_at": "2026-12-16T23:17:36.729+00:00"
+},
+{
+"batch_id": "2021-03-27-w1",
+"status": "PUBLISHED",
+"claim_id": "1b4abee612f0b2e5b615f6f3",
+"rows_published": 11485,
+"unusual_share": 0.01025,
+"released_by": "",
+"published_at": "2026-12-16T23:17:36.227+00:00",
+"updated_at": "2026-12-16T23:17:36.227+00:00"
+},
+{
+"batch_id": "2021-03-27-w0",
+"status": "PUBLISHED",
+"claim_id": "0a35c171492053dc083985b3",
+"rows_published": 3461,
+"unusual_share": 0.02254,
+"released_by": "",
+"published_at": "2026-12-16T23:17:35.795+00:00",
+"updated_at": "2026-12-16T23:17:35.795+00:00"
+},
+{
+"batch_id": "2021-03-26-w3",
+"status": "PUBLISHED",
+"claim_id": "782decd156198a0232ffe94f",
+"rows_published": 24212,
+"unusual_share": 0.0115,
+"released_by": "",
+"published_at": "2026-12-16T23:17:35.388+00:00",
+"updated_at": "2026-12-16T23:17:35.388+00:00"
+},
+{
+"batch_id": "2021-03-26-w2",
+"status": "PUBLISHED",
+"claim_id": "e99c6881375716a4e8a6d65b",
+"rows_published": 29524,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:17:34.894+00:00",
+"updated_at": "2026-12-16T23:17:34.894+00:00"
+},
+{
+"batch_id": "2021-03-26-w1",
+"status": "PUBLISHED",
+"claim_id": "8e8083d755a7b998f11ddda6",
+"rows_published": 17927,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:17:34.436+00:00",
+"updated_at": "2026-12-16T23:17:34.436+00:00"
+},
+{
+"batch_id": "2021-03-26-w0",
+"status": "PUBLISHED",
+"claim_id": "d353cb6972e65336fd2c21cd",
+"rows_published": 1739,
+"unusual_share": 0.0253,
+"released_by": "",
+"published_at": "2026-12-16T23:17:33.949+00:00",
+"updated_at": "2026-12-16T23:17:33.949+00:00"
+},
+{
+"batch_id": "2021-03-25-w3",
+"status": "PUBLISHED",
+"claim_id": "454cb16bb198e5c4ba11226a",
+"rows_published": 19308,
+"unusual_share": 0.0155,
+"released_by": "",
+"published_at": "2026-12-16T23:17:33.555+00:00",
+"updated_at": "2026-12-16T23:17:33.555+00:00"
+},
+{
+"batch_id": "2021-03-25-w2",
+"status": "PUBLISHED",
+"claim_id": "a80e4b3690d1475007b585fa",
+"rows_published": 29640,
+"unusual_share": 0.0175,
+"released_by": "",
+"published_at": "2026-12-16T23:17:33.048+00:00",
+"updated_at": "2026-12-16T23:17:33.048+00:00"
+},
+{
+"batch_id": "2021-03-25-w1",
+"status": "PUBLISHED",
+"claim_id": "74618509e1752da6e86464a5",
+"rows_published": 19420,
+"unusual_share": 0.01475,
+"released_by": "",
+"published_at": "2026-12-16T23:17:32.565+00:00",
+"updated_at": "2026-12-16T23:17:32.565+00:00"
+},
+{
+"batch_id": "2021-03-25-w0",
+"status": "PUBLISHED",
+"claim_id": "0747b2b4a25d944e259ee785",
+"rows_published": 1294,
+"unusual_share": 0.02241,
+"released_by": "",
+"published_at": "2026-12-16T23:17:32.142+00:00",
+"updated_at": "2026-12-16T23:17:32.142+00:00"
+},
+{
+"batch_id": "2021-03-24-w3",
+"status": "PUBLISHED",
+"claim_id": "152c4d82a5b1742ef0a2dfe9",
+"rows_published": 17161,
+"unusual_share": 0.0135,
+"released_by": "",
+"published_at": "2026-12-16T23:17:31.789+00:00",
+"updated_at": "2026-12-16T23:17:31.789+00:00"
+},
+{
+"batch_id": "2021-03-24-w2",
+"status": "PUBLISHED",
+"claim_id": "d112fb00d424affd3d77f936",
+"rows_published": 30733,
+"unusual_share": 0.016,
+"released_by": "",
+"published_at": "2026-12-16T23:17:31.344+00:00",
+"updated_at": "2026-12-16T23:17:31.344+00:00"
+},
+{
+"batch_id": "2021-03-24-w1",
+"status": "PUBLISHED",
+"claim_id": "e2eebf4443755141f322c5f2",
+"rows_published": 19228,
+"unusual_share": 0.01575,
+"released_by": "",
+"published_at": "2026-12-16T23:17:30.916+00:00",
+"updated_at": "2026-12-16T23:17:30.916+00:00"
+},
+{
+"batch_id": "2021-03-24-w0",
+"status": "PUBLISHED",
+"claim_id": "ae361add73f1f32c29d0fe36",
+"rows_published": 1387,
+"unusual_share": 0.02812,
+"released_by": "",
+"published_at": "2026-12-16T23:17:30.509+00:00",
+"updated_at": "2026-12-16T23:17:30.510+00:00"
+},
+{
+"batch_id": "2021-03-23-w3",
+"status": "PUBLISHED",
+"claim_id": "539580c38ba36586932aba58",
+"rows_published": 16164,
+"unusual_share": 0.01225,
+"released_by": "",
+"published_at": "2026-12-16T23:17:30.156+00:00",
+"updated_at": "2026-12-16T23:17:30.156+00:00"
+},
+{
+"batch_id": "2021-03-23-w2",
+"status": "PUBLISHED",
+"claim_id": "f017c9b0b07697a5a9472f69",
+"rows_published": 27473,
+"unusual_share": 0.01575,
+"released_by": "",
+"published_at": "2026-12-16T23:17:29.656+00:00",
+"updated_at": "2026-12-16T23:17:29.656+00:00"
+},
+{
+"batch_id": "2021-03-23-w1",
+"status": "PUBLISHED",
+"claim_id": "165515ceb2897e231c4b8336",
+"rows_published": 18536,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:17:29.186+00:00",
+"updated_at": "2026-12-16T23:17:29.186+00:00"
+},
+{
+"batch_id": "2021-03-23-w0",
+"status": "PUBLISHED",
+"claim_id": "e207cb129f1d67d485326f67",
+"rows_published": 1173,
+"unusual_share": 0.02302,
+"released_by": "",
+"published_at": "2026-12-16T23:17:28.764+00:00",
+"updated_at": "2026-12-16T23:17:28.764+00:00"
+},
+{
+"batch_id": "2021-03-22-w3",
+"status": "PUBLISHED",
+"claim_id": "351358de23d3eb483dc3f5ee",
+"rows_published": 13936,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:17:28.422+00:00",
+"updated_at": "2026-12-16T23:17:28.422+00:00"
+},
+{
+"batch_id": "2021-03-22-w2",
+"status": "PUBLISHED",
+"claim_id": "e68182d6286b046e601d4e05",
+"rows_published": 26551,
+"unusual_share": 0.01475,
+"released_by": "",
+"published_at": "2026-12-16T23:17:27.976+00:00",
+"updated_at": "2026-12-16T23:17:27.976+00:00"
+},
+{
+"batch_id": "2021-03-22-w1",
+"status": "PUBLISHED",
+"claim_id": "e7af7082e64ef1522fc1f8a7",
+"rows_published": 17818,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:17:27.520+00:00",
+"updated_at": "2026-12-16T23:17:27.520+00:00"
+},
+{
+"batch_id": "2021-03-22-w0",
+"status": "PUBLISHED",
+"claim_id": "1f669a68deaa59fba9ddd8ca",
+"rows_published": 1345,
+"unusual_share": 0.02007,
+"released_by": "",
+"published_at": "2026-12-16T23:17:27.105+00:00",
+"updated_at": "2026-12-16T23:17:27.105+00:00"
+},
+{
+"batch_id": "2021-03-21-w3",
+"status": "PUBLISHED",
+"claim_id": "810bd2031d5e0042bfd0ca1f",
+"rows_published": 12204,
+"unusual_share": 0.0115,
+"released_by": "",
+"published_at": "2026-12-16T23:17:26.735+00:00",
+"updated_at": "2026-12-16T23:17:26.735+00:00"
+},
+{
+"batch_id": "2021-03-21-w2",
+"status": "PUBLISHED",
+"claim_id": "baef317398b5ff9782aecaae",
+"rows_published": 21163,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:17:26.268+00:00",
+"updated_at": "2026-12-16T23:17:26.268+00:00"
+},
+{
+"batch_id": "2021-03-21-w1",
+"status": "PUBLISHED",
+"claim_id": "3afc50b308d30ea33560c0ce",
+"rows_published": 8083,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:17:25.820+00:00",
+"updated_at": "2026-12-16T23:17:25.821+00:00"
+},
+{
+"batch_id": "2021-03-21-w0",
+"status": "PUBLISHED",
+"claim_id": "9795f81104acd186521a0d9c",
+"rows_published": 3455,
+"unusual_share": 0.02923,
+"released_by": "",
+"published_at": "2026-12-16T23:17:25.443+00:00",
+"updated_at": "2026-12-16T23:17:25.443+00:00"
+},
+{
+"batch_id": "2021-03-20-w3",
+"status": "PUBLISHED",
+"claim_id": "bcbf01eee13a7ece3c08a7a5",
+"rows_published": 21392,
+"unusual_share": 0.012,
+"released_by": "",
+"published_at": "2026-12-16T23:17:25.057+00:00",
+"updated_at": "2026-12-16T23:17:25.057+00:00"
+},
+{
+"batch_id": "2021-03-20-w2",
+"status": "PUBLISHED",
+"claim_id": "7c46c4a3620514432fd6c09e",
+"rows_published": 26156,
+"unusual_share": 0.01375,
+"released_by": "",
+"published_at": "2026-12-16T23:17:24.581+00:00",
+"updated_at": "2026-12-16T23:17:24.581+00:00"
+},
+{
+"batch_id": "2021-03-20-w1",
+"status": "PUBLISHED",
+"claim_id": "27cbdcec2ee8f4ca32f411ef",
+"rows_published": 10843,
+"unusual_share": 0.01375,
+"released_by": "",
+"published_at": "2026-12-16T23:17:24.102+00:00",
+"updated_at": "2026-12-16T23:17:24.102+00:00"
+},
+{
+"batch_id": "2021-03-20-w0",
+"status": "PUBLISHED",
+"claim_id": "43783cb5ab5e276879feb359",
+"rows_published": 2924,
+"unusual_share": 0.02804,
+"released_by": "",
+"published_at": "2026-12-16T23:17:23.703+00:00",
+"updated_at": "2026-12-16T23:17:23.704+00:00"
+},
+{
+"batch_id": "2021-03-19-w3",
+"status": "PUBLISHED",
+"claim_id": "0f0bb944d978a0f40a860012",
+"rows_published": 22016,
+"unusual_share": 0.01125,
+"released_by": "",
+"published_at": "2026-12-16T23:17:23.318+00:00",
+"updated_at": "2026-12-16T23:17:23.318+00:00"
+},
+{
+"batch_id": "2021-03-19-w2",
+"status": "PUBLISHED",
+"claim_id": "10d59329ca799039c58a0105",
+"rows_published": 31284,
+"unusual_share": 0.016,
+"released_by": "",
+"published_at": "2026-12-16T23:17:22.822+00:00",
+"updated_at": "2026-12-16T23:17:22.822+00:00"
+},
+{
+"batch_id": "2021-03-19-w1",
+"status": "PUBLISHED",
+"claim_id": "bb101278a030eadb27ff090e",
+"rows_published": 19544,
+"unusual_share": 0.0135,
+"released_by": "",
+"published_at": "2026-12-16T23:17:21.970+00:00",
+"updated_at": "2026-12-16T23:17:21.970+00:00"
+},
+{
+"batch_id": "2021-03-19-w0",
+"status": "PUBLISHED",
+"claim_id": "ed45394e7ff537fdc2e606b7",
+"rows_published": 1360,
+"unusual_share": 0.01985,
+"released_by": "",
+"published_at": "2026-12-16T23:17:21.513+00:00",
+"updated_at": "2026-12-16T23:17:21.514+00:00"
+},
+{
+"batch_id": "2021-03-18-w3",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:17:22.283+00:00",
+"claim_id": "5aa02f128156fcd5e736f275",
+"rows_published": 16714,
+"unusual_share": 0.0115,
+"released_by": "",
+"published_at": "2026-12-16T23:17:22.283+00:00"
+},
+{
+"batch_id": "2021-03-18-w2",
+"status": "PUBLISHED",
+"claim_id": "3c678ef28c372d23186bc55b",
+"rows_published": 32130,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:17:20.717+00:00",
+"updated_at": "2026-12-16T23:17:20.718+00:00"
+},
+{
+"batch_id": "2021-03-18-w1",
+"status": "PUBLISHED",
+"claim_id": "80ef802f0fd0d85799e3bffb",
+"rows_published": 20812,
+"unusual_share": 0.012,
+"released_by": "",
+"published_at": "2026-12-16T23:17:20.283+00:00",
+"updated_at": "2026-12-16T23:17:20.283+00:00"
+},
+{
+"batch_id": "2021-03-18-w0",
+"status": "PUBLISHED",
+"claim_id": "8d839d0ddac16e615a71ff08",
+"rows_published": 1705,
+"unusual_share": 0.02933,
+"released_by": "",
+"published_at": "2026-12-16T23:17:19.846+00:00",
+"updated_at": "2026-12-16T23:17:19.846+00:00"
+},
+{
+"batch_id": "2021-03-17-w3",
+"status": "PUBLISHED",
+"claim_id": "0340406dd693d3a8e397770f",
+"rows_published": 18891,
+"unusual_share": 0.01475,
+"released_by": "",
+"published_at": "2026-12-16T23:17:19.270+00:00",
+"updated_at": "2026-12-16T23:17:19.270+00:00"
+},
+{
+"batch_id": "2021-03-17-w2",
+"status": "PUBLISHED",
+"claim_id": "108445056e6d395ef8daa516",
+"rows_published": 30963,
+"unusual_share": 0.01775,
+"released_by": "",
+"published_at": "2026-12-16T23:17:18.810+00:00",
+"updated_at": "2026-12-16T23:17:18.810+00:00"
+},
+{
+"batch_id": "2021-03-17-w1",
+"status": "PUBLISHED",
+"claim_id": "7e596746cb9ea4fa3581047b",
+"rows_published": 20180,
+"unusual_share": 0.01675,
+"released_by": "",
+"published_at": "2026-12-16T23:17:18.343+00:00",
+"updated_at": "2026-12-16T23:17:18.343+00:00"
+},
+{
+"batch_id": "2021-03-17-w0",
+"status": "PUBLISHED",
+"claim_id": "843e0c184bad7059879f48ee",
+"rows_published": 1219,
+"unusual_share": 0.02133,
+"released_by": "",
+"published_at": "2026-12-16T23:17:17.899+00:00",
+"updated_at": "2026-12-16T23:17:17.899+00:00"
+},
+{
+"batch_id": "2021-03-16-w3",
+"status": "PUBLISHED",
+"claim_id": "8898f4e318b6dbcd21f93e14",
+"rows_published": 14783,
+"unusual_share": 0.01025,
+"released_by": "",
+"published_at": "2026-12-16T23:17:17.515+00:00",
+"updated_at": "2026-12-16T23:17:17.515+00:00"
+},
+{
+"batch_id": "2021-03-16-w2",
+"status": "PUBLISHED",
+"claim_id": "0bca396176a595879e150e13",
+"rows_published": 29401,
+"unusual_share": 0.01325,
+"released_by": "",
+"published_at": "2026-12-16T23:17:17.020+00:00",
+"updated_at": "2026-12-16T23:17:17.020+00:00"
+},
+{
+"batch_id": "2021-03-16-w1",
+"status": "PUBLISHED",
+"claim_id": "0f7d60e3cc10aad0374cb925",
+"rows_published": 19953,
+"unusual_share": 0.01125,
+"released_by": "",
+"published_at": "2026-12-16T23:17:16.558+00:00",
+"updated_at": "2026-12-16T23:17:16.558+00:00"
+},
+{
+"batch_id": "2021-03-16-w0",
+"status": "PUBLISHED",
+"claim_id": "9f4e872f7600f9caee94c73e",
+"rows_published": 1103,
+"unusual_share": 0.02901,
+"released_by": "",
+"published_at": "2026-12-16T23:17:16.115+00:00",
+"updated_at": "2026-12-16T23:17:16.115+00:00"
+},
+{
+"batch_id": "2021-03-15-w3",
+"status": "PUBLISHED",
+"claim_id": "7a477bfcb9efb2dc518cd79e",
+"rows_published": 13214,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:17:15.742+00:00",
+"updated_at": "2026-12-16T23:17:15.742+00:00"
+},
+{
+"batch_id": "2021-03-15-w2",
+"status": "PUBLISHED",
+"claim_id": "4b64c54cc6c183ecbe0b7d98",
+"rows_published": 26921,
+"unusual_share": 0.012,
+"released_by": "",
+"published_at": "2026-12-16T23:17:15.305+00:00",
+"updated_at": "2026-12-16T23:17:15.305+00:00"
+},
+{
+"batch_id": "2021-03-15-w1",
+"status": "PUBLISHED",
+"claim_id": "46ea1eb618a2941b8d66aa60",
+"rows_published": 19742,
+"unusual_share": 0.01325,
+"released_by": "",
+"published_at": "2026-12-16T23:17:14.841+00:00",
+"updated_at": "2026-12-16T23:17:14.841+00:00"
+},
+{
+"batch_id": "2021-03-15-w0",
+"status": "PUBLISHED",
+"claim_id": "6a0bbaaa72d42281d67224f1",
+"rows_published": 1297,
+"unusual_share": 0.02236,
+"released_by": "",
+"published_at": "2026-12-16T23:17:14.466+00:00",
+"updated_at": "2026-12-16T23:17:14.466+00:00"
+},
+{
+"batch_id": "2021-03-14-w3",
+"status": "PUBLISHED",
+"claim_id": "0166dc408435fc613869565b",
+"rows_published": 11532,
+"unusual_share": 0.0155,
+"released_by": "",
+"published_at": "2026-12-16T23:17:14.098+00:00",
+"updated_at": "2026-12-16T23:17:14.098+00:00"
+},
+{
+"batch_id": "2021-03-14-w2",
+"status": "PUBLISHED",
+"claim_id": "5fd0359154946595cd7d0f6c",
+"rows_published": 21482,
+"unusual_share": 0.0145,
+"released_by": "",
+"published_at": "2026-12-16T23:17:13.631+00:00",
+"updated_at": "2026-12-16T23:17:13.631+00:00"
+},
+{
+"batch_id": "2021-03-14-w1",
+"status": "PUBLISHED",
+"claim_id": "5d38cd5e07234f8fb81091d6",
+"rows_published": 7910,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:17:13.239+00:00",
+"updated_at": "2026-12-16T23:17:13.239+00:00"
+},
+{
+"batch_id": "2021-03-14-w0",
+"status": "PUBLISHED",
+"claim_id": "3fb9b01d8ca56d405989f5eb",
+"rows_published": 2860,
+"unusual_share": 0.02692,
+"released_by": "",
+"published_at": "2026-12-16T23:17:12.751+00:00",
+"updated_at": "2026-12-16T23:17:12.751+00:00"
+},
+{
+"batch_id": "2021-03-13-w3",
+"status": "PUBLISHED",
+"claim_id": "f2a2db0383e5f8e60396a01e",
+"rows_published": 19820,
+"unusual_share": 0.01325,
+"released_by": "",
+"published_at": "2026-12-16T23:17:12.383+00:00",
+"updated_at": "2026-12-16T23:17:12.383+00:00"
+},
+{
+"batch_id": "2021-03-13-w2",
+"status": "PUBLISHED",
+"claim_id": "d50db258535e5c0a0b734bc4",
+"rows_published": 26588,
+"unusual_share": 0.01,
+"released_by": "",
+"published_at": "2026-12-16T23:17:11.929+00:00",
+"updated_at": "2026-12-16T23:17:11.929+00:00"
+},
+{
+"batch_id": "2021-03-13-w1",
+"status": "PUBLISHED",
+"claim_id": "d00bd4d96ac42cadc541a9db",
+"rows_published": 10886,
+"unusual_share": 0.01375,
+"released_by": "",
+"published_at": "2026-12-16T23:17:11.344+00:00",
+"updated_at": "2026-12-16T23:17:11.344+00:00"
+},
+{
+"batch_id": "2021-03-13-w0",
+"status": "PUBLISHED",
+"claim_id": "726e66f8ea4beda779a2ba4f",
+"rows_published": 3404,
+"unusual_share": 0.02233,
+"released_by": "",
+"published_at": "2026-12-16T23:17:10.924+00:00",
+"updated_at": "2026-12-16T23:17:10.924+00:00"
+},
+{
+"batch_id": "2021-03-12-w3",
+"status": "PUBLISHED",
+"claim_id": "e88ade724de0d87fc0ca85f5",
+"rows_published": 23000,
+"unusual_share": 0.01025,
+"released_by": "",
+"published_at": "2026-12-16T23:17:10.582+00:00",
+"updated_at": "2026-12-16T23:17:10.582+00:00"
+},
+{
+"batch_id": "2021-03-12-w2",
+"status": "PUBLISHED",
+"claim_id": "13877073e4d5cc8102b2e254",
+"rows_published": 29200,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:17:10.121+00:00",
+"updated_at": "2026-12-16T23:17:10.121+00:00"
+},
+{
+"batch_id": "2021-03-12-w1",
+"status": "PUBLISHED",
+"claim_id": "a10da2073eb7c776ddce57a9",
+"rows_published": 17634,
+"unusual_share": 0.01025,
+"released_by": "",
+"published_at": "2026-12-16T23:17:09.668+00:00",
+"updated_at": "2026-12-16T23:17:09.668+00:00"
+},
+{
+"batch_id": "2021-03-12-w0",
+"status": "PUBLISHED",
+"claim_id": "5660859fbce1bd0b747cabeb",
+"rows_published": 1594,
+"unusual_share": 0.0345,
+"released_by": "",
+"published_at": "2026-12-16T23:17:08.858+00:00",
+"updated_at": "2026-12-16T23:17:08.859+00:00"
+},
+{
+"batch_id": "2021-03-11-w3",
+"status": "PUBLISHED",
+"claim_id": "87c09bcfa76917a756084182",
+"rows_published": 18782,
+"unusual_share": 0.0145,
+"released_by": "",
+"published_at": "2026-12-16T23:17:08.488+00:00",
+"updated_at": "2026-12-16T23:17:08.488+00:00"
+},
+{
+"batch_id": "2021-03-11-w2",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:17:09.228+00:00",
+"claim_id": "408c2c0266f3248dd13408c9",
+"rows_published": 29369,
+"unusual_share": 0.018,
+"released_by": "",
+"published_at": "2026-12-16T23:17:09.228+00:00"
+},
+{
+"batch_id": "2021-03-11-w1",
+"status": "PUBLISHED",
+"claim_id": "1a187305624db51201dcf1d9",
+"rows_published": 18525,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:17:07.746+00:00",
+"updated_at": "2026-12-16T23:17:07.746+00:00"
+},
+{
+"batch_id": "2021-03-11-w0",
+"status": "PUBLISHED",
+"claim_id": "9487844b8b4dca466957167c",
+"rows_published": 1270,
+"unusual_share": 0.03465,
+"released_by": "",
+"published_at": "2026-12-16T23:17:07.354+00:00",
+"updated_at": "2026-12-16T23:17:07.354+00:00"
+},
+{
+"batch_id": "2021-03-10-w3",
+"status": "PUBLISHED",
+"claim_id": "58e185ebc849222301c7e7b3",
+"rows_published": 15839,
+"unusual_share": 0.01,
+"released_by": "",
+"published_at": "2026-12-16T23:17:07.025+00:00",
+"updated_at": "2026-12-16T23:17:07.025+00:00"
+},
+{
+"batch_id": "2021-03-10-w2",
+"status": "PUBLISHED",
+"claim_id": "abb45c5e8adc7b18fc372bae",
+"rows_published": 28350,
+"unusual_share": 0.018,
+"released_by": "",
+"published_at": "2026-12-16T23:17:06.585+00:00",
+"updated_at": "2026-12-16T23:17:06.585+00:00"
+},
+{
+"batch_id": "2021-03-10-w1",
+"status": "PUBLISHED",
+"claim_id": "94278e000875e30f03c889b1",
+"rows_published": 18561,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:17:06.138+00:00",
+"updated_at": "2026-12-16T23:17:06.138+00:00"
+},
+{
+"batch_id": "2021-03-10-w0",
+"status": "PUBLISHED",
+"claim_id": "a4f40c51659dd7be06187cdb",
+"rows_published": 1603,
+"unusual_share": 0.0262,
+"released_by": "",
+"published_at": "2026-12-16T23:17:05.734+00:00",
+"updated_at": "2026-12-16T23:17:05.734+00:00"
+},
+{
+"batch_id": "2021-03-09-w3",
+"status": "PUBLISHED",
+"claim_id": "ba963f616b3e404d2fb79077",
+"rows_published": 15289,
+"unusual_share": 0.01175,
+"released_by": "",
+"published_at": "2026-12-16T23:17:05.382+00:00",
+"updated_at": "2026-12-16T23:17:05.382+00:00"
+},
+{
+"batch_id": "2021-03-09-w2",
+"status": "PUBLISHED",
+"claim_id": "fc48979e6a40175f2ee8c841",
+"rows_published": 27057,
+"unusual_share": 0.02175,
+"released_by": "",
+"published_at": "2026-12-16T23:17:04.941+00:00",
+"updated_at": "2026-12-16T23:17:04.941+00:00"
+},
+{
+"batch_id": "2021-03-09-w1",
+"status": "PUBLISHED",
+"claim_id": "03c7959d07e4b342d631cc85",
+"rows_published": 18037,
+"unusual_share": 0.0145,
+"released_by": "",
+"published_at": "2026-12-16T23:17:04.523+00:00",
+"updated_at": "2026-12-16T23:17:04.523+00:00"
+},
+{
+"batch_id": "2021-03-09-w0",
+"status": "PUBLISHED",
+"claim_id": "ddc5a3621c6019c1edf23e57",
+"rows_published": 1459,
+"unusual_share": 0.02467,
+"released_by": "",
+"published_at": "2026-12-16T23:17:04.163+00:00",
+"updated_at": "2026-12-16T23:17:04.163+00:00"
+},
+{
+"batch_id": "2021-03-08-w3",
+"status": "PUBLISHED",
+"claim_id": "12754641ab4360b4d225aa95",
+"rows_published": 11779,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:17:03.855+00:00",
+"updated_at": "2026-12-16T23:17:03.855+00:00"
+},
+{
+"batch_id": "2021-03-08-w2",
+"status": "PUBLISHED",
+"claim_id": "ca1b3da6db9bae62f302124f",
+"rows_published": 24697,
+"unusual_share": 0.0185,
+"released_by": "",
+"published_at": "2026-12-16T23:17:03.481+00:00",
+"updated_at": "2026-12-16T23:17:03.481+00:00"
+},
+{
+"batch_id": "2021-03-08-w1",
+"status": "PUBLISHED",
+"claim_id": "1bff19db96948f37e7dead56",
+"rows_published": 18106,
+"unusual_share": 0.01675,
+"released_by": "",
+"published_at": "2026-12-16T23:17:03.100+00:00",
+"updated_at": "2026-12-16T23:17:03.100+00:00"
+},
+{
+"batch_id": "2021-03-08-w0",
+"status": "PUBLISHED",
+"claim_id": "b72ee46678e04fdf2bf47d3c",
+"rows_published": 1428,
+"unusual_share": 0.02591,
+"released_by": "",
+"published_at": "2026-12-16T23:17:02.735+00:00",
+"updated_at": "2026-12-16T23:17:02.735+00:00"
+},
+{
+"batch_id": "2021-03-07-w3",
+"status": "PUBLISHED",
+"claim_id": "a80ba2bd2bf36067998d257a",
+"rows_published": 9638,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:17:02.409+00:00",
+"updated_at": "2026-12-16T23:17:02.409+00:00"
+},
+{
+"batch_id": "2021-03-07-w2",
+"status": "PUBLISHED",
+"claim_id": "4b465c08175fc7c100292447",
+"rows_published": 18951,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:17:02.016+00:00",
+"updated_at": "2026-12-16T23:17:02.016+00:00"
+},
+{
+"batch_id": "2021-03-07-w1",
+"status": "PUBLISHED",
+"claim_id": "be8e30e132aee01bccdb77c6",
+"rows_published": 7493,
+"unusual_share": 0.0205,
+"released_by": "",
+"published_at": "2026-12-16T23:17:01.598+00:00",
+"updated_at": "2026-12-16T23:17:01.598+00:00"
+},
+{
+"batch_id": "2021-03-07-w0",
+"status": "PUBLISHED",
+"claim_id": "4c959b56eca3d0d1786b2649",
+"rows_published": 2695,
+"unusual_share": 0.02189,
+"released_by": "",
+"published_at": "2026-12-16T23:17:01.211+00:00",
+"updated_at": "2026-12-16T23:17:01.211+00:00"
+},
+{
+"batch_id": "2021-03-06-w3",
+"status": "PUBLISHED",
+"claim_id": "959f2d7d0a4ebaad61693e51",
+"rows_published": 17126,
+"unusual_share": 0.0105,
+"released_by": "",
+"published_at": "2026-12-16T23:17:00.841+00:00",
+"updated_at": "2026-12-16T23:17:00.841+00:00"
+},
+{
+"batch_id": "2021-03-06-w2",
+"status": "PUBLISHED",
+"claim_id": "d3de1979189d4e15182f3042",
+"rows_published": 24739,
+"unusual_share": 0.01125,
+"released_by": "",
+"published_at": "2026-12-16T23:17:00.324+00:00",
+"updated_at": "2026-12-16T23:17:00.324+00:00"
+},
+{
+"batch_id": "2021-03-06-w1",
+"status": "PUBLISHED",
+"claim_id": "886d47f44502c63758a4b813",
+"rows_published": 10505,
+"unusual_share": 0.0075,
+"released_by": "",
+"published_at": "2026-12-16T23:16:59.850+00:00",
+"updated_at": "2026-12-16T23:16:59.850+00:00"
+},
+{
+"batch_id": "2021-03-06-w0",
+"status": "PUBLISHED",
+"claim_id": "84000523af4d87d4182a0acf",
+"rows_published": 2479,
+"unusual_share": 0.0238,
+"released_by": "",
+"published_at": "2026-12-16T23:16:59.441+00:00",
+"updated_at": "2026-12-16T23:16:59.441+00:00"
+},
+{
+"batch_id": "2021-03-05-w3",
+"status": "PUBLISHED",
+"claim_id": "e282a3962f0288e3cb4d4698",
+"rows_published": 20189,
+"unusual_share": 0.0115,
+"released_by": "",
+"published_at": "2026-12-16T23:16:59.064+00:00",
+"updated_at": "2026-12-16T23:16:59.064+00:00"
+},
+{
+"batch_id": "2021-03-05-w2",
+"status": "PUBLISHED",
+"claim_id": "e1a282c090070c85f086c568",
+"rows_published": 28895,
+"unusual_share": 0.01575,
+"released_by": "",
+"published_at": "2026-12-16T23:16:58.552+00:00",
+"updated_at": "2026-12-16T23:16:58.553+00:00"
+},
+{
+"batch_id": "2021-03-05-w1",
+"status": "PUBLISHED",
+"claim_id": "f45f90fdcd0aa26152e79d92",
+"rows_published": 18899,
+"unusual_share": 0.01325,
+"released_by": "",
+"published_at": "2026-12-16T23:16:58.144+00:00",
+"updated_at": "2026-12-16T23:16:58.144+00:00"
+},
+{
+"batch_id": "2021-03-05-w0",
+"status": "PUBLISHED",
+"claim_id": "fbd9d7f984121e85d3c03c46",
+"rows_published": 1330,
+"unusual_share": 0.03008,
+"released_by": "",
+"published_at": "2026-12-16T23:16:57.771+00:00",
+"updated_at": "2026-12-16T23:16:57.771+00:00"
+},
+{
+"batch_id": "2021-03-04-w3",
+"status": "PUBLISHED",
+"claim_id": "e6aeff4471e4ea742bcf90a3",
+"rows_published": 17069,
+"unusual_share": 0.00775,
+"released_by": "",
+"published_at": "2026-12-16T23:16:57.461+00:00",
+"updated_at": "2026-12-16T23:16:57.461+00:00"
+},
+{
+"batch_id": "2021-03-04-w2",
+"status": "PUBLISHED",
+"claim_id": "4fa96f6449656c87bab4ebcc",
+"rows_published": 29508,
+"unusual_share": 0.0155,
+"released_by": "",
+"published_at": "2026-12-16T23:16:57.048+00:00",
+"updated_at": "2026-12-16T23:16:57.048+00:00"
+},
+{
+"batch_id": "2021-03-04-w1",
+"status": "PUBLISHED",
+"claim_id": "0fc39213d226ba7335b21360",
+"rows_published": 19088,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:16:56.639+00:00",
+"updated_at": "2026-12-16T23:16:56.639+00:00"
+},
+{
+"batch_id": "2021-03-04-w0",
+"status": "PUBLISHED",
+"claim_id": "50664c2812d0246a0af6f1f0",
+"rows_published": 1245,
+"unusual_share": 0.03614,
+"released_by": "",
+"published_at": "2026-12-16T23:16:56.276+00:00",
+"updated_at": "2026-12-16T23:16:56.276+00:00"
+},
+{
+"batch_id": "2021-03-03-w3",
+"status": "PUBLISHED",
+"claim_id": "076bcbbe0ad71a6f3c5d8157",
+"rows_published": 15070,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:16:55.964+00:00",
+"updated_at": "2026-12-16T23:16:55.964+00:00"
+},
+{
+"batch_id": "2021-03-03-w2",
+"status": "PUBLISHED",
+"claim_id": "cce212ead6348e83316eb9ed",
+"rows_published": 27705,
+"unusual_share": 0.01925,
+"released_by": "",
+"published_at": "2026-12-16T23:16:55.565+00:00",
+"updated_at": "2026-12-16T23:16:55.565+00:00"
+},
+{
+"batch_id": "2021-03-03-w1",
+"status": "PUBLISHED",
+"claim_id": "f9c44864b9b96f6b450ecf1a",
+"rows_published": 19119,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:16:55.168+00:00",
+"updated_at": "2026-12-16T23:16:55.168+00:00"
+},
+{
+"batch_id": "2021-03-03-w0",
+"status": "PUBLISHED",
+"claim_id": "0203fa3ed88d731cb936eae8",
+"rows_published": 1144,
+"unusual_share": 0.03234,
+"released_by": "",
+"published_at": "2026-12-16T23:16:54.814+00:00",
+"updated_at": "2026-12-16T23:16:54.814+00:00"
+},
+{
+"batch_id": "2021-03-02-w3",
+"status": "PUBLISHED",
+"claim_id": "c10678d54ea909edc3af0ba5",
+"rows_published": 13780,
+"unusual_share": 0.013,
+"released_by": "",
+"published_at": "2026-12-16T23:16:54.167+00:00",
+"updated_at": "2026-12-16T23:16:54.167+00:00"
+},
+{
+"batch_id": "2021-03-02-w2",
+"status": "PUBLISHED",
+"claim_id": "38f1ea563988e4994ca04ae3",
+"rows_published": 27236,
+"unusual_share": 0.01975,
+"released_by": "",
+"published_at": "2026-12-16T23:16:53.750+00:00",
+"updated_at": "2026-12-16T23:16:53.750+00:00"
+},
+{
+"batch_id": "2021-03-02-w1",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:54.467+00:00",
+"claim_id": "7897f7ec5ca003a094aa2a5a",
+"rows_published": 19562,
+"unusual_share": 0.01225,
+"released_by": "",
+"published_at": "2026-12-16T23:16:54.467+00:00"
+},
+{
+"batch_id": "2021-03-02-w0",
+"status": "PUBLISHED",
+"claim_id": "1e34fcfd4630011b942822e6",
+"rows_published": 1092,
+"unusual_share": 0.02564,
+"released_by": "",
+"published_at": "2026-12-16T23:16:52.959+00:00",
+"updated_at": "2026-12-16T23:16:52.959+00:00"
+},
+{
+"batch_id": "2021-03-01-w3",
+"status": "PUBLISHED",
+"claim_id": "83cc36d4851f48e3cfdd33bf",
+"rows_published": 11761,
+"unusual_share": 0.01575,
+"released_by": "",
+"published_at": "2026-12-16T23:16:52.635+00:00",
+"updated_at": "2026-12-16T23:16:52.635+00:00"
+},
+{
+"batch_id": "2021-03-01-w2",
+"status": "PUBLISHED",
+"claim_id": "80f75dd99677d3f3cc5a29c7",
+"rows_published": 23922,
+"unusual_share": 0.0175,
+"released_by": "",
+"published_at": "2026-12-16T23:16:52.208+00:00",
+"updated_at": "2026-12-16T23:16:52.208+00:00"
+},
+{
+"batch_id": "2021-03-01-w1",
+"status": "PUBLISHED",
+"claim_id": "91af55db06c2b91a06717423",
+"rows_published": 17814,
+"unusual_share": 0.019,
+"released_by": "",
+"published_at": "2026-12-16T23:16:51.785+00:00",
+"updated_at": "2026-12-16T23:16:51.785+00:00"
+},
+{
+"batch_id": "2021-03-01-w0",
+"status": "PUBLISHED",
+"claim_id": "ad0a79e55d92c31ac3c65652",
+"rows_published": 1107,
+"unusual_share": 0.03884,
+"released_by": "",
+"published_at": "2026-12-16T23:16:51.402+00:00",
+"updated_at": "2026-12-16T23:16:51.402+00:00"
+},
+{
+"batch_id": "2021-02-28-w3",
+"status": "PUBLISHED",
+"claim_id": "6a9f99e42990847c9b620204",
+"rows_published": 8433,
+"unusual_share": 0.02025,
+"released_by": "",
+"published_at": "2026-12-16T23:16:50.997+00:00",
+"updated_at": "2026-12-16T23:16:50.997+00:00"
+},
+{
+"batch_id": "2021-02-28-w2",
+"status": "PUBLISHED",
+"claim_id": "26c1b5671f0928bd5c0427a8",
+"rows_published": 18885,
+"unusual_share": 0.0125,
+"released_by": "",
+"published_at": "2026-12-16T23:16:50.595+00:00",
+"updated_at": "2026-12-16T23:16:50.595+00:00"
+},
+{
+"batch_id": "2021-02-28-w1",
+"status": "PUBLISHED",
+"claim_id": "e78964057441aef49befb220",
+"rows_published": 7426,
+"unusual_share": 0.0135,
+"released_by": "",
+"published_at": "2026-12-16T23:16:50.213+00:00",
+"updated_at": "2026-12-16T23:16:50.213+00:00"
+},
+{
+"batch_id": "2021-02-28-w0",
+"status": "PUBLISHED",
+"claim_id": "a12f0c780bcd20770346e717",
+"rows_published": 2700,
+"unusual_share": 0.03111,
+"released_by": "",
+"published_at": "2026-12-16T23:16:49.879+00:00",
+"updated_at": "2026-12-16T23:16:49.879+00:00"
+},
+{
+"batch_id": "2021-02-27-w3",
+"status": "PUBLISHED",
+"claim_id": "84f851bed05b3a18d6c7a9d4",
+"rows_published": 15656,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:16:49.551+00:00",
+"updated_at": "2026-12-16T23:16:49.551+00:00"
+},
+{
+"batch_id": "2021-02-27-w2",
+"status": "PUBLISHED",
+"claim_id": "a9dd93eb139ba0edd42fb810",
+"rows_published": 20506,
+"unusual_share": 0.0145,
+"released_by": "",
+"published_at": "2026-12-16T23:16:49.178+00:00",
+"updated_at": "2026-12-16T23:16:49.178+00:00"
+},
+{
+"batch_id": "2021-02-27-w1",
+"status": "PUBLISHED",
+"claim_id": "b0a0a99b4e52b591f4b67379",
+"rows_published": 10265,
+"unusual_share": 0.0185,
+"released_by": "",
+"published_at": "2026-12-16T23:16:48.792+00:00",
+"updated_at": "2026-12-16T23:16:48.792+00:00"
+},
+{
+"batch_id": "2021-02-27-w0",
+"status": "PUBLISHED",
+"claim_id": "e031c147fe81bebac04cf886",
+"rows_published": 2346,
+"unusual_share": 0.0324,
+"released_by": "",
+"published_at": "2026-12-16T23:16:48.416+00:00",
+"updated_at": "2026-12-16T23:16:48.416+00:00"
+},
+{
+"batch_id": "2021-02-26-w3",
+"status": "PUBLISHED",
+"claim_id": "2a2eb4ee05127b2e4172bb57",
+"rows_published": 18657,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:16:48.077+00:00",
+"updated_at": "2026-12-16T23:16:48.077+00:00"
+},
+{
+"batch_id": "2021-02-26-w2",
+"status": "PUBLISHED",
+"claim_id": "feb200fc2f5d8ecd23e61888",
+"rows_published": 27351,
+"unusual_share": 0.02175,
+"released_by": "",
+"published_at": "2026-12-16T23:16:47.648+00:00",
+"updated_at": "2026-12-16T23:16:47.648+00:00"
+},
+{
+"batch_id": "2021-02-26-w1",
+"status": "PUBLISHED",
+"claim_id": "60234a8badbb3d206681802c",
+"rows_published": 17773,
+"unusual_share": 0.0185,
+"released_by": "",
+"published_at": "2026-12-16T23:16:47.260+00:00",
+"updated_at": "2026-12-16T23:16:47.260+00:00"
+},
+{
+"batch_id": "2021-02-26-w0",
+"status": "PUBLISHED",
+"claim_id": "354ef4115f2608a29ca6e9da",
+"rows_published": 1339,
+"unusual_share": 0.04033,
+"released_by": "",
+"published_at": "2026-12-16T23:16:46.934+00:00",
+"updated_at": "2026-12-16T23:16:46.934+00:00"
+},
+{
+"batch_id": "2021-02-25-w3",
+"status": "PUBLISHED",
+"claim_id": "b6021e6d32527bf043ff59d6",
+"rows_published": 15091,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:16:46.642+00:00",
+"updated_at": "2026-12-16T23:16:46.642+00:00"
+},
+{
+"batch_id": "2021-02-25-w2",
+"status": "PUBLISHED",
+"claim_id": "eaad3c6cb9bd4615520061f5",
+"rows_published": 27040,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:16:46.272+00:00",
+"updated_at": "2026-12-16T23:16:46.272+00:00"
+},
+{
+"batch_id": "2021-02-25-w1",
+"status": "PUBLISHED",
+"claim_id": "4c9758151f85a98f1f665d7d",
+"rows_published": 18456,
+"unusual_share": 0.017,
+"released_by": "",
+"published_at": "2026-12-16T23:16:45.483+00:00",
+"updated_at": "2026-12-16T23:16:45.483+00:00"
+},
+{
+"batch_id": "2021-02-25-w0",
+"status": "PUBLISHED",
+"claim_id": "d270515a090090af559864bc",
+"rows_published": 1191,
+"unusual_share": 0.0361,
+"released_by": "",
+"published_at": "2026-12-16T23:16:45.125+00:00",
+"updated_at": "2026-12-16T23:16:45.125+00:00"
+},
+{
+"batch_id": "2021-02-24-w3",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:45.738+00:00",
+"claim_id": "9f2e2301d09e54121a315ef9",
+"rows_published": 14347,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:16:45.738+00:00"
+},
+{
+"batch_id": "2021-02-24-w2",
+"status": "PUBLISHED",
+"claim_id": "571a9a43b57dca09228aac14",
+"rows_published": 26266,
+"unusual_share": 0.01775,
+"released_by": "",
+"published_at": "2026-12-16T23:16:44.364+00:00",
+"updated_at": "2026-12-16T23:16:44.364+00:00"
+},
+{
+"batch_id": "2021-02-24-w1",
+"status": "PUBLISHED",
+"claim_id": "2793ec377b90de779d74b36d",
+"rows_published": 17916,
+"unusual_share": 0.0175,
+"released_by": "",
+"published_at": "2026-12-16T23:16:43.839+00:00",
+"updated_at": "2026-12-16T23:16:43.839+00:00"
+},
+{
+"batch_id": "2021-02-24-w0",
+"status": "PUBLISHED",
+"claim_id": "32901b92ab99a89842acf687",
+"rows_published": 1155,
+"unusual_share": 0.04416,
+"released_by": "",
+"published_at": "2026-12-16T23:16:43.488+00:00",
+"updated_at": "2026-12-16T23:16:43.488+00:00"
+},
+{
+"batch_id": "2021-02-23-w3",
+"status": "PUBLISHED",
+"claim_id": "2b1b83e0ed86d9e075ecc647",
+"rows_published": 12175,
+"unusual_share": 0.0135,
+"released_by": "",
+"published_at": "2026-12-16T23:16:43.162+00:00",
+"updated_at": "2026-12-16T23:16:43.162+00:00"
+},
+{
+"batch_id": "2021-02-23-w2",
+"status": "PUBLISHED",
+"claim_id": "7e76e4a1ede6cf7576207d45",
+"rows_published": 25727,
+"unusual_share": 0.0135,
+"released_by": "",
+"published_at": "2026-12-16T23:16:42.768+00:00",
+"updated_at": "2026-12-16T23:16:42.768+00:00"
+},
+{
+"batch_id": "2021-02-23-w1",
+"status": "PUBLISHED",
+"claim_id": "2becdb98512467bbcbb5ae65",
+"rows_published": 18049,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:16:42.372+00:00",
+"updated_at": "2026-12-16T23:16:42.372+00:00"
+},
+{
+"batch_id": "2021-02-23-w0",
+"status": "PUBLISHED",
+"claim_id": "10b8bef583e7375b96090616",
+"rows_published": 954,
+"unusual_share": 0.03145,
+"released_by": "",
+"published_at": "2026-12-16T23:16:42.001+00:00",
+"updated_at": "2026-12-16T23:16:42.001+00:00"
+},
+{
+"batch_id": "2021-02-22-w3",
+"status": "PUBLISHED",
+"claim_id": "0d64a4155ff5e0946d229c67",
+"rows_published": 9153,
+"unusual_share": 0.01625,
+"released_by": "",
+"published_at": "2026-12-16T23:16:41.655+00:00",
+"updated_at": "2026-12-16T23:16:41.655+00:00"
+},
+{
+"batch_id": "2021-02-22-w2",
+"status": "PUBLISHED",
+"claim_id": "8748973efe318cadbee74641",
+"rows_published": 23060,
+"unusual_share": 0.01975,
+"released_by": "",
+"published_at": "2026-12-16T23:16:41.188+00:00",
+"updated_at": "2026-12-16T23:16:41.188+00:00"
+},
+{
+"batch_id": "2021-02-22-w1",
+"status": "PUBLISHED",
+"claim_id": "322580c50cc8bb16c1fccfa3",
+"rows_published": 17198,
+"unusual_share": 0.012,
+"released_by": "",
+"published_at": "2026-12-16T23:16:40.702+00:00",
+"updated_at": "2026-12-16T23:16:40.702+00:00"
+},
+{
+"batch_id": "2021-02-22-w0",
+"status": "PUBLISHED",
+"claim_id": "4e9a3aab8eec4baa101c7ff3",
+"rows_published": 1109,
+"unusual_share": 0.03877,
+"released_by": "",
+"published_at": "2026-12-16T23:16:40.263+00:00",
+"updated_at": "2026-12-16T23:16:40.263+00:00"
+},
+{
+"batch_id": "2021-02-21-w3",
+"status": "PUBLISHED",
+"claim_id": "43e6843cd36e45bbc4e2e049",
+"rows_published": 8784,
+"unusual_share": 0.018,
+"released_by": "",
+"published_at": "2026-12-16T23:16:39.887+00:00",
+"updated_at": "2026-12-16T23:16:39.887+00:00"
+},
+{
+"batch_id": "2021-02-21-w2",
+"status": "PUBLISHED",
+"claim_id": "8657549aa4c2db8dd9fe038d",
+"rows_published": 18140,
+"unusual_share": 0.011,
+"released_by": "",
+"published_at": "2026-12-16T23:16:39.409+00:00",
+"updated_at": "2026-12-16T23:16:39.409+00:00"
+},
+{
+"batch_id": "2021-02-21-w1",
+"status": "PUBLISHED",
+"claim_id": "9163eb5efd1a89e2597b41f3",
+"rows_published": 7234,
+"unusual_share": 0.0195,
+"released_by": "",
+"published_at": "2026-12-16T23:16:39.013+00:00",
+"updated_at": "2026-12-16T23:16:39.013+00:00"
+},
+{
+"batch_id": "2021-02-21-w0",
+"status": "PUBLISHED",
+"claim_id": "583d5df98106e163d5df9d37",
+"rows_published": 2785,
+"unusual_share": 0.02837,
+"released_by": "",
+"published_at": "2026-12-16T23:16:38.657+00:00",
+"updated_at": "2026-12-16T23:16:38.657+00:00"
+},
+{
+"batch_id": "2021-02-20-w3",
+"status": "PUBLISHED",
+"claim_id": "6ed4d4ecc382246f51ee896e",
+"rows_published": 15959,
+"unusual_share": 0.016,
+"released_by": "",
+"published_at": "2026-12-16T23:16:38.354+00:00",
+"updated_at": "2026-12-16T23:16:38.354+00:00"
+},
+{
+"batch_id": "2021-02-20-w2",
+"status": "PUBLISHED",
+"claim_id": "9e91c4796cefd24a134c625e",
+"rows_published": 22897,
+"unusual_share": 0.01075,
+"released_by": "",
+"published_at": "2026-12-16T23:16:37.954+00:00",
+"updated_at": "2026-12-16T23:16:37.954+00:00"
+},
+{
+"batch_id": "2021-02-20-w1",
+"status": "PUBLISHED",
+"claim_id": "66a8f37b416186d1c604e6b4",
+"rows_published": 9905,
+"unusual_share": 0.01175,
+"released_by": "",
+"published_at": "2026-12-16T23:16:37.526+00:00",
+"updated_at": "2026-12-16T23:16:37.526+00:00"
+},
+{
+"batch_id": "2021-02-20-w0",
+"status": "PUBLISHED",
+"claim_id": "66f0725afe0cc45f460a07d3",
+"rows_published": 2376,
+"unusual_share": 0.03325,
+"released_by": "",
+"published_at": "2026-12-16T23:16:36.714+00:00",
+"updated_at": "2026-12-16T23:16:36.714+00:00"
+},
+{
+"batch_id": "2021-02-19-w3",
+"status": "PUBLISHED",
+"claim_id": "fab713cc177572329104aa41",
+"rows_published": 14663,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:16:36.383+00:00",
+"updated_at": "2026-12-16T23:16:36.383+00:00"
+},
+{
+"batch_id": "2021-02-19-w2",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:37.025+00:00",
+"claim_id": "0b24bee83c2044abbee7b1c5",
+"rows_published": 22203,
+"unusual_share": 0.0185,
+"released_by": "",
+"published_at": "2026-12-16T23:16:37.025+00:00"
+},
+{
+"batch_id": "2021-02-19-w1",
+"status": "PUBLISHED",
+"claim_id": "c3880585d3aac5bcde2729f0",
+"rows_published": 14828,
+"unusual_share": 0.01225,
+"released_by": "",
+"published_at": "2026-12-16T23:16:35.605+00:00",
+"updated_at": "2026-12-16T23:16:35.605+00:00"
+},
+{
+"batch_id": "2021-02-19-w0",
+"status": "PUBLISHED",
+"claim_id": "73c0409a45408503c8520853",
+"rows_published": 1136,
+"unusual_share": 0.04665,
+"released_by": "",
+"published_at": "2026-12-16T23:16:35.294+00:00",
+"updated_at": "2026-12-16T23:16:35.294+00:00"
+},
+{
+"batch_id": "2021-02-18-w3",
+"status": "PUBLISHED",
+"claim_id": "45c274e4180b3d5925e93065",
+"rows_published": 8714,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:16:35.004+00:00",
+"updated_at": "2026-12-16T23:16:35.004+00:00"
+},
+{
+"batch_id": "2021-02-18-w2",
+"status": "PUBLISHED",
+"claim_id": "089bf486d22693d17443bc4b",
+"rows_published": 14744,
+"unusual_share": 0.01925,
+"released_by": "",
+"published_at": "2026-12-16T23:16:34.533+00:00",
+"updated_at": "2026-12-16T23:16:34.533+00:00"
+},
+{
+"batch_id": "2021-02-18-w1",
+"status": "PUBLISHED",
+"claim_id": "164781f4a271e7e2487defb2",
+"rows_published": 13273,
+"unusual_share": 0.011,
+"released_by": "",
+"published_at": "2026-12-16T23:16:34.136+00:00",
+"updated_at": "2026-12-16T23:16:34.136+00:00"
+},
+{
+"batch_id": "2021-02-18-w0",
+"status": "PUBLISHED",
+"claim_id": "de5233d7e30025b868775b22",
+"rows_published": 1177,
+"unusual_share": 0.03908,
+"released_by": "",
+"published_at": "2026-12-16T23:16:33.804+00:00",
+"updated_at": "2026-12-16T23:16:33.804+00:00"
+},
+{
+"batch_id": "2021-02-17-w3",
+"status": "PUBLISHED",
+"claim_id": "0a050077c9da6044e197ad36",
+"rows_published": 13835,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:16:33.506+00:00",
+"updated_at": "2026-12-16T23:16:33.507+00:00"
+},
+{
+"batch_id": "2021-02-17-w2",
+"status": "PUBLISHED",
+"claim_id": "afefa346645cee460b0bc5f1",
+"rows_published": 26536,
+"unusual_share": 0.01475,
+"released_by": "",
+"published_at": "2026-12-16T23:16:33.119+00:00",
+"updated_at": "2026-12-16T23:16:33.119+00:00"
+},
+{
+"batch_id": "2021-02-17-w1",
+"status": "PUBLISHED",
+"claim_id": "401e646856d4294a4b0dd573",
+"rows_published": 18452,
+"unusual_share": 0.0185,
+"released_by": "",
+"published_at": "2026-12-16T23:16:32.716+00:00",
+"updated_at": "2026-12-16T23:16:32.716+00:00"
+},
+{
+"batch_id": "2021-02-17-w0",
+"status": "PUBLISHED",
+"claim_id": "1a12137c4934d9a9b4070f71",
+"rows_published": 1093,
+"unusual_share": 0.03843,
+"released_by": "",
+"published_at": "2026-12-16T23:16:32.351+00:00",
+"updated_at": "2026-12-16T23:16:32.351+00:00"
+},
+{
+"batch_id": "2021-02-16-w3",
+"status": "PUBLISHED",
+"claim_id": "3e6892b3805921d0bc54225d",
+"rows_published": 11339,
+"unusual_share": 0.0115,
+"released_by": "",
+"published_at": "2026-12-16T23:16:32.020+00:00",
+"updated_at": "2026-12-16T23:16:32.020+00:00"
+},
+{
+"batch_id": "2021-02-16-w2",
+"status": "PUBLISHED",
+"claim_id": "a0fa646b6fc2e6493a82a0f8",
+"rows_published": 22584,
+"unusual_share": 0.0195,
+"released_by": "",
+"published_at": "2026-12-16T23:16:31.658+00:00",
+"updated_at": "2026-12-16T23:16:31.658+00:00"
+},
+{
+"batch_id": "2021-02-16-w1",
+"status": "PUBLISHED",
+"claim_id": "53b7abde08d5fdba5b489d6e",
+"rows_published": 15961,
+"unusual_share": 0.01875,
+"released_by": "",
+"published_at": "2026-12-16T23:16:31.244+00:00",
+"updated_at": "2026-12-16T23:16:31.244+00:00"
+},
+{
+"batch_id": "2021-02-16-w0",
+"status": "PUBLISHED",
+"claim_id": "6c69de827737947c1d2c9581",
+"rows_published": 1082,
+"unusual_share": 0.04067,
+"released_by": "",
+"published_at": "2026-12-16T23:16:30.866+00:00",
+"updated_at": "2026-12-16T23:16:30.866+00:00"
+},
+{
+"batch_id": "2021-02-15-w3",
+"status": "PUBLISHED",
+"claim_id": "be95545fa445a45a6ab8e191",
+"rows_published": 8425,
+"unusual_share": 0.0185,
+"released_by": "",
+"published_at": "2026-12-16T23:16:30.575+00:00",
+"updated_at": "2026-12-16T23:16:30.575+00:00"
+},
+{
+"batch_id": "2021-02-15-w2",
+"status": "PUBLISHED",
+"claim_id": "d26bce19e20c834950f1bca3",
+"rows_published": 20022,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:16:30.238+00:00",
+"updated_at": "2026-12-16T23:16:30.238+00:00"
+},
+{
+"batch_id": "2021-02-15-w1",
+"status": "PUBLISHED",
+"claim_id": "3f1caa22c6cfeeacbe6644db",
+"rows_published": 10445,
+"unusual_share": 0.013,
+"released_by": "",
+"published_at": "2026-12-16T23:16:29.882+00:00",
+"updated_at": "2026-12-16T23:16:29.882+00:00"
+},
+{
+"batch_id": "2021-02-15-w0",
+"status": "PUBLISHED",
+"claim_id": "56ddb52c98d013f9b349549f",
+"rows_published": 1270,
+"unusual_share": 0.03228,
+"released_by": "",
+"published_at": "2026-12-16T23:16:29.577+00:00",
+"updated_at": "2026-12-16T23:16:29.577+00:00"
+},
+{
+"batch_id": "2021-02-14-w3",
+"status": "PUBLISHED",
+"claim_id": "8a964a99e0b256d7dbba8099",
+"rows_published": 11723,
+"unusual_share": 0.01475,
+"released_by": "",
+"published_at": "2026-12-16T23:16:29.208+00:00",
+"updated_at": "2026-12-16T23:16:29.208+00:00"
+},
+{
+"batch_id": "2021-02-14-w2",
+"status": "PUBLISHED",
+"claim_id": "868628e447092df05ea71335",
+"rows_published": 19120,
+"unusual_share": 0.01225,
+"released_by": "",
+"published_at": "2026-12-16T23:16:28.803+00:00",
+"updated_at": "2026-12-16T23:16:28.803+00:00"
+},
+{
+"batch_id": "2021-02-14-w1",
+"status": "PUBLISHED",
+"claim_id": "5f9e0ed8e2c654cc05a833bc",
+"rows_published": 6917,
+"unusual_share": 0.01875,
+"released_by": "",
+"published_at": "2026-12-16T23:16:28.474+00:00",
+"updated_at": "2026-12-16T23:16:28.474+00:00"
+},
+{
+"batch_id": "2021-02-14-w0",
+"status": "PUBLISHED",
+"claim_id": "629c81726db456804701440b",
+"rows_published": 1719,
+"unusual_share": 0.0349,
+"released_by": "",
+"published_at": "2026-12-16T23:16:27.902+00:00",
+"updated_at": "2026-12-16T23:16:27.902+00:00"
+},
+{
+"batch_id": "2021-02-13-w3",
+"status": "PUBLISHED",
+"claim_id": "a89f6acdbb699a7563939294",
+"rows_published": 13380,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:16:27.646+00:00",
+"updated_at": "2026-12-16T23:16:27.646+00:00"
+},
+{
+"batch_id": "2021-02-13-w2",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:28.144+00:00",
+"claim_id": "1ea2b6639935f51bab769b90",
+"rows_published": 23005,
+"unusual_share": 0.01075,
+"released_by": "",
+"published_at": "2026-12-16T23:16:28.144+00:00"
+},
+{
+"batch_id": "2021-02-13-w1",
+"status": "PUBLISHED",
+"claim_id": "77093c2166d209800fb48504",
+"rows_published": 9832,
+"unusual_share": 0.01475,
+"released_by": "",
+"published_at": "2026-12-16T23:16:26.981+00:00",
+"updated_at": "2026-12-16T23:16:26.981+00:00"
+},
+{
+"batch_id": "2021-02-13-w0",
+"status": "PUBLISHED",
+"claim_id": "495d94cdcb8326b96cb1859a",
+"rows_published": 1899,
+"unusual_share": 0.03897,
+"released_by": "",
+"published_at": "2026-12-16T23:16:26.675+00:00",
+"updated_at": "2026-12-16T23:16:26.675+00:00"
+},
+{
+"batch_id": "2021-02-12-w3",
+"status": "PUBLISHED",
+"claim_id": "afdb7c66ea155f19fed70667",
+"rows_published": 17322,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:16:26.379+00:00",
+"updated_at": "2026-12-16T23:16:26.379+00:00"
+},
+{
+"batch_id": "2021-02-12-w2",
+"status": "PUBLISHED",
+"claim_id": "008a0afc2ac5d3dee3625bd6",
+"rows_published": 27865,
+"unusual_share": 0.0175,
+"released_by": "",
+"published_at": "2026-12-16T23:16:26.004+00:00",
+"updated_at": "2026-12-16T23:16:26.004+00:00"
+},
+{
+"batch_id": "2021-02-12-w1",
+"status": "PUBLISHED",
+"claim_id": "b8b4c72675676e7d99d838d6",
+"rows_published": 17032,
+"unusual_share": 0.016,
+"released_by": "",
+"published_at": "2026-12-16T23:16:25.616+00:00",
+"updated_at": "2026-12-16T23:16:25.616+00:00"
+},
+{
+"batch_id": "2021-02-12-w0",
+"status": "PUBLISHED",
+"claim_id": "baecc64cf3e1f04b5b6e2b8d",
+"rows_published": 1155,
+"unusual_share": 0.04242,
+"released_by": "",
+"published_at": "2026-12-16T23:16:25.271+00:00",
+"updated_at": "2026-12-16T23:16:25.271+00:00"
+},
+{
+"batch_id": "2021-02-11-w3",
+"status": "PUBLISHED",
+"claim_id": "c6fb6e77758a33cf99a89f0d",
+"rows_published": 12856,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:16:24.960+00:00",
+"updated_at": "2026-12-16T23:16:24.960+00:00"
+},
+{
+"batch_id": "2021-02-11-w2",
+"status": "PUBLISHED",
+"claim_id": "c3b88796a34f1ac84cb0244c",
+"rows_published": 26609,
+"unusual_share": 0.02025,
+"released_by": "",
+"published_at": "2026-12-16T23:16:24.568+00:00",
+"updated_at": "2026-12-16T23:16:24.568+00:00"
+},
+{
+"batch_id": "2021-02-11-w1",
+"status": "PUBLISHED",
+"claim_id": "5fc25d43d67886889016925b",
+"rows_published": 17943,
+"unusual_share": 0.0175,
+"released_by": "",
+"published_at": "2026-12-16T23:16:24.202+00:00",
+"updated_at": "2026-12-16T23:16:24.202+00:00"
+},
+{
+"batch_id": "2021-02-11-w0",
+"status": "PUBLISHED",
+"claim_id": "c313d8057d4fce82decf0e23",
+"rows_published": 995,
+"unusual_share": 0.02613,
+"released_by": "",
+"published_at": "2026-12-16T23:16:23.595+00:00",
+"updated_at": "2026-12-16T23:16:23.595+00:00"
+},
+{
+"batch_id": "2021-02-10-w3",
+"status": "PUBLISHED",
+"claim_id": "bf931af7f4767051f115f07f",
+"rows_published": 12303,
+"unusual_share": 0.017,
+"released_by": "",
+"published_at": "2026-12-16T23:16:23.021+00:00",
+"updated_at": "2026-12-16T23:16:23.021+00:00"
+},
+{
+"batch_id": "2021-02-10-w2",
+"status": "PUBLISHED",
+"claim_id": "223aec872a916dd5f53c9d43",
+"rows_published": 25812,
+"unusual_share": 0.0195,
+"released_by": "",
+"published_at": "2026-12-16T23:16:22.699+00:00",
+"updated_at": "2026-12-16T23:16:22.699+00:00"
+},
+{
+"batch_id": "2021-02-10-w1",
+"status": "PUBLISHED",
+"claim_id": "4672b5e07b15a204b61bdd32",
+"rows_published": 18430,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:16:23.279+00:00",
+"updated_at": "2026-12-16T23:16:23.279+00:00"
+},
+{
+"batch_id": "2021-02-10-w0",
+"status": "PUBLISHED",
+"claim_id": "2d615477545b28962a0e3da0",
+"rows_published": 989,
+"unusual_share": 0.03033,
+"released_by": "",
+"published_at": "2026-12-16T23:16:22.259+00:00",
+"updated_at": "2026-12-16T23:16:22.259+00:00"
+},
+{
+"batch_id": "2021-02-09-w3",
+"status": "PUBLISHED",
+"claim_id": "d5362b14f19ed8e52037de2d",
+"rows_published": 10706,
+"unusual_share": 0.01375,
+"released_by": "",
+"published_at": "2026-12-16T23:16:21.986+00:00",
+"updated_at": "2026-12-16T23:16:21.986+00:00"
+},
+{
+"batch_id": "2021-02-09-w2",
+"status": "PUBLISHED",
+"claim_id": "da0015f3361b404446f9bb73",
+"rows_published": 24052,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:16:21.612+00:00",
+"updated_at": "2026-12-16T23:16:21.612+00:00"
+},
+{
+"batch_id": "2021-02-09-w1",
+"status": "PUBLISHED",
+"claim_id": "e037c66198f1d36c02429484",
+"rows_published": 16811,
+"unusual_share": 0.017,
+"released_by": "",
+"published_at": "2026-12-16T23:16:21.179+00:00",
+"updated_at": "2026-12-16T23:16:21.179+00:00"
+},
+{
+"batch_id": "2021-02-09-w0",
+"status": "PUBLISHED",
+"claim_id": "5a1b0341f4aa1a7a75255ea4",
+"rows_published": 871,
+"unusual_share": 0.03674,
+"released_by": "",
+"published_at": "2026-12-16T23:16:20.820+00:00",
+"updated_at": "2026-12-16T23:16:20.820+00:00"
+},
+{
+"batch_id": "2021-02-08-w3",
+"status": "PUBLISHED",
+"claim_id": "a4e1b4c475cd3d77ce4d5079",
+"rows_published": 9849,
+"unusual_share": 0.01675,
+"released_by": "",
+"published_at": "2026-12-16T23:16:20.508+00:00",
+"updated_at": "2026-12-16T23:16:20.508+00:00"
+},
+{
+"batch_id": "2021-02-08-w2",
+"status": "PUBLISHED",
+"claim_id": "2b4c06cb158dfcef9c3fbd9b",
+"rows_published": 23101,
+"unusual_share": 0.02425,
+"released_by": "",
+"published_at": "2026-12-16T23:16:20.063+00:00",
+"updated_at": "2026-12-16T23:16:20.063+00:00"
+},
+{
+"batch_id": "2021-02-08-w1",
+"status": "PUBLISHED",
+"claim_id": "7d077b66ac4413548f697dd2",
+"rows_published": 17210,
+"unusual_share": 0.01225,
+"released_by": "",
+"published_at": "2026-12-16T23:16:19.561+00:00",
+"updated_at": "2026-12-16T23:16:19.561+00:00"
+},
+{
+"batch_id": "2021-02-08-w0",
+"status": "PUBLISHED",
+"claim_id": "4b22b4d2c74b0cb745df7833",
+"rows_published": 1271,
+"unusual_share": 0.04013,
+"released_by": "",
+"published_at": "2026-12-16T23:16:19.191+00:00",
+"updated_at": "2026-12-16T23:16:19.191+00:00"
+},
+{
+"batch_id": "2021-02-07-w3",
+"status": "PUBLISHED",
+"claim_id": "05e6775c5ac3429cf81fccff",
+"rows_published": 7612,
+"unusual_share": 0.017,
+"released_by": "",
+"published_at": "2026-12-16T23:16:18.875+00:00",
+"updated_at": "2026-12-16T23:16:18.875+00:00"
+},
+{
+"batch_id": "2021-02-07-w2",
+"status": "PUBLISHED",
+"claim_id": "dcb1d754d13c7024bb677b8b",
+"rows_published": 11871,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:16:18.569+00:00",
+"updated_at": "2026-12-16T23:16:18.569+00:00"
+},
+{
+"batch_id": "2021-02-07-w1",
+"status": "PUBLISHED",
+"claim_id": "7e3d9328d5fad1bd5dca2e5f",
+"rows_published": 5812,
+"unusual_share": 0.01225,
+"released_by": "",
+"published_at": "2026-12-16T23:16:17.957+00:00",
+"updated_at": "2026-12-16T23:16:17.957+00:00"
+},
+{
+"batch_id": "2021-02-07-w0",
+"status": "PUBLISHED",
+"claim_id": "06b77f600dd22e956ccdf125",
+"rows_published": 2082,
+"unusual_share": 0.03458,
+"released_by": "",
+"published_at": "2026-12-16T23:16:17.684+00:00",
+"updated_at": "2026-12-16T23:16:17.684+00:00"
+},
+{
+"batch_id": "2021-02-06-w3",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:18.210+00:00",
+"claim_id": "3e98b7fbab2177fd4377b555",
+"rows_published": 14061,
+"unusual_share": 0.017,
+"released_by": "",
+"published_at": "2026-12-16T23:16:18.210+00:00"
+},
+{
+"batch_id": "2021-02-06-w2",
+"status": "PUBLISHED",
+"claim_id": "fb94062e653f321783e71674",
+"rows_published": 23944,
+"unusual_share": 0.017,
+"released_by": "",
+"published_at": "2026-12-16T23:16:17.129+00:00",
+"updated_at": "2026-12-16T23:16:17.129+00:00"
+},
+{
+"batch_id": "2021-02-06-w1",
+"status": "PUBLISHED",
+"claim_id": "f9b75e56592ddf9af677eced",
+"rows_published": 10031,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:16:16.777+00:00",
+"updated_at": "2026-12-16T23:16:16.778+00:00"
+},
+{
+"batch_id": "2021-02-06-w0",
+"status": "PUBLISHED",
+"claim_id": "83445972e7a87c90c7af8d0e",
+"rows_published": 1752,
+"unusual_share": 0.03482,
+"released_by": "",
+"published_at": "2026-12-16T23:16:16.485+00:00",
+"updated_at": "2026-12-16T23:16:16.485+00:00"
+},
+{
+"batch_id": "2021-02-05-w3",
+"status": "PUBLISHED",
+"claim_id": "9a03137258d544d8c7d0c361",
+"rows_published": 14332,
+"unusual_share": 0.013,
+"released_by": "",
+"published_at": "2026-12-16T23:16:16.221+00:00",
+"updated_at": "2026-12-16T23:16:16.221+00:00"
+},
+{
+"batch_id": "2021-02-05-w2",
+"status": "PUBLISHED",
+"claim_id": "ab926dc9ace2fb94b1a24527",
+"rows_published": 24898,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:16:15.763+00:00",
+"updated_at": "2026-12-16T23:16:15.763+00:00"
+},
+{
+"batch_id": "2021-02-05-w1",
+"status": "PUBLISHED",
+"claim_id": "7165f899393c6173515b62bd",
+"rows_published": 17037,
+"unusual_share": 0.01625,
+"released_by": "",
+"published_at": "2026-12-16T23:16:15.346+00:00",
+"updated_at": "2026-12-16T23:16:15.346+00:00"
+},
+{
+"batch_id": "2021-02-05-w0",
+"status": "PUBLISHED",
+"claim_id": "9b1bfa5b42f5201114c0bce1",
+"rows_published": 1153,
+"unusual_share": 0.04337,
+"released_by": "",
+"published_at": "2026-12-16T23:16:15.060+00:00",
+"updated_at": "2026-12-16T23:16:15.060+00:00"
+},
+{
+"batch_id": "2021-02-04-w3",
+"status": "PUBLISHED",
+"claim_id": "832a984060a0e64e6d5fcc2b",
+"rows_published": 13774,
+"unusual_share": 0.01375,
+"released_by": "",
+"published_at": "2026-12-16T23:16:14.782+00:00",
+"updated_at": "2026-12-16T23:16:14.782+00:00"
+},
+{
+"batch_id": "2021-02-04-w2",
+"status": "PUBLISHED",
+"claim_id": "6e3cfbaf54479e8ce98d4772",
+"rows_published": 26403,
+"unusual_share": 0.013,
+"released_by": "",
+"published_at": "2026-12-16T23:16:14.407+00:00",
+"updated_at": "2026-12-16T23:16:14.407+00:00"
+},
+{
+"batch_id": "2021-02-04-w1",
+"status": "PUBLISHED",
+"claim_id": "57ffa6c8aac0f426a01e21c9",
+"rows_published": 17820,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:16:14.033+00:00",
+"updated_at": "2026-12-16T23:16:14.033+00:00"
+},
+{
+"batch_id": "2021-02-04-w0",
+"status": "PUBLISHED",
+"claim_id": "f1c102967b466900e1f5bc40",
+"rows_published": 1091,
+"unusual_share": 0.04583,
+"released_by": "",
+"published_at": "2026-12-16T23:16:13.718+00:00",
+"updated_at": "2026-12-16T23:16:13.718+00:00"
+},
+{
+"batch_id": "2021-02-03-w3",
+"status": "PUBLISHED",
+"claim_id": "707aa7148d4c8398053e01fa",
+"rows_published": 12497,
+"unusual_share": 0.0155,
+"released_by": "",
+"published_at": "2026-12-16T23:16:13.437+00:00",
+"updated_at": "2026-12-16T23:16:13.437+00:00"
+},
+{
+"batch_id": "2021-02-03-w2",
+"status": "PUBLISHED",
+"claim_id": "5600da2ead32c0d8aef6acc6",
+"rows_published": 25091,
+"unusual_share": 0.01625,
+"released_by": "",
+"published_at": "2026-12-16T23:16:13.071+00:00",
+"updated_at": "2026-12-16T23:16:13.071+00:00"
+},
+{
+"batch_id": "2021-02-03-w1",
+"status": "PUBLISHED",
+"claim_id": "ef0bcc1429f4c86e0bf0d8ca",
+"rows_published": 16637,
+"unusual_share": 0.02025,
+"released_by": "",
+"published_at": "2026-12-16T23:16:12.677+00:00",
+"updated_at": "2026-12-16T23:16:12.677+00:00"
+},
+{
+"batch_id": "2021-02-03-w0",
+"status": "PUBLISHED",
+"claim_id": "71d2d0a23fab648c82fcc2a9",
+"rows_published": 956,
+"unusual_share": 0.05021,
+"released_by": "",
+"published_at": "2026-12-16T23:16:12.370+00:00",
+"updated_at": "2026-12-16T23:16:12.370+00:00"
+},
+{
+"batch_id": "2021-02-02-w3",
+"status": "PUBLISHED",
+"claim_id": "d29dc8cb53ffe4688d9ca82f",
+"rows_published": 7803,
+"unusual_share": 0.0185,
+"released_by": "",
+"published_at": "2026-12-16T23:16:12.074+00:00",
+"updated_at": "2026-12-16T23:16:12.075+00:00"
+},
+{
+"batch_id": "2021-02-02-w2",
+"status": "PUBLISHED",
+"claim_id": "797720fa249b87ded4dc5c87",
+"rows_published": 13456,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:16:11.723+00:00",
+"updated_at": "2026-12-16T23:16:11.724+00:00"
+},
+{
+"batch_id": "2021-02-02-w1",
+"status": "PUBLISHED",
+"claim_id": "3e41a33847460d56d38ba2cb",
+"rows_published": 7367,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:16:11.369+00:00",
+"updated_at": "2026-12-16T23:16:11.369+00:00"
+},
+{
+"batch_id": "2021-02-02-w0",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:11.119+00:00",
+"claim_id": "a8daefb430a24ca3ce5e4d18",
+"rows_published": 278,
+"unusual_share": 0.07914,
+"released_by": "arn:aws:iam::123456789012:user/scripted-operator",
+"published_at": "2026-12-16T23:16:11.119+00:00"
+},
+{
+"batch_id": "2021-02-01-w3",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:10.717+00:00",
+"claim_id": "dd9f159322df6c3ce10d8c3f",
+"rows_published": 965,
+"unusual_share": 0.03731,
+"released_by": "arn:aws:iam::123456789012:user/scripted-operator",
+"published_at": "2026-12-16T23:16:10.717+00:00"
+},
+{
+"batch_id": "2021-02-01-w2",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:10.319+00:00",
+"claim_id": "54dc3420c6dcade50fd60c00",
+"rows_published": 2046,
+"unusual_share": 0.04888,
+"released_by": "arn:aws:iam::123456789012:user/scripted-operator",
+"published_at": "2026-12-16T23:16:10.319+00:00"
+},
+{
+"batch_id": "2021-02-01-w1",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:09.874+00:00",
+"claim_id": "d51bab0c570c20eb0fa75104",
+"rows_published": 3032,
+"unusual_share": 0.02935,
+"released_by": "arn:aws:iam::123456789012:user/scripted-operator",
+"published_at": "2026-12-16T23:16:09.874+00:00"
+},
+{
+"batch_id": "2021-02-01-w0",
+"status": "PUBLISHED",
+"claim_id": "6fadb8e859689f502d185824",
+"rows_published": 624,
+"unusual_share": 0.04808,
+"released_by": "",
+"published_at": "2026-12-16T23:16:09.428+00:00",
+"updated_at": "2026-12-16T23:16:09.428+00:00"
+},
+{
+"batch_id": "2021-01-31-w3",
+"status": "PUBLISHED",
+"claim_id": "a8a205200f681b7bdd53d34c",
+"rows_published": 6179,
+"unusual_share": 0.02175,
+"released_by": "",
+"published_at": "2026-12-16T23:16:09.095+00:00",
+"updated_at": "2026-12-16T23:16:09.095+00:00"
+},
+{
+"batch_id": "2021-01-31-w2",
+"status": "PUBLISHED",
+"claim_id": "fe5a816dc3505925b54ee8d0",
+"rows_published": 16431,
+"unusual_share": 0.01125,
+"released_by": "",
+"published_at": "2026-12-16T23:16:08.795+00:00",
+"updated_at": "2026-12-16T23:16:08.795+00:00"
+},
+{
+"batch_id": "2021-01-31-w1",
+"status": "PUBLISHED",
+"claim_id": "50064eb95940f22654b3a3b0",
+"rows_published": 6687,
+"unusual_share": 0.01375,
+"released_by": "",
+"published_at": "2026-12-16T23:16:08.424+00:00",
+"updated_at": "2026-12-16T23:16:08.424+00:00"
+},
+{
+"batch_id": "2021-01-31-w0",
+"status": "PUBLISHED",
+"claim_id": "6d9119057f127c7526e56b79",
+"rows_published": 1697,
+"unusual_share": 0.03418,
+"released_by": "",
+"published_at": "2026-12-16T23:16:08.087+00:00",
+"updated_at": "2026-12-16T23:16:08.087+00:00"
+},
+{
+"batch_id": "2021-01-30-w3",
+"status": "PUBLISHED",
+"claim_id": "9447aa9c888d654e24724539",
+"rows_published": 10169,
+"unusual_share": 0.0155,
+"released_by": "",
+"published_at": "2026-12-16T23:16:07.804+00:00",
+"updated_at": "2026-12-16T23:16:07.804+00:00"
+},
+{
+"batch_id": "2021-01-30-w2",
+"status": "PUBLISHED",
+"claim_id": "82f3b3c8e9c4c0309cb52105",
+"rows_published": 18951,
+"unusual_share": 0.0125,
+"released_by": "",
+"published_at": "2026-12-16T23:16:07.466+00:00",
+"updated_at": "2026-12-16T23:16:07.466+00:00"
+},
+{
+"batch_id": "2021-01-30-w1",
+"status": "PUBLISHED",
+"claim_id": "d0546b84749e351c6cb55a28",
+"rows_published": 8531,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:16:07.118+00:00",
+"updated_at": "2026-12-16T23:16:07.118+00:00"
+},
+{
+"batch_id": "2021-01-30-w0",
+"status": "PUBLISHED",
+"claim_id": "c37f9b12e8b288c155708e33",
+"rows_published": 1396,
+"unusual_share": 0.0351,
+"released_by": "",
+"published_at": "2026-12-16T23:16:06.812+00:00",
+"updated_at": "2026-12-16T23:16:06.812+00:00"
+},
+{
+"batch_id": "2021-01-29-w3",
+"status": "PUBLISHED",
+"claim_id": "21d2793eebf5e4fb00a98c55",
+"rows_published": 11961,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:16:06.544+00:00",
+"updated_at": "2026-12-16T23:16:06.544+00:00"
+},
+{
+"batch_id": "2021-01-29-w2",
+"status": "PUBLISHED",
+"claim_id": "ec7e56aaecbd4dcb1cdd0cd1",
+"rows_published": 24478,
+"unusual_share": 0.01175,
+"released_by": "",
+"published_at": "2026-12-16T23:16:06.193+00:00",
+"updated_at": "2026-12-16T23:16:06.193+00:00"
+},
+{
+"batch_id": "2021-01-29-w1",
+"status": "PUBLISHED",
+"claim_id": "4ed7367c80fd29191e02180c",
+"rows_published": 16991,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:16:05.802+00:00",
+"updated_at": "2026-12-16T23:16:05.802+00:00"
+},
+{
+"batch_id": "2021-01-29-w0",
+"status": "PUBLISHED",
+"claim_id": "6246fb1a1c19d4c9dc45d379",
+"rows_published": 1034,
+"unusual_share": 0.03772,
+"released_by": "",
+"published_at": "2026-12-16T23:16:05.426+00:00",
+"updated_at": "2026-12-16T23:16:05.426+00:00"
+},
+{
+"batch_id": "2021-01-28-w3",
+"status": "PUBLISHED",
+"claim_id": "27696233bf34bfd93d9d8ace",
+"rows_published": 12901,
+"unusual_share": 0.013,
+"released_by": "",
+"published_at": "2026-12-16T23:16:05.089+00:00",
+"updated_at": "2026-12-16T23:16:05.089+00:00"
+},
+{
+"batch_id": "2021-01-28-w2",
+"status": "PUBLISHED",
+"claim_id": "3e6a115dc1421ec968948774",
+"rows_published": 25345,
+"unusual_share": 0.0135,
+"released_by": "",
+"published_at": "2026-12-16T23:16:04.642+00:00",
+"updated_at": "2026-12-16T23:16:04.642+00:00"
+},
+{
+"batch_id": "2021-01-28-w1",
+"status": "PUBLISHED",
+"claim_id": "68534bae73106f788e4301a6",
+"rows_published": 17042,
+"unusual_share": 0.013,
+"released_by": "",
+"published_at": "2026-12-16T23:16:04.290+00:00",
+"updated_at": "2026-12-16T23:16:04.290+00:00"
+},
+{
+"batch_id": "2021-01-28-w0",
+"status": "PUBLISHED",
+"claim_id": "01c542c3e05b3922d8bbc78e",
+"rows_published": 968,
+"unusual_share": 0.02893,
+"released_by": "",
+"published_at": "2026-12-16T23:16:03.939+00:00",
+"updated_at": "2026-12-16T23:16:03.939+00:00"
+},
+{
+"batch_id": "2021-01-27-w3",
+"status": "PUBLISHED",
+"claim_id": "44dbc0d9f1f26cad24e18c3b",
+"rows_published": 11383,
+"unusual_share": 0.0125,
+"released_by": "",
+"published_at": "2026-12-16T23:16:03.392+00:00",
+"updated_at": "2026-12-16T23:16:03.392+00:00"
+},
+{
+"batch_id": "2021-01-27-w2",
+"status": "PUBLISHED",
+"claim_id": "0e39a31cfeec6a6d708faa31",
+"rows_published": 23851,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:16:03.089+00:00",
+"updated_at": "2026-12-16T23:16:03.089+00:00"
+},
+{
+"batch_id": "2021-01-27-w1",
+"status": "PUBLISHED",
+"updated_at": "2026-12-16T23:16:03.653+00:00",
+"claim_id": "85840662ca85b3f0897ba6ce",
+"rows_published": 16367,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:16:03.653+00:00"
+},
+{
+"batch_id": "2021-01-27-w0",
+"status": "PUBLISHED",
+"claim_id": "45d6cf41ab572f1a6a58de88",
+"rows_published": 898,
+"unusual_share": 0.04009,
+"released_by": "",
+"published_at": "2026-12-16T23:16:02.638+00:00",
+"updated_at": "2026-12-16T23:16:02.638+00:00"
+},
+{
+"batch_id": "2021-01-26-w3",
+"status": "PUBLISHED",
+"claim_id": "27f6c9aa3bd15ab31bfa0d11",
+"rows_published": 9101,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:16:02.434+00:00",
+"updated_at": "2026-12-16T23:16:02.434+00:00"
+},
+{
+"batch_id": "2021-01-26-w2",
+"status": "PUBLISHED",
+"claim_id": "0d3a89460e0d169ad3e70576",
+"rows_published": 21763,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:16:02.160+00:00",
+"updated_at": "2026-12-16T23:16:02.160+00:00"
+},
+{
+"batch_id": "2021-01-26-w1",
+"status": "PUBLISHED",
+"claim_id": "d0f1affe87b4dbb2399874e4",
+"rows_published": 15893,
+"unusual_share": 0.0085,
+"released_by": "",
+"published_at": "2026-12-16T23:16:01.884+00:00",
+"updated_at": "2026-12-16T23:16:01.884+00:00"
+},
+{
+"batch_id": "2021-01-26-w0",
+"status": "PUBLISHED",
+"claim_id": "a9feb02d41c424a6684ef554",
+"rows_published": 925,
+"unusual_share": 0.02595,
+"released_by": "",
+"published_at": "2026-12-16T23:16:01.606+00:00",
+"updated_at": "2026-12-16T23:16:01.606+00:00"
+},
+{
+"batch_id": "2021-01-25-w3",
+"status": "PUBLISHED",
+"claim_id": "3471973654d6ba75e362d331",
+"rows_published": 9014,
+"unusual_share": 0.01475,
+"released_by": "",
+"published_at": "2026-12-16T23:16:01.354+00:00",
+"updated_at": "2026-12-16T23:16:01.354+00:00"
+},
+{
+"batch_id": "2021-01-25-w2",
+"status": "PUBLISHED",
+"claim_id": "6c3f9475cf9628593054b6b9",
+"rows_published": 21235,
+"unusual_share": 0.02125,
+"released_by": "",
+"published_at": "2026-12-16T23:16:00.958+00:00",
+"updated_at": "2026-12-16T23:16:00.958+00:00"
+},
+{
+"batch_id": "2021-01-25-w1",
+"status": "PUBLISHED",
+"claim_id": "d4ce20769fdd70446b5ca505",
+"rows_published": 16103,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:16:00.596+00:00",
+"updated_at": "2026-12-16T23:16:00.596+00:00"
+},
+{
+"batch_id": "2021-01-25-w0",
+"status": "PUBLISHED",
+"claim_id": "a641a48472dfe835af485192",
+"rows_published": 875,
+"unusual_share": 0.03771,
+"released_by": "",
+"published_at": "2026-12-16T23:16:00.243+00:00",
+"updated_at": "2026-12-16T23:16:00.244+00:00"
+},
+{
+"batch_id": "2021-01-24-w3",
+"status": "PUBLISHED",
+"claim_id": "1be4af1f9ed6fb2e781b8742",
+"rows_published": 6869,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:15:59.975+00:00",
+"updated_at": "2026-12-16T23:15:59.976+00:00"
+},
+{
+"batch_id": "2021-01-24-w2",
+"status": "PUBLISHED",
+"claim_id": "85c9377bd75256595314853a",
+"rows_published": 15861,
+"unusual_share": 0.01,
+"released_by": "",
+"published_at": "2026-12-16T23:15:59.629+00:00",
+"updated_at": "2026-12-16T23:15:59.629+00:00"
+},
+{
+"batch_id": "2021-01-24-w1",
+"status": "PUBLISHED",
+"claim_id": "0fcee43ad2bc8de71926c4d3",
+"rows_published": 6365,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:15:59.280+00:00",
+"updated_at": "2026-12-16T23:15:59.280+00:00"
+},
+{
+"batch_id": "2021-01-24-w0",
+"status": "PUBLISHED",
+"claim_id": "58135ba005e0d242f9a281ab",
+"rows_published": 1800,
+"unusual_share": 0.03167,
+"released_by": "",
+"published_at": "2026-12-16T23:15:58.987+00:00",
+"updated_at": "2026-12-16T23:15:58.987+00:00"
+},
+{
+"batch_id": "2021-01-23-w3",
+"status": "PUBLISHED",
+"claim_id": "e155e355f110875204b9dfbb",
+"rows_published": 10541,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:15:58.737+00:00",
+"updated_at": "2026-12-16T23:15:58.737+00:00"
+},
+{
+"batch_id": "2021-01-23-w2",
+"status": "PUBLISHED",
+"claim_id": "29eec604ca0d24ab0c5015d1",
+"rows_published": 20708,
+"unusual_share": 0.00675,
+"released_by": "",
+"published_at": "2026-12-16T23:15:58.398+00:00",
+"updated_at": "2026-12-16T23:15:58.399+00:00"
+},
+{
+"batch_id": "2021-01-23-w1",
+"status": "PUBLISHED",
+"claim_id": "bb671e88654a2cba315aaa81",
+"rows_published": 8995,
+"unusual_share": 0.01625,
+"released_by": "",
+"published_at": "2026-12-16T23:15:58.081+00:00",
+"updated_at": "2026-12-16T23:15:58.081+00:00"
+},
+{
+"batch_id": "2021-01-23-w0",
+"status": "PUBLISHED",
+"claim_id": "d8866958439635621509a4ac",
+"rows_published": 1631,
+"unusual_share": 0.03556,
+"released_by": "",
+"published_at": "2026-12-16T23:15:57.820+00:00",
+"updated_at": "2026-12-16T23:15:57.820+00:00"
+},
+{
+"batch_id": "2021-01-22-w3",
+"status": "PUBLISHED",
+"claim_id": "d298d970921b23b3a70c4f34",
+"rows_published": 13473,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:15:57.592+00:00",
+"updated_at": "2026-12-16T23:15:57.592+00:00"
+},
+{
+"batch_id": "2021-01-22-w2",
+"status": "PUBLISHED",
+"claim_id": "5d8cbea64d017d8f3dc8f357",
+"rows_published": 23940,
+"unusual_share": 0.017,
+"released_by": "",
+"published_at": "2026-12-16T23:15:57.293+00:00",
+"updated_at": "2026-12-16T23:15:57.293+00:00"
+},
+{
+"batch_id": "2021-01-22-w1",
+"status": "PUBLISHED",
+"claim_id": "1e134162431281c47924f5c9",
+"rows_published": 15605,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:15:56.984+00:00",
+"updated_at": "2026-12-16T23:15:56.984+00:00"
+},
+{
+"batch_id": "2021-01-22-w0",
+"status": "PUBLISHED",
+"claim_id": "e95564820d10e77fa5cfca10",
+"rows_published": 1111,
+"unusual_share": 0.0387,
+"released_by": "",
+"published_at": "2026-12-16T23:15:56.660+00:00",
+"updated_at": "2026-12-16T23:15:56.660+00:00"
+},
+{
+"batch_id": "2021-01-21-w3",
+"status": "PUBLISHED",
+"claim_id": "83040432834998f0d0dad693",
+"rows_published": 11615,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:15:56.350+00:00",
+"updated_at": "2026-12-16T23:15:56.350+00:00"
+},
+{
+"batch_id": "2021-01-21-w2",
+"status": "PUBLISHED",
+"claim_id": "e4bda79bdd2ba035f3d72e5e",
+"rows_published": 23831,
+"unusual_share": 0.016,
+"released_by": "",
+"published_at": "2026-12-16T23:15:55.969+00:00",
+"updated_at": "2026-12-16T23:15:55.969+00:00"
+},
+{
+"batch_id": "2021-01-21-w1",
+"status": "PUBLISHED",
+"claim_id": "6de7aaf3cdb28a48dc88845f",
+"rows_published": 16749,
+"unusual_share": 0.015,
+"released_by": "",
+"published_at": "2026-12-16T23:15:55.586+00:00",
+"updated_at": "2026-12-16T23:15:55.586+00:00"
+},
+{
+"batch_id": "2021-01-21-w0",
+"status": "PUBLISHED",
+"claim_id": "8fa939d722b1a31568557b67",
+"rows_published": 946,
+"unusual_share": 0.02854,
+"released_by": "",
+"published_at": "2026-12-16T23:15:55.273+00:00",
+"updated_at": "2026-12-16T23:15:55.273+00:00"
+},
+{
+"batch_id": "2021-01-20-w3",
+"status": "PUBLISHED",
+"claim_id": "9f7b8804e598b6dc5c42a109",
+"rows_published": 10475,
+"unusual_share": 0.0145,
+"released_by": "",
+"published_at": "2026-12-16T23:15:55.017+00:00",
+"updated_at": "2026-12-16T23:15:55.017+00:00"
+},
+{
+"batch_id": "2021-01-20-w2",
+"status": "PUBLISHED",
+"claim_id": "e1b10460bcd62dcbaafc4783",
+"rows_published": 22067,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:15:54.678+00:00",
+"updated_at": "2026-12-16T23:15:54.678+00:00"
+},
+{
+"batch_id": "2021-01-20-w1",
+"status": "PUBLISHED",
+"claim_id": "b139086ba6976ede9f3f9565",
+"rows_published": 15806,
+"unusual_share": 0.01075,
+"released_by": "",
+"published_at": "2026-12-16T23:15:54.306+00:00",
+"updated_at": "2026-12-16T23:15:54.306+00:00"
+},
+{
+"batch_id": "2021-01-20-w0",
+"status": "PUBLISHED",
+"claim_id": "23d6f1bdb48d7ab55aa527fd",
+"rows_published": 929,
+"unusual_share": 0.03445,
+"released_by": "",
+"published_at": "2026-12-16T23:15:53.910+00:00",
+"updated_at": "2026-12-16T23:15:53.910+00:00"
+},
+{
+"batch_id": "2021-01-19-w3",
+"status": "PUBLISHED",
+"claim_id": "e1e42d5afdfeb68ff4be951f",
+"rows_published": 10098,
+"unusual_share": 0.01375,
+"released_by": "",
+"published_at": "2026-12-16T23:15:53.590+00:00",
+"updated_at": "2026-12-16T23:15:53.590+00:00"
+},
+{
+"batch_id": "2021-01-19-w2",
+"status": "PUBLISHED",
+"claim_id": "3859cb5fcd67b2c052150e22",
+"rows_published": 23533,
+"unusual_share": 0.019,
+"released_by": "",
+"published_at": "2026-12-16T23:15:53.059+00:00",
+"updated_at": "2026-12-16T23:15:53.059+00:00"
+},
+{
+"batch_id": "2021-01-19-w1",
+"status": "PUBLISHED",
+"claim_id": "59eee5b4a4a8458c6824aba6",
+"rows_published": 16459,
+"unusual_share": 0.01775,
+"released_by": "",
+"published_at": "2026-12-16T23:15:52.689+00:00",
+"updated_at": "2026-12-16T23:15:52.689+00:00"
+},
+{
+"batch_id": "2021-01-19-w0",
+"status": "PUBLISHED",
+"claim_id": "ec95525be544096bc67e062b",
+"rows_published": 864,
+"unusual_share": 0.04051,
+"released_by": "",
+"published_at": "2026-12-16T23:15:52.358+00:00",
+"updated_at": "2026-12-16T23:15:52.359+00:00"
+},
+{
+"batch_id": "2021-01-18-w3",
+"status": "PUBLISHED",
+"claim_id": "4c3d451ed4004c0d40f9e418",
+"rows_published": 7827,
+"unusual_share": 0.018,
+"released_by": "",
+"published_at": "2026-12-16T23:15:52.115+00:00",
+"updated_at": "2026-12-16T23:15:52.115+00:00"
+},
+{
+"batch_id": "2021-01-18-w2",
+"status": "PUBLISHED",
+"claim_id": "8a33f2c9bba27ba23163d549",
+"rows_published": 18708,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:15:51.801+00:00",
+"updated_at": "2026-12-16T23:15:51.801+00:00"
+},
+{
+"batch_id": "2021-01-18-w1",
+"status": "PUBLISHED",
+"claim_id": "e11c60883f195bdd8b697b43",
+"rows_published": 9505,
+"unusual_share": 0.01225,
+"released_by": "",
+"published_at": "2026-12-16T23:15:51.465+00:00",
+"updated_at": "2026-12-16T23:15:51.465+00:00"
+},
+{
+"batch_id": "2021-01-18-w0",
+"status": "PUBLISHED",
+"claim_id": "0f93539db67165f7aa8c2e21",
+"rows_published": 931,
+"unusual_share": 0.03222,
+"released_by": "",
+"published_at": "2026-12-16T23:15:51.181+00:00",
+"updated_at": "2026-12-16T23:15:51.181+00:00"
+},
+{
+"batch_id": "2021-01-17-w3",
+"status": "PUBLISHED",
+"claim_id": "dc171860dee1c340e977d0a5",
+"rows_published": 7655,
+"unusual_share": 0.018,
+"released_by": "",
+"published_at": "2026-12-16T23:15:50.923+00:00",
+"updated_at": "2026-12-16T23:15:50.923+00:00"
+},
+{
+"batch_id": "2021-01-17-w2",
+"status": "PUBLISHED",
+"claim_id": "5997462d00e7ceeb093258aa",
+"rows_published": 16124,
+"unusual_share": 0.012,
+"released_by": "",
+"published_at": "2026-12-16T23:15:50.592+00:00",
+"updated_at": "2026-12-16T23:15:50.592+00:00"
+},
+{
+"batch_id": "2021-01-17-w1",
+"status": "PUBLISHED",
+"claim_id": "c4a71eedb247eaa564087cb1",
+"rows_published": 6438,
+"unusual_share": 0.018,
+"released_by": "",
+"published_at": "2026-12-16T23:15:50.260+00:00",
+"updated_at": "2026-12-16T23:15:50.260+00:00"
+},
+{
+"batch_id": "2021-01-17-w0",
+"status": "PUBLISHED",
+"claim_id": "ebbe95f2320fded151d98f5f",
+"rows_published": 1613,
+"unusual_share": 0.02852,
+"released_by": "",
+"published_at": "2026-12-16T23:15:49.991+00:00",
+"updated_at": "2026-12-16T23:15:49.991+00:00"
+},
+{
+"batch_id": "2021-01-16-w3",
+"status": "PUBLISHED",
+"claim_id": "55103cd48f35533f56d43db9",
+"rows_published": 10521,
+"unusual_share": 0.01675,
+"released_by": "",
+"published_at": "2026-12-16T23:15:49.737+00:00",
+"updated_at": "2026-12-16T23:15:49.737+00:00"
+},
+{
+"batch_id": "2021-01-16-w2",
+"status": "PUBLISHED",
+"claim_id": "7794a600a4ccbac04315bb63",
+"rows_published": 18680,
+"unusual_share": 0.0125,
+"released_by": "",
+"published_at": "2026-12-16T23:15:49.431+00:00",
+"updated_at": "2026-12-16T23:15:49.431+00:00"
+},
+{
+"batch_id": "2021-01-16-w1",
+"status": "PUBLISHED",
+"claim_id": "eace2e82607f6b4f6678830b",
+"rows_published": 7913,
+"unusual_share": 0.01175,
+"released_by": "",
+"published_at": "2026-12-16T23:15:49.102+00:00",
+"updated_at": "2026-12-16T23:15:49.102+00:00"
+},
+{
+"batch_id": "2021-01-16-w0",
+"status": "PUBLISHED",
+"claim_id": "73f7a0323b377f69907c7f3e",
+"rows_published": 1414,
+"unusual_share": 0.04314,
+"released_by": "",
+"published_at": "2026-12-16T23:15:48.832+00:00",
+"updated_at": "2026-12-16T23:15:48.832+00:00"
+},
+{
+"batch_id": "2021-01-15-w3",
+"status": "PUBLISHED",
+"claim_id": "f3c2d3e313e91b8472a74b82",
+"rows_published": 12629,
+"unusual_share": 0.01775,
+"released_by": "",
+"published_at": "2026-12-16T23:15:48.590+00:00",
+"updated_at": "2026-12-16T23:15:48.590+00:00"
+},
+{
+"batch_id": "2021-01-15-w2",
+"status": "PUBLISHED",
+"claim_id": "e40d426687d8c950dc3a92b3",
+"rows_published": 23644,
+"unusual_share": 0.0215,
+"released_by": "",
+"published_at": "2026-12-16T23:15:48.290+00:00",
+"updated_at": "2026-12-16T23:15:48.290+00:00"
+},
+{
+"batch_id": "2021-01-15-w1",
+"status": "PUBLISHED",
+"claim_id": "8001c8b22388f3516a5f2c18",
+"rows_published": 15424,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:15:47.987+00:00",
+"updated_at": "2026-12-16T23:15:47.987+00:00"
+},
+{
+"batch_id": "2021-01-15-w0",
+"status": "PUBLISHED",
+"claim_id": "c2be7c0c69130520036331e3",
+"rows_published": 1105,
+"unusual_share": 0.03077,
+"released_by": "",
+"published_at": "2026-12-16T23:15:47.723+00:00",
+"updated_at": "2026-12-16T23:15:47.723+00:00"
+},
+{
+"batch_id": "2021-01-14-w3",
+"status": "PUBLISHED",
+"claim_id": "6e8ba1da9f040b33561d9739",
+"rows_published": 11630,
+"unusual_share": 0.013,
+"released_by": "",
+"published_at": "2026-12-16T23:15:47.491+00:00",
+"updated_at": "2026-12-16T23:15:47.491+00:00"
+},
+{
+"batch_id": "2021-01-14-w2",
+"status": "PUBLISHED",
+"claim_id": "5ce97df459f93d3ed49ce8c4",
+"rows_published": 24018,
+"unusual_share": 0.02125,
+"released_by": "",
+"published_at": "2026-12-16T23:15:47.192+00:00",
+"updated_at": "2026-12-16T23:15:47.192+00:00"
+},
+{
+"batch_id": "2021-01-14-w1",
+"status": "PUBLISHED",
+"claim_id": "cb38d4bc2923813c06c7903c",
+"rows_published": 16156,
+"unusual_share": 0.014,
+"released_by": "",
+"published_at": "2026-12-16T23:15:46.873+00:00",
+"updated_at": "2026-12-16T23:15:46.873+00:00"
+},
+{
+"batch_id": "2021-01-14-w0",
+"status": "PUBLISHED",
+"claim_id": "e60820fb8600b6aa62b31c7f",
+"rows_published": 1009,
+"unusual_share": 0.04163,
+"released_by": "",
+"published_at": "2026-12-16T23:15:46.575+00:00",
+"updated_at": "2026-12-16T23:15:46.575+00:00"
+},
+{
+"batch_id": "2021-01-13-w3",
+"status": "PUBLISHED",
+"claim_id": "fe6d82d505fc9df800c7210f",
+"rows_published": 10488,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:15:46.309+00:00",
+"updated_at": "2026-12-16T23:15:46.309+00:00"
+},
+{
+"batch_id": "2021-01-13-w2",
+"status": "PUBLISHED",
+"claim_id": "13ae5b732794bdbb88120128",
+"rows_published": 23505,
+"unusual_share": 0.01875,
+"released_by": "",
+"published_at": "2026-12-16T23:15:46.010+00:00",
+"updated_at": "2026-12-16T23:15:46.010+00:00"
+},
+{
+"batch_id": "2021-01-13-w1",
+"status": "PUBLISHED",
+"claim_id": "7039b2b338e88a13473feefd",
+"rows_published": 16119,
+"unusual_share": 0.01625,
+"released_by": "",
+"published_at": "2026-12-16T23:15:45.524+00:00",
+"updated_at": "2026-12-16T23:15:45.525+00:00"
+},
+{
+"batch_id": "2021-01-13-w0",
+"status": "PUBLISHED",
+"claim_id": "bdc531cabbbf1ba80ced3fac",
+"rows_published": 923,
+"unusual_share": 0.0195,
+"released_by": "",
+"published_at": "2026-12-16T23:15:45.239+00:00",
+"updated_at": "2026-12-16T23:15:45.239+00:00"
+},
+{
+"batch_id": "2021-01-12-w3",
+"status": "PUBLISHED",
+"claim_id": "8389e42efea0d1e5b4941b1a",
+"rows_published": 10256,
+"unusual_share": 0.0135,
+"released_by": "",
+"published_at": "2026-12-16T23:15:45.005+00:00",
+"updated_at": "2026-12-16T23:15:45.005+00:00"
+},
+{
+"batch_id": "2021-01-12-w2",
+"status": "PUBLISHED",
+"claim_id": "41fc1836125b899d524b0faf",
+"rows_published": 22580,
+"unusual_share": 0.0165,
+"released_by": "",
+"published_at": "2026-12-16T23:15:44.730+00:00",
+"updated_at": "2026-12-16T23:15:44.730+00:00"
+},
+{
+"batch_id": "2021-01-12-w1",
+"status": "PUBLISHED",
+"claim_id": "1301ef60fcc687cf01dd123a",
+"rows_published": 16106,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:15:44.434+00:00",
+"updated_at": "2026-12-16T23:15:44.434+00:00"
+},
+{
+"batch_id": "2021-01-12-w0",
+"status": "PUBLISHED",
+"claim_id": "4ded9c137d0e4828ff46f5de",
+"rows_published": 992,
+"unusual_share": 0.03528,
+"released_by": "",
+"published_at": "2026-12-16T23:15:44.201+00:00",
+"updated_at": "2026-12-16T23:15:44.201+00:00"
+},
+{
+"batch_id": "2021-01-11-w3",
+"status": "PUBLISHED",
+"claim_id": "372ab8320472c991381a62f1",
+"rows_published": 8807,
+"unusual_share": 0.0195,
+"released_by": "",
+"published_at": "2026-12-16T23:15:44.013+00:00",
+"updated_at": "2026-12-16T23:15:44.013+00:00"
+},
+{
+"batch_id": "2021-01-11-w2",
+"status": "PUBLISHED",
+"claim_id": "6dba50548f8a33761b6337c3",
+"rows_published": 21369,
+"unusual_share": 0.024,
+"released_by": "",
+"published_at": "2026-12-16T23:15:43.774+00:00",
+"updated_at": "2026-12-16T23:15:43.774+00:00"
+},
+{
+"batch_id": "2021-01-11-w1",
+"status": "PUBLISHED",
+"claim_id": "d48b61828c51cf5b069f56c4",
+"rows_published": 15511,
+"unusual_share": 0.01775,
+"released_by": "",
+"published_at": "2026-12-16T23:15:43.492+00:00",
+"updated_at": "2026-12-16T23:15:43.492+00:00"
+},
+{
+"batch_id": "2021-01-11-w0",
+"status": "PUBLISHED",
+"claim_id": "3cea7c97a0d3fa6ca974bbc2",
+"rows_published": 969,
+"unusual_share": 0.04541,
+"released_by": "",
+"published_at": "2026-12-16T23:15:43.224+00:00",
+"updated_at": "2026-12-16T23:15:43.224+00:00"
+},
+{
+"batch_id": "2021-01-10-w3",
+"status": "PUBLISHED",
+"claim_id": "e534a01cd401cbdce9fb4ea9",
+"rows_published": 6844,
+"unusual_share": 0.0215,
+"released_by": "",
+"published_at": "2026-12-16T23:15:43.028+00:00",
+"updated_at": "2026-12-16T23:15:43.028+00:00"
+},
+{
+"batch_id": "2021-01-10-w2",
+"status": "PUBLISHED",
+"claim_id": "10571b732f04cd0bbc156137",
+"rows_published": 15324,
+"unusual_share": 0.011,
+"released_by": "",
+"published_at": "2026-12-16T23:15:42.799+00:00",
+"updated_at": "2026-12-16T23:15:42.799+00:00"
+},
+{
+"batch_id": "2021-01-10-w1",
+"status": "PUBLISHED",
+"claim_id": "a5f5f820068302c2ad2200ae",
+"rows_published": 6096,
+"unusual_share": 0.01725,
+"released_by": "",
+"published_at": "2026-12-16T23:15:42.566+00:00",
+"updated_at": "2026-12-16T23:15:42.566+00:00"
+},
+{
+"batch_id": "2021-01-10-w0",
+"status": "PUBLISHED",
+"claim_id": "7606eff867210b836b11afec",
+"rows_published": 1441,
+"unusual_share": 0.034,
+"released_by": "",
+"published_at": "2026-12-16T23:15:42.341+00:00",
+"updated_at": "2026-12-16T23:15:42.341+00:00"
+},
+{
+"batch_id": "2021-01-09-w3",
+"status": "PUBLISHED",
+"claim_id": "b4e48dc18a30beb98209491a",
+"rows_published": 10422,
+"unusual_share": 0.02075,
+"released_by": "",
+"published_at": "2026-12-16T23:15:42.132+00:00",
+"updated_at": "2026-12-16T23:15:42.132+00:00"
+},
+{
+"batch_id": "2021-01-09-w2",
+"status": "PUBLISHED",
+"claim_id": "98d192e76231c3fdb50b82de",
+"rows_published": 19378,
+"unusual_share": 0.0145,
+"released_by": "",
+"published_at": "2026-12-16T23:15:41.880+00:00",
+"updated_at": "2026-12-16T23:15:41.880+00:00"
+},
+{
+"batch_id": "2021-01-09-w1",
+"status": "PUBLISHED",
+"claim_id": "ac654f9fa629b090c52eecf3",
+"rows_published": 8546,
+"unusual_share": 0.01325,
+"released_by": "",
+"published_at": "2026-12-16T23:15:41.580+00:00",
+"updated_at": "2026-12-16T23:15:41.580+00:00"
+},
+{
+"batch_id": "2021-01-09-w0",
+"status": "PUBLISHED",
+"claim_id": "f8327e6ff1e97880134b8744",
+"rows_published": 1339,
+"unusual_share": 0.05153,
+"released_by": "",
+"published_at": "2026-12-16T23:15:41.355+00:00",
+"updated_at": "2026-12-16T23:15:41.355+00:00"
+},
+{
+"batch_id": "2021-01-08-w3",
+"status": "PUBLISHED",
+"claim_id": "2f516b79d3ec270de8e066c6",
+"rows_published": 11983,
+"unusual_share": 0.01675,
+"released_by": "",
+"published_at": "2026-12-16T23:15:41.163+00:00",
+"updated_at": "2026-12-16T23:15:41.163+00:00"
+},
+{
+"batch_id": "2021-01-08-w2",
+"status": "PUBLISHED",
+"claim_id": "bfa2f40058d83e1f75d408d8",
+"rows_published": 22587,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:15:40.900+00:00",
+"updated_at": "2026-12-16T23:15:40.900+00:00"
+},
+{
+"batch_id": "2021-01-08-w1",
+"status": "PUBLISHED",
+"claim_id": "7d2c899a64325c510e3763bb",
+"rows_published": 14627,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:15:40.648+00:00",
+"updated_at": "2026-12-16T23:15:40.648+00:00"
+},
+{
+"batch_id": "2021-01-08-w0",
+"status": "PUBLISHED",
+"claim_id": "e6902410b0f39afb17de41e5",
+"rows_published": 1061,
+"unusual_share": 0.03864,
+"released_by": "",
+"published_at": "2026-12-16T23:15:40.376+00:00",
+"updated_at": "2026-12-16T23:15:40.376+00:00"
+},
+{
+"batch_id": "2021-01-07-w3",
+"status": "PUBLISHED",
+"claim_id": "743c01ac370e0841266f7354",
+"rows_published": 10560,
+"unusual_share": 0.01775,
+"released_by": "",
+"published_at": "2026-12-16T23:15:40.154+00:00",
+"updated_at": "2026-12-16T23:15:40.154+00:00"
+},
+{
+"batch_id": "2021-01-07-w2",
+"status": "PUBLISHED",
+"claim_id": "37af6be268d1a904aac37635",
+"rows_published": 22974,
+"unusual_share": 0.01925,
+"released_by": "",
+"published_at": "2026-12-16T23:15:39.903+00:00",
+"updated_at": "2026-12-16T23:15:39.903+00:00"
+},
+{
+"batch_id": "2021-01-07-w1",
+"status": "PUBLISHED",
+"claim_id": "1bf6d34709911fe1a4001474",
+"rows_published": 15549,
+"unusual_share": 0.0145,
+"released_by": "",
+"published_at": "2026-12-16T23:15:39.667+00:00",
+"updated_at": "2026-12-16T23:15:39.667+00:00"
+},
+{
+"batch_id": "2021-01-07-w0",
+"status": "PUBLISHED",
+"claim_id": "16a20eb02c705b9a1dd2a55a",
+"rows_published": 999,
+"unusual_share": 0.03403,
+"released_by": "",
+"published_at": "2026-12-16T23:15:39.432+00:00",
+"updated_at": "2026-12-16T23:15:39.432+00:00"
+},
+{
+"batch_id": "2021-01-06-w3",
+"status": "PUBLISHED",
+"claim_id": "cd72d0b58f2653eee6af17e4",
+"rows_published": 9793,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:15:39.203+00:00",
+"updated_at": "2026-12-16T23:15:39.203+00:00"
+},
+{
+"batch_id": "2021-01-06-w2",
+"status": "PUBLISHED",
+"claim_id": "f2c89728bafd0ad0a46fb2b3",
+"rows_published": 23252,
+"unusual_share": 0.01925,
+"released_by": "",
+"published_at": "2026-12-16T23:15:38.924+00:00",
+"updated_at": "2026-12-16T23:15:38.925+00:00"
+},
+{
+"batch_id": "2021-01-06-w1",
+"status": "PUBLISHED",
+"claim_id": "24a1bdbf8cba9054c720a898",
+"rows_published": 15162,
+"unusual_share": 0.0175,
+"released_by": "",
+"published_at": "2026-12-16T23:15:38.651+00:00",
+"updated_at": "2026-12-16T23:15:38.651+00:00"
+},
+{
+"batch_id": "2021-01-06-w0",
+"status": "PUBLISHED",
+"claim_id": "6efdf4e680a9b7a4706896f7",
+"rows_published": 1121,
+"unusual_share": 0.04014,
+"released_by": "",
+"published_at": "2026-12-16T23:15:38.421+00:00",
+"updated_at": "2026-12-16T23:15:38.421+00:00"
+},
+{
+"batch_id": "2021-01-05-w3",
+"status": "PUBLISHED",
+"claim_id": "200e891394933ee177962cdb",
+"rows_published": 9028,
+"unusual_share": 0.01775,
+"released_by": "",
+"published_at": "2026-12-16T23:15:38.218+00:00",
+"updated_at": "2026-12-16T23:15:38.218+00:00"
+},
+{
+"batch_id": "2021-01-05-w2",
+"status": "PUBLISHED",
+"claim_id": "2f4e924f94531a3a6f8d181e",
+"rows_published": 21778,
+"unusual_share": 0.01825,
+"released_by": "",
+"published_at": "2026-12-16T23:15:37.981+00:00",
+"updated_at": "2026-12-16T23:15:37.981+00:00"
+},
+{
+"batch_id": "2021-01-05-w1",
+"status": "PUBLISHED",
+"claim_id": "3d8e5b84751dd9f5568c1502",
+"rows_published": 14738,
+"unusual_share": 0.01275,
+"released_by": "",
+"published_at": "2026-12-16T23:15:37.724+00:00",
+"updated_at": "2026-12-16T23:15:37.724+00:00"
+},
+{
+"batch_id": "2021-01-05-w0",
+"status": "PUBLISHED",
+"claim_id": "5fd313641abc18001569a01b",
+"rows_published": 1110,
+"unusual_share": 0.03874,
+"released_by": "",
+"published_at": "2026-12-16T23:15:37.493+00:00",
+"updated_at": "2026-12-16T23:15:37.493+00:00"
+},
+{
+"batch_id": "2021-01-04-w3",
+"status": "PUBLISHED",
+"claim_id": "bdf921334247ac3ff2c7bbf7",
+"rows_published": 8298,
+"unusual_share": 0.01875,
+"released_by": "",
+"published_at": "2026-12-16T23:15:37.280+00:00",
+"updated_at": "2026-12-16T23:15:37.280+00:00"
+},
+{
+"batch_id": "2021-01-04-w2",
+"status": "PUBLISHED",
+"claim_id": "284daa9eca92a767f3f6606c",
+"rows_published": 20521,
+"unusual_share": 0.02,
+"released_by": "",
+"published_at": "2026-12-16T23:15:37.036+00:00",
+"updated_at": "2026-12-16T23:15:37.036+00:00"
+},
+{
+"batch_id": "2021-01-04-w1",
+"status": "PUBLISHED",
+"claim_id": "9b1b976cdca9263c1216aaca",
+"rows_published": 14434,
+"unusual_share": 0.01525,
+"released_by": "",
+"published_at": "2026-12-16T23:15:36.794+00:00",
+"updated_at": "2026-12-16T23:15:36.794+00:00"
+},
+{
+"batch_id": "2021-01-04-w0",
+"status": "PUBLISHED",
+"claim_id": "b858cfaf4d6792bbfc23e230",
+"rows_published": 1087,
+"unusual_share": 0.02852,
+"released_by": "",
+"published_at": "2026-12-16T23:15:36.579+00:00",
+"updated_at": "2026-12-16T23:15:36.579+00:00"
+},
+{
+"batch_id": "2021-01-03-w3",
+"status": "PUBLISHED",
+"claim_id": "9e6756bd97bb1a00fcc3db15",
+"rows_published": 6120,
+"unusual_share": 0.02175,
+"released_by": "",
+"published_at": "2026-12-16T23:15:36.385+00:00",
+"updated_at": "2026-12-16T23:15:36.385+00:00"
+},
+{
+"batch_id": "2021-01-03-w2",
+"status": "PUBLISHED",
+"claim_id": "b9052c921f18b8e997c95105",
+"rows_published": 13308,
+"unusual_share": 0.01575,
+"released_by": "",
+"published_at": "2026-12-16T23:15:36.159+00:00",
+"updated_at": "2026-12-16T23:15:36.159+00:00"
+},
+{
+"batch_id": "2021-01-03-w1",
+"status": "PUBLISHED",
+"claim_id": "5399c41ed1a4408745a9099a",
+"rows_published": 5462,
+"unusual_share": 0.02175,
+"released_by": "",
+"published_at": "2026-12-16T23:15:35.934+00:00",
+"updated_at": "2026-12-16T23:15:35.935+00:00"
+},
+{
+"batch_id": "2021-01-03-w0",
+"status": "PUBLISHED",
+"claim_id": "9aa52d0cb83e579193862c24",
+"rows_published": 1277,
+"unusual_share": 0.04464,
+"released_by": "",
+"published_at": "2026-12-16T23:15:35.736+00:00",
+"updated_at": "2026-12-16T23:15:35.736+00:00"
+},
+{
+"batch_id": "2021-01-02-w3",
+"status": "PUBLISHED",
+"claim_id": "7ce53b6c0377648ec994f2dc",
+"rows_published": 9483,
+"unusual_share": 0.022,
+"released_by": "",
+"published_at": "2026-12-16T23:15:35.544+00:00",
+"updated_at": "2026-12-16T23:15:35.544+00:00"
+},
+{
+"batch_id": "2021-01-02-w2",
+"status": "PUBLISHED",
+"claim_id": "00dd2f6eb4e4afd6fead51c8",
+"rows_published": 17587,
+"unusual_share": 0.01325,
+"released_by": "",
+"published_at": "2026-12-16T23:15:35.329+00:00",
+"updated_at": "2026-12-16T23:15:35.329+00:00"
+},
+{
+"batch_id": "2021-01-02-w1",
+"status": "PUBLISHED",
+"claim_id": "546ee9b7a77672e4d99e54e0",
+"rows_published": 6280,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:15:35.124+00:00",
+"updated_at": "2026-12-16T23:15:35.125+00:00"
+},
+{
+"batch_id": "2021-01-02-w0",
+"status": "PUBLISHED",
+"claim_id": "aba26c701fc43bc7cd8ca3f7",
+"rows_published": 794,
+"unusual_share": 0.02897,
+"released_by": "",
+"published_at": "2026-12-16T23:15:34.954+00:00",
+"updated_at": "2026-12-16T23:15:34.954+00:00"
+},
+{
+"batch_id": "2021-01-01-w3",
+"status": "PUBLISHED",
+"claim_id": "7b8cb9a814d0cfeb09bcb38e",
+"rows_published": 5383,
+"unusual_share": 0.018,
+"released_by": "",
+"published_at": "2026-12-16T23:15:34.807+00:00",
+"updated_at": "2026-12-16T23:15:34.807+00:00"
+},
+{
+"batch_id": "2021-01-01-w2",
+"status": "PUBLISHED",
+"claim_id": "7e5bfaed878213a5b8a3cfc9",
+"rows_published": 10951,
+"unusual_share": 0.01425,
+"released_by": "",
+"published_at": "2026-12-16T23:15:34.629+00:00",
+"updated_at": "2026-12-16T23:15:34.629+00:00"
+},
+{
+"batch_id": "2021-01-01-w1",
+"status": "PUBLISHED",
+"claim_id": "0e8632f6e67755ded7959b4e",
+"rows_published": 3972,
+"unusual_share": 0.01913,
+"released_by": "",
+"published_at": "2026-12-16T23:15:34.448+00:00",
+"updated_at": "2026-12-16T23:15:34.448+00:00"
+},
+{
+"batch_id": "2021-01-01-w0",
+"status": "PUBLISHED",
+"claim_id": "291fc895b23dfde9f4a66b57",
+"rows_published": 4374,
+"unusual_share": 0.04,
+"released_by": "",
+"published_at": "2026-12-16T23:15:34.297+00:00",
+"updated_at": "2026-12-16T23:15:34.297+00:00"
+}
+],
+"lineage": {
+"nodes": {
+"raw.yellow_trips": {
+"type": "dataset",
+"owner": "ingestion"
+},
+"validated.yellow_trips": {
+"type": "dataset",
+"owner": "data-engineering"
+},
+"marts.daily_revenue": {
+"type": "table",
+"owner": "data-engineering"
+},
+"marts.zone_demand": {
+"type": "table",
+"owner": "data-engineering"
+},
+"dashboard.revenue": {
+"type": "dashboard",
+"owner": "finance"
+},
+"report.monthly_finance": {
+"type": "report",
+"owner": "finance"
+},
+"dashboard.operations": {
+"type": "dashboard",
+"owner": "operations"
+},
+"model.demand_forecaster": {
+"type": "ml_model",
+"owner": "data-science"
+},
+"model.fare_estimator": {
+"type": "ml_model",
+"owner": "data-science"
+}
+},
+"edges": [
+{
+"from": "raw.yellow_trips",
+"to": "validated.yellow_trips",
+"columns": "*"
+},
+{
+"from": "validated.yellow_trips",
+"to": "marts.daily_revenue",
+"columns": [
+"tpep_pickup_datetime",
+"payment_type",
+"fare_amount",
+"tip_amount",
+"total_amount"
+]
+},
+{
+"from": "validated.yellow_trips",
+"to": "marts.zone_demand",
+"columns": [
+"tpep_pickup_datetime",
+"PULocationID"
+]
+},
+{
+"from": "validated.yellow_trips",
+"to": "model.fare_estimator",
+"columns": [
+"trip_distance",
+"tpep_pickup_datetime",
+"tpep_dropoff_datetime",
+"PULocationID",
+"DOLocationID",
+"fare_amount"
+]
+},
+{
+"from": "marts.daily_revenue",
+"to": "dashboard.revenue",
+"columns": "*"
+},
+{
+"from": "marts.daily_revenue",
+"to": "report.monthly_finance",
+"columns": "*"
+},
+{
+"from": "marts.zone_demand",
+"to": "dashboard.operations",
+"columns": "*"
+},
+{
+"from": "marts.zone_demand",
+"to": "model.demand_forecaster",
+"columns": "*"
+}
+]
+},
+"incidents": [
+{
+"status": "OPEN",
+"incident_id": "2021-03-31-w2-17b7ac52",
+"batch_id": "2021-03-31-w2",
+"claim_id": "17b7ac527d5b621ea6faf027",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Restatement in 2021-03-31-w2",
+"cause": "restatement",
+"causes": [
+{
+"cause": "restatement",
+"strength": 1,
+"evidence": [
+"E1"
+],
+"meaning": "A published batch was delivered again with different content.",
+"action": "A person decides whether the new version replaces the old one.",
+"automatic": false
+},
+{
+"cause": "currency_error",
+"strength": 0.85,
+"evidence": [
+"E5",
+"E2",
+"E3",
+"E4"
+],
+"meaning": "Every amount is off by the same factor, as after a wrong currency conversion.",
+"action": "Check the conversion step, then upload a corrected file.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "published_batch_changed",
+"column": null,
+"text": "Batch 2021-03-31-w2 is already published and this file differs from it."
+},
+{
+"id": "E2",
+"kind": "distribution_shift",
+"column": "fare_amount",
+"text": "The distribution of fare_amount moved away from its baseline (PSI 0.42)."
+},
+{
+"id": "E3",
+"kind": "distribution_shift",
+"column": "total_amount",
+"text": "The distribution of total_amount moved away from its baseline (PSI 0.61)."
+},
+{
+"id": "E4",
+"kind": "distribution_shift",
+"column": "tip_amount",
+"text": "The distribution of tip_amount moved away from its baseline (PSI 0.38)."
+},
+{
+"id": "E5",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.37x normal (largest gap between columns 1%); average distance is 1.03x normal.",
+"factor": 1.3655216130586387,
+"spread": 0.014796683789906784,
+"distance": 1.0336313486779531
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "keeps using the earlier version"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "keeps using the earlier version"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "keeps using the earlier version"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "keeps using the earlier version"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "keeps using the earlier version"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "keeps using the earlier version"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "keeps using the earlier version"
+}
+],
+"action": "A person decides whether the new version replaces the old one.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:17:54.188+00:00",
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Restatement in 2021-03-31-w2",
+"at": "2026-12-16T23:17:54.192+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-03-18-w3-570558af",
+"batch_id": "2021-03-18-w3",
+"claim_id": "570558af539c88fdf721b18c",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Truncated delivery in 2021-03-18-w3",
+"cause": "truncated_delivery",
+"causes": [
+{
+"cause": "truncated_delivery",
+"strength": 0.9,
+"evidence": [
+"E1",
+"E3"
+],
+"meaning": "The file stops before the window ends.",
+"action": "Request the full file. It is replayed on arrival.",
+"automatic": false
+},
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E2"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "window_incomplete",
+"column": "tpep_pickup_datetime",
+"text": "The last trip begins 254 minutes before the window closes."
+},
+{
+"id": "E2",
+"kind": "distribution_shift",
+"column": "window_position",
+"text": "The distribution of window_position moved away from its baseline (PSI 3.70)."
+},
+{
+"id": "E3",
+"kind": "volume_change",
+"column": null,
+"text": "8,353 rows arrived; similar batches hold about 16,454."
+},
+{
+"id": "E4",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.99x normal (largest gap between columns 4%); average distance is 0.89x normal.",
+"factor": 0.9930038197535438,
+"spread": 0.03942210846706014,
+"distance": 0.8856163909462171
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Request the full file. It is replayed on arrival.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:17:21.190+00:00",
+"resolved_at": "2026-12-16T23:17:22.381+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-03-18",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 71361,
+"rows_recorded_at_publish": 71361,
+"mart_trips": 71361,
+"demand_trips": 71361,
+"validated_revenue_cents": 125348952,
+"mart_revenue_cents": 125348952,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Truncated delivery in 2021-03-18-w3",
+"at": "2026-12-16T23:17:21.195+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:17:22.385+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-03-14-w0-3fb9b01d",
+"batch_id": "2021-03-14-w0",
+"claim_id": "3fb9b01d8ca56d405989f5eb",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Input drift in 2021-03-14-w0",
+"cause": "input_drift",
+"causes": [
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E1"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "window_position",
+"text": "The distribution of window_position moved away from its baseline (PSI 1.00)."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.91x normal (largest gap between columns 19%); average distance is 0.76x normal.",
+"factor": 0.9112861410215217,
+"spread": 0.1713320296128363,
+"distance": 0.7594917463075587
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Review the affected models.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:17:12.817+00:00",
+"resolved_at": "2026-12-16T23:17:13.035+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Input drift in 2021-03-14-w0",
+"at": "2026-12-16T23:17:12.822+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:17:13.038+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-03-11-w2-e68d6f8a",
+"batch_id": "2021-03-11-w2",
+"claim_id": "e68d6f8aad84d28259a55610",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Schema change in 2021-03-11-w2",
+"cause": "schema_change",
+"causes": [
+{
+"cause": "schema_change",
+"strength": 0.98,
+"evidence": [
+"E1"
+],
+"meaning": "The producer changed the file layout.",
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "type_changed",
+"column": "fare_amount",
+"text": "Column fare_amount arrived as large_string, the contract says float."
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"fare_amount"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"fare_amount"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+}
+],
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:17:08.104+00:00",
+"resolved_at": "2026-12-16T23:17:09.320+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-03-11",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 67946,
+"rows_recorded_at_publish": 67946,
+"mart_trips": 67946,
+"demand_trips": 67946,
+"validated_revenue_cents": 120268348,
+"mart_revenue_cents": 120268348,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Schema change in 2021-03-11-w2",
+"at": "2026-12-16T23:17:08.109+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:17:09.325+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-03-06-w2-5c3df596",
+"batch_id": "2021-03-06-w2",
+"claim_id": "5c3df596762763e38b8ec215",
+"severity": "info",
+"decision": "DUPLICATE",
+"title": "Duplicate delivery in 2021-03-06-w2",
+"cause": "duplicate_delivery",
+"causes": [
+{
+"cause": "duplicate_delivery",
+"strength": 1,
+"evidence": [
+"E1"
+],
+"meaning": "The same rows were delivered before.",
+"action": "Ignore the copy. Nothing was published twice.",
+"automatic": true
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "same_content",
+"column": null,
+"text": "These 24,803 rows were already delivered as 2021-03-06-w2 at 2026-12-16T23:17:00Z (content hash 1eeada83adc0)."
+}
+],
+"impact": [],
+"action": "Ignore the copy. Nothing was published twice.",
+"releasable": false,
+"ai_explanation": null,
+"resolution": {
+"by": "platform",
+"how": "contained",
+"note": "No copy of these rows was published."
+},
+"opened_at": "2026-12-16T23:17:00.452+00:00",
+"resolved_at": "2026-12-16T23:17:00.452+00:00",
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Duplicate delivery in 2021-03-06-w2",
+"at": "2026-12-16T23:17:00.456+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-03-02-w1-e715a94e",
+"batch_id": "2021-03-02-w1",
+"claim_id": "e715a94e6fbb95a5c1e1702a",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Currency error in 2021-03-02-w1",
+"cause": "currency_error",
+"causes": [
+{
+"cause": "currency_error",
+"strength": 0.85,
+"evidence": [
+"E4",
+"E1",
+"E2",
+"E3"
+],
+"meaning": "Every amount is off by the same factor, as after a wrong currency conversion.",
+"action": "Check the conversion step, then upload a corrected file.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "fare_amount",
+"text": "The distribution of fare_amount moved away from its baseline (PSI 0.44)."
+},
+{
+"id": "E2",
+"kind": "distribution_shift",
+"column": "total_amount",
+"text": "The distribution of total_amount moved away from its baseline (PSI 0.60)."
+},
+{
+"id": "E3",
+"kind": "distribution_shift",
+"column": "tip_amount",
+"text": "The distribution of tip_amount moved away from its baseline (PSI 0.32)."
+},
+{
+"id": "E4",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.33x normal (largest gap between columns 2%); average distance is 0.96x normal.",
+"factor": 1.3256280477178044,
+"spread": 0.01991904877093509,
+"distance": 0.9565969220127961
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"fare_amount",
+"tip_amount",
+"total_amount"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"fare_amount"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+}
+],
+"action": "Check the conversion step, then upload a corrected file.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:53.371+00:00",
+"resolved_at": "2026-12-16T23:16:54.567+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-03-02",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 61670,
+"rows_recorded_at_publish": 61670,
+"mart_trips": 61670,
+"demand_trips": 61670,
+"validated_revenue_cents": 106048751,
+"mart_revenue_cents": 106048751,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Currency error in 2021-03-02-w1",
+"at": "2026-12-16T23:16:53.376+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:16:54.570+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-24-w3-066bb691",
+"batch_id": "2021-02-24-w3",
+"claim_id": "066bb691cd906c25c9befc97",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Duplicate rows in 2021-02-24-w3",
+"cause": "duplicate_rows",
+"causes": [
+{
+"cause": "duplicate_rows",
+"strength": 0.95,
+"evidence": [
+"E1"
+],
+"meaning": "The producer wrote some rows more than once.",
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "duplicate_rows",
+"column": null,
+"text": "17.0% of rows are exact copies of another row."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.99x normal (largest gap between columns 2%); average distance is 0.95x normal.",
+"factor": 0.9860243414570296,
+"spread": 0.023863803302009056,
+"distance": 0.9535638956777929
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:44.851+00:00",
+"resolved_at": "2026-12-16T23:16:45.831+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-02-24",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 59684,
+"rows_recorded_at_publish": 59684,
+"mart_trips": 59684,
+"demand_trips": 59684,
+"validated_revenue_cents": 105163859,
+"mart_revenue_cents": 105163859,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Duplicate rows in 2021-02-24-w3",
+"at": "2026-12-16T23:16:44.854+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:16:45.836+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-21-w0-583d5df9",
+"batch_id": "2021-02-21-w0",
+"claim_id": "583d5df98106e163d5df9d37",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Demand change in 2021-02-21-w0",
+"cause": "demand_change",
+"causes": [
+{
+"cause": "demand_change",
+"strength": 0.6,
+"evidence": [
+"E1"
+],
+"meaning": "Volume changed but the file looks complete. This may be a real event.",
+"action": "Check for a real-world reason, then release or dismiss.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "volume_change",
+"column": null,
+"text": "2,785 rows arrived; similar batches hold about 1,776."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.96x normal (largest gap between columns 20%); average distance is 0.81x normal.",
+"factor": 0.9550055633954867,
+"spread": 0.18635977044515534,
+"distance": 0.810511122820683
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Check for a real-world reason, then release or dismiss.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:38.707+00:00",
+"resolved_at": "2026-12-16T23:16:38.835+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Demand change in 2021-02-21-w0",
+"at": "2026-12-16T23:16:38.711+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:16:38.838+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-19-w2-7ba813c6",
+"batch_id": "2021-02-19-w2",
+"claim_id": "7ba813c670ddabbc345372a9",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Timezone shift in 2021-02-19-w2",
+"cause": "timezone_shift",
+"causes": [
+{
+"cause": "timezone_shift",
+"strength": 0.92,
+"evidence": [
+"E1",
+"E4"
+],
+"meaning": "Timestamps are offset, as when local time is read as UTC.",
+"action": "Fix the time zone upstream, then upload a corrected file.",
+"automatic": false
+},
+{
+"cause": "demand_change",
+"strength": 0.6,
+"evidence": [
+"E3"
+],
+"meaning": "Volume changed but the file looks complete. This may be a real event.",
+"action": "Check for a real-world reason, then release or dismiss.",
+"automatic": false
+},
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E2"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "pickup_inside_window",
+"column": "tpep_pickup_datetime",
+"text": "84.7% of rows fail the rule pickup_inside_window."
+},
+{
+"id": "E2",
+"kind": "distribution_shift",
+"column": "window_position",
+"text": "The distribution of window_position moved away from its baseline (PSI 6.73)."
+},
+{
+"id": "E3",
+"kind": "volume_change",
+"column": null,
+"text": "3,395 rows arrived; similar batches hold about 24,475."
+},
+{
+"id": "E4",
+"kind": "time_overshoot",
+"column": null,
+"text": "Trips begin up to 300 minutes outside the window."
+},
+{
+"id": "E5",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.97x normal (largest gap between columns 3%); average distance is 0.96x normal.",
+"factor": 0.9748653595851023,
+"spread": 0.026468363513723933,
+"distance": 0.9605006628714029
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Fix the time zone upstream, then upload a corrected file.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:36.049+00:00",
+"resolved_at": "2026-12-16T23:16:37.127+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-02-19",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 52830,
+"rows_recorded_at_publish": 52830,
+"mart_trips": 52830,
+"demand_trips": 52830,
+"validated_revenue_cents": 89334200,
+"mart_revenue_cents": 89334200,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Timezone shift in 2021-02-19-w2",
+"at": "2026-12-16T23:16:36.053+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:16:37.133+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-18-w2-089bf486",
+"batch_id": "2021-02-18-w2",
+"claim_id": "089bf486d22693d17443bc4b",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Demand change in 2021-02-18-w2",
+"cause": "demand_change",
+"causes": [
+{
+"cause": "demand_change",
+"strength": 0.6,
+"evidence": [
+"E1"
+],
+"meaning": "Volume changed but the file looks complete. This may be a real event.",
+"action": "Check for a real-world reason, then release or dismiss.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "volume_change",
+"column": null,
+"text": "14,744 rows arrived; similar batches hold about 25,355."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.99x normal (largest gap between columns 1%); average distance is 1.02x normal.",
+"factor": 0.9897865622388249,
+"spread": 0.01168310051705596,
+"distance": 1.0173102529960054
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Check for a real-world reason, then release or dismiss.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:34.616+00:00",
+"resolved_at": "2026-12-16T23:16:34.818+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Demand change in 2021-02-18-w2",
+"at": "2026-12-16T23:16:34.620+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:16:34.822+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-16-w0-6c69de82",
+"batch_id": "2021-02-16-w0",
+"claim_id": "6c69de827737947c1d2c9581",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Input drift in 2021-02-16-w0",
+"cause": "input_drift",
+"causes": [
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E1"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "PULocationID",
+"text": "The distribution of PULocationID moved away from its baseline (PSI 0.15)."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.16x normal (largest gap between columns 16%); average distance is 1.32x normal.",
+"factor": 1.1604168740465317,
+"spread": 0.1525215228462772,
+"distance": 1.325
+}
+],
+"impact": [
+{
+"name": "marts.zone_demand",
+"via_columns": [
+"PULocationID"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"PULocationID"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Review the affected models.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:30.924+00:00",
+"resolved_at": "2026-12-16T23:16:31.038+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Input drift in 2021-02-16-w0",
+"at": "2026-12-16T23:16:30.928+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:16:31.041+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-13-w2-0571075d",
+"batch_id": "2021-02-13-w2",
+"claim_id": "0571075d13ddde2be9cac538",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Missing values in 2021-02-13-w2",
+"cause": "missing_values",
+"causes": [
+{
+"cause": "missing_values",
+"strength": 0.9,
+"evidence": [
+"E1",
+"E2"
+],
+"meaning": "The producer stopped filling some fields.",
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "nulls_in_required_column",
+"column": "PULocationID",
+"text": "30.0% of PULocationID is missing."
+},
+{
+"id": "E2",
+"kind": "nulls_in_required_column",
+"column": "fare_amount",
+"text": "30.0% of fare_amount is missing."
+},
+{
+"id": "E3",
+"kind": "total_matches_parts",
+"column": "total_amount",
+"text": "21.0% of rows fail the rule total_matches_parts."
+},
+{
+"id": "E4",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.00x normal (largest gap between columns 3%); average distance is 1.01x normal.",
+"factor": 0.9980444863073316,
+"spread": 0.03144771806772361,
+"distance": 1.0117490404950262
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"fare_amount",
+"total_amount"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [
+"PULocationID"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"PULocationID",
+"fare_amount"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:27.352+00:00",
+"resolved_at": "2026-12-16T23:16:28.217+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-02-13",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 48116,
+"rows_recorded_at_publish": 48116,
+"mart_trips": 48116,
+"demand_trips": 48116,
+"validated_revenue_cents": 80826110,
+"mart_revenue_cents": 80826110,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Missing values in 2021-02-13-w2",
+"at": "2026-12-16T23:16:27.356+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:16:28.220+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-10-w1-late",
+"batch_id": "2021-02-10-w1",
+"claim_id": "none",
+"severity": "high",
+"decision": "LATE",
+"title": "Late batch in 2021-02-10-w1",
+"cause": "late_batch",
+"causes": [
+{
+"cause": "late_batch",
+"strength": 1,
+"evidence": [
+"E1"
+],
+"meaning": "The expected batch has not arrived.",
+"action": "Check the producer. The incident closes when the batch lands.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "batch_overdue",
+"column": null,
+"text": "Batch 2021-02-10-w1 closed 6.0 hours ago and has not arrived."
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Check the producer. The incident closes when the batch lands.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:22.853+00:00",
+"resolved_at": "2026-12-16T23:16:23.374+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-02-10",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 57534,
+"rows_recorded_at_publish": 57534,
+"mart_trips": 57534,
+"demand_trips": 57534,
+"validated_revenue_cents": 102006481,
+"mart_revenue_cents": 102006481,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Late batch in 2021-02-10-w1",
+"at": "2026-12-16T23:16:22.857+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:16:23.378+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-07-w3-05e6775c",
+"batch_id": "2021-02-07-w3",
+"claim_id": "05e6775c5ac3429cf81fccff",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Input drift in 2021-02-07-w3",
+"cause": "input_drift",
+"causes": [
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E1"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "window_position",
+"text": "The distribution of window_position moved away from its baseline (PSI 0.23)."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.05x normal (largest gap between columns 5%); average distance is 1.16x normal.",
+"factor": 1.0491764538330042,
+"spread": 0.04557194208645178,
+"distance": 1.161875945537065
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Review the affected models.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:18.962+00:00",
+"resolved_at": "2026-12-16T23:16:19.056+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Input drift in 2021-02-07-w3",
+"at": "2026-12-16T23:16:18.966+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:16:19.060+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-06-w3-3a11046d",
+"batch_id": "2021-02-06-w3",
+"claim_id": "3a11046daf991100099be7ea",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Unit error in 2021-02-06-w3",
+"cause": "unit_error",
+"causes": [
+{
+"cause": "unit_error",
+"strength": 0.94,
+"evidence": [
+"E10",
+"E1",
+"E2",
+"E3",
+"E4",
+"E5",
+"E6",
+"E7",
+"E8"
+],
+"meaning": "Amounts are in the wrong unit, for example cents loaded as dollars.",
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"automatic": false
+},
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E3",
+"E4",
+"E5",
+"E6",
+"E7",
+"E8"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+},
+{
+"cause": "misjoined_records",
+"strength": 0.4,
+"evidence": [
+"E9",
+"E10"
+],
+"meaning": "Amounts are attached to the wrong trips, as after a join on a bad key.",
+"action": "Check the producer's join, then upload a corrected file.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "fare_in_range",
+"column": "fare_amount",
+"text": "39.8% of rows fail the rule fare_in_range."
+},
+{
+"id": "E2",
+"kind": "total_matches_parts",
+"column": "total_amount",
+"text": "61.7% of rows fail the rule total_matches_parts."
+},
+{
+"id": "E3",
+"kind": "distribution_shift",
+"column": "fare_amount",
+"text": "The distribution of fare_amount moved away from its baseline (PSI 8.42)."
+},
+{
+"id": "E4",
+"kind": "distribution_shift",
+"column": "total_amount",
+"text": "The distribution of total_amount moved away from its baseline (PSI 8.27)."
+},
+{
+"id": "E5",
+"kind": "distribution_shift",
+"column": "tip_amount",
+"text": "The distribution of tip_amount moved away from its baseline (PSI 5.18)."
+},
+{
+"id": "E6",
+"kind": "distribution_shift",
+"column": "trip_distance",
+"text": "The distribution of trip_distance moved away from its baseline (PSI 2.17)."
+},
+{
+"id": "E7",
+"kind": "distribution_shift",
+"column": "duration_min",
+"text": "The distribution of duration_min moved away from its baseline (PSI 1.27)."
+},
+{
+"id": "E8",
+"kind": "distribution_shift",
+"column": "PULocationID",
+"text": "The distribution of PULocationID moved away from its baseline (PSI 0.20)."
+},
+{
+"id": "E9",
+"kind": "unusual_rows",
+"column": "fare_amount",
+"text": "100.0% of trips have an unusual mix of distance, time and fare; 1.5% is normal."
+},
+{
+"id": "E10",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 71.35x normal (largest gap between columns 40%); average distance is 0.42x normal.",
+"factor": 71.3465471502845,
+"spread": 0.33733083887346993,
+"distance": 0.417426776535857
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"fare_amount",
+"tip_amount",
+"total_amount",
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [
+"PULocationID",
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"PULocationID",
+"fare_amount",
+"tpep_dropoff_datetime",
+"tpep_pickup_datetime",
+"trip_distance"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:17.466+00:00",
+"resolved_at": "2026-12-16T23:16:18.300+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-02-06",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 49788,
+"rows_recorded_at_publish": 49788,
+"mart_trips": 49788,
+"demand_trips": 49788,
+"validated_revenue_cents": 84417368,
+"mart_revenue_cents": 84417368,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Unit error in 2021-02-06-w3",
+"at": "2026-12-16T23:16:17.472+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:16:18.304+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-04-w2-6e3cfbaf",
+"batch_id": "2021-02-04-w2",
+"claim_id": "6e3cfbaf54479e8ce98d4772",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Input drift in 2021-02-04-w2",
+"cause": "input_drift",
+"causes": [
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E1"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "duration_min",
+"text": "The distribution of duration_min moved away from its baseline (PSI 0.21)."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.09x normal (largest gap between columns 9%); average distance is 1.02x normal.",
+"factor": 1.090661511828437,
+"spread": 0.08617680878715062,
+"distance": 1.019786791976543
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"tpep_dropoff_datetime",
+"tpep_pickup_datetime"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Review the affected models.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:14.470+00:00",
+"resolved_at": "2026-12-16T23:16:14.585+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Input drift in 2021-02-04-w2",
+"at": "2026-12-16T23:16:14.475+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:16:14.588+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-04-w1-57ffa6c8",
+"batch_id": "2021-02-04-w1",
+"claim_id": "57ffa6c8aac0f426a01e21c9",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Input drift in 2021-02-04-w1",
+"cause": "input_drift",
+"causes": [
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E1"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "duration_min",
+"text": "The distribution of duration_min moved away from its baseline (PSI 0.17)."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.06x normal (largest gap between columns 6%); average distance is 1.00x normal.",
+"factor": 1.0586500211095204,
+"spread": 0.05729831354916435,
+"distance": 0.9982951683521253
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"tpep_dropoff_datetime",
+"tpep_pickup_datetime"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Review the affected models.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:14.089+00:00",
+"resolved_at": "2026-12-16T23:16:14.202+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Input drift in 2021-02-04-w1",
+"at": "2026-12-16T23:16:14.095+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:16:14.206+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-03-w1-ef0bcc14",
+"batch_id": "2021-02-03-w1",
+"claim_id": "ef0bcc1429f4c86e0bf0d8ca",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Input drift in 2021-02-03-w1",
+"cause": "input_drift",
+"causes": [
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E1"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "duration_min",
+"text": "The distribution of duration_min moved away from its baseline (PSI 0.17)."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.05x normal (largest gap between columns 5%); average distance is 1.00x normal.",
+"factor": 1.0543497917657758,
+"spread": 0.051406738074594144,
+"distance": 1.0042233329458716
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [
+"tpep_pickup_datetime"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [
+"tpep_dropoff_datetime",
+"tpep_pickup_datetime"
+],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Review the affected models.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:12.740+00:00",
+"resolved_at": "2026-12-16T23:16:12.842+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Input drift in 2021-02-03-w1",
+"at": "2026-12-16T23:16:12.744+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:16:12.845+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-02-w2-797720fa",
+"batch_id": "2021-02-02-w2",
+"claim_id": "797720fa249b87ded4dc5c87",
+"severity": "warning",
+"decision": "PUBLISH_WITH_WARNING",
+"title": "Demand change in 2021-02-02-w2",
+"cause": "demand_change",
+"causes": [
+{
+"cause": "demand_change",
+"strength": 0.6,
+"evidence": [
+"E1"
+],
+"meaning": "Volume changed but the file looks complete. This may be a real event.",
+"action": "Check for a real-world reason, then release or dismiss.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "volume_change",
+"column": null,
+"text": "13,456 rows arrived; similar batches hold about 23,682."
+},
+{
+"id": "E2",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.97x normal (largest gap between columns 3%); average distance is 1.03x normal.",
+"factor": 0.9714750093794132,
+"spread": 0.02835377639411809,
+"distance": 1.026505369036292
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "may hold bad data"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "may hold bad data"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "may hold bad data"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "may hold bad data"
+}
+],
+"action": "Check for a real-world reason, then release or dismiss.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:11.781+00:00",
+"resolved_at": "2026-12-16T23:16:11.899+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "dismissed",
+"note": "Reviewed: genuine change, no action needed."
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Demand change in 2021-02-02-w2",
+"at": "2026-12-16T23:16:11.785+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "dismissed",
+"note": "Reviewed: genuine change, no action needed.",
+"at": "2026-12-16T23:16:11.902+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-02-w0-a8daefb4",
+"batch_id": "2021-02-02-w0",
+"claim_id": "a8daefb430a24ca3ce5e4d18",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Missing values in 2021-02-02-w0",
+"cause": "missing_values",
+"causes": [
+{
+"cause": "missing_values",
+"strength": 0.9,
+"evidence": [
+"E5",
+"E6",
+"E7",
+"E8",
+"E9"
+],
+"meaning": "The producer stopped filling some fields.",
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"automatic": false
+},
+{
+"cause": "demand_change",
+"strength": 0.6,
+"evidence": [
+"E4"
+],
+"meaning": "Volume changed but the file looks complete. This may be a real event.",
+"action": "Check for a real-world reason, then release or dismiss.",
+"automatic": false
+},
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E2",
+"E3"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+},
+{
+"cause": "misjoined_records",
+"strength": 0.4,
+"evidence": [
+"E10",
+"E11"
+],
+"meaning": "Amounts are attached to the wrong trips, as after a join on a bad key.",
+"action": "Check the producer's join, then upload a corrected file.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "dropoff_after_pickup",
+"column": "tpep_dropoff_datetime",
+"text": "5.1% of rows fail the rule dropoff_after_pickup."
+},
+{
+"id": "E2",
+"kind": "distribution_shift",
+"column": "trip_distance",
+"text": "The distribution of trip_distance moved away from its baseline (PSI 0.11)."
+},
+{
+"id": "E3",
+"kind": "distribution_shift",
+"column": "PULocationID",
+"text": "The distribution of PULocationID moved away from its baseline (PSI 0.40)."
+},
+{
+"id": "E4",
+"kind": "volume_change",
+"column": null,
+"text": "278 rows arrived; similar batches hold about 927."
+},
+{
+"id": "E5",
+"kind": "null_rate_change",
+"column": "VendorID",
+"text": "23.0% of VendorID is missing; 11.4% is normal."
+},
+{
+"id": "E6",
+"kind": "null_rate_change",
+"column": "passenger_count",
+"text": "23.0% of passenger_count is missing; 11.4% is normal."
+},
+{
+"id": "E7",
+"kind": "null_rate_change",
+"column": "RatecodeID",
+"text": "23.0% of RatecodeID is missing; 11.4% is normal."
+},
+{
+"id": "E8",
+"kind": "null_rate_change",
+"column": "store_and_fwd_flag",
+"text": "23.0% of store_and_fwd_flag is missing; 11.4% is normal."
+},
+{
+"id": "E9",
+"kind": "null_rate_change",
+"column": "payment_type",
+"text": "23.0% of payment_type is missing; 11.4% is normal."
+},
+{
+"id": "E10",
+"kind": "unusual_rows",
+"column": "fare_amount",
+"text": "7.9% of trips have an unusual mix of distance, time and fare; 3.5% is normal."
+},
+{
+"id": "E11",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.93x normal (largest gap between columns 9%); average distance is 0.83x normal.",
+"factor": 0.9326955391366745,
+"spread": 0.08362224268188946,
+"distance": 0.8304774049573601
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:10.955+00:00",
+"resolved_at": "2026-12-16T23:16:11.187+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "released",
+"note": "Checked against weather and news: the data is genuine.",
+"verification": {
+"dt": "2021-02-02",
+"version": 1,
+"passes": 1,
+"windows": [
+0
+],
+"complete": false,
+"validated_rows": 278,
+"rows_recorded_at_publish": 278,
+"mart_trips": 278,
+"demand_trips": 278,
+"validated_revenue_cents": 534828,
+"mart_revenue_cents": 534828,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Missing values in 2021-02-02-w0",
+"at": "2026-12-16T23:16:10.962+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "release requested",
+"note": "Checked against weather and news: the data is genuine.",
+"at": "2026-12-16T23:16:11.101+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "released",
+"note": "Checked against weather and news: the data is genuine.",
+"at": "2026-12-16T23:16:11.193+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-01-w3-dd9f1593",
+"batch_id": "2021-02-01-w3",
+"claim_id": "dd9f159322df6c3ce10d8c3f",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Missing values in 2021-02-01-w3",
+"cause": "missing_values",
+"causes": [
+{
+"cause": "missing_values",
+"strength": 0.9,
+"evidence": [
+"E5",
+"E6",
+"E7",
+"E8",
+"E9"
+],
+"meaning": "The producer stopped filling some fields.",
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"automatic": false
+},
+{
+"cause": "demand_change",
+"strength": 0.6,
+"evidence": [
+"E4"
+],
+"meaning": "Volume changed but the file looks complete. This may be a real event.",
+"action": "Check for a real-world reason, then release or dismiss.",
+"automatic": false
+},
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E1",
+"E2",
+"E3"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+},
+{
+"cause": "misjoined_records",
+"strength": 0.4,
+"evidence": [
+"E10",
+"E11"
+],
+"meaning": "Amounts are attached to the wrong trips, as after a join on a bad key.",
+"action": "Check the producer's join, then upload a corrected file.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "tip_amount",
+"text": "The distribution of tip_amount moved away from its baseline (PSI 0.19)."
+},
+{
+"id": "E2",
+"kind": "distribution_shift",
+"column": "payment_type",
+"text": "The distribution of payment_type moved away from its baseline (PSI 0.13)."
+},
+{
+"id": "E3",
+"kind": "distribution_shift",
+"column": "PULocationID",
+"text": "The distribution of PULocationID moved away from its baseline (PSI 0.22)."
+},
+{
+"id": "E4",
+"kind": "volume_change",
+"column": null,
+"text": "965 rows arrived; similar batches hold about 10,929."
+},
+{
+"id": "E5",
+"kind": "null_rate_change",
+"column": "VendorID",
+"text": "15.8% of VendorID is missing; 5.0% is normal."
+},
+{
+"id": "E6",
+"kind": "null_rate_change",
+"column": "passenger_count",
+"text": "15.8% of passenger_count is missing; 5.0% is normal."
+},
+{
+"id": "E7",
+"kind": "null_rate_change",
+"column": "RatecodeID",
+"text": "15.8% of RatecodeID is missing; 5.0% is normal."
+},
+{
+"id": "E8",
+"kind": "null_rate_change",
+"column": "store_and_fwd_flag",
+"text": "15.8% of store_and_fwd_flag is missing; 5.0% is normal."
+},
+{
+"id": "E9",
+"kind": "null_rate_change",
+"column": "payment_type",
+"text": "15.8% of payment_type is missing; 5.0% is normal."
+},
+{
+"id": "E10",
+"kind": "unusual_rows",
+"column": "fare_amount",
+"text": "3.7% of trips have an unusual mix of distance, time and fare; 1.5% is normal."
+},
+{
+"id": "E11",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.99x normal (largest gap between columns 9%); average distance is 0.98x normal.",
+"factor": 0.9897994381870548,
+"spread": 0.08166311416066681,
+"distance": 0.9768158756663027
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:10.563+00:00",
+"resolved_at": "2026-12-16T23:16:10.800+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "released",
+"note": "Checked against weather and news: the data is genuine.",
+"verification": {
+"dt": "2021-02-01",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 6667,
+"rows_recorded_at_publish": 6667,
+"mart_trips": 6667,
+"demand_trips": 6667,
+"validated_revenue_cents": 12390044,
+"mart_revenue_cents": 12390044,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Missing values in 2021-02-01-w3",
+"at": "2026-12-16T23:16:10.570+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "release requested",
+"note": "Checked against weather and news: the data is genuine.",
+"at": "2026-12-16T23:16:10.700+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "released",
+"note": "Checked against weather and news: the data is genuine.",
+"at": "2026-12-16T23:16:10.806+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-01-w2-54dc3420",
+"batch_id": "2021-02-01-w2",
+"claim_id": "54dc3420c6dcade50fd60c00",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Missing values in 2021-02-01-w2",
+"cause": "missing_values",
+"causes": [
+{
+"cause": "missing_values",
+"strength": 0.9,
+"evidence": [
+"E6",
+"E7",
+"E8",
+"E9",
+"E10"
+],
+"meaning": "The producer stopped filling some fields.",
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"automatic": false
+},
+{
+"cause": "demand_change",
+"strength": 0.6,
+"evidence": [
+"E5"
+],
+"meaning": "Volume changed but the file looks complete. This may be a real event.",
+"action": "Check for a real-world reason, then release or dismiss.",
+"automatic": false
+},
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E2",
+"E3",
+"E4"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+},
+{
+"cause": "misjoined_records",
+"strength": 0.4,
+"evidence": [
+"E11",
+"E12"
+],
+"meaning": "Amounts are attached to the wrong trips, as after a join on a bad key.",
+"action": "Check the producer's join, then upload a corrected file.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "dropoff_after_pickup",
+"column": "tpep_dropoff_datetime",
+"text": "3.6% of rows fail the rule dropoff_after_pickup."
+},
+{
+"id": "E2",
+"kind": "distribution_shift",
+"column": "tip_amount",
+"text": "The distribution of tip_amount moved away from its baseline (PSI 0.20)."
+},
+{
+"id": "E3",
+"kind": "distribution_shift",
+"column": "duration_min",
+"text": "The distribution of duration_min moved away from its baseline (PSI 0.11)."
+},
+{
+"id": "E4",
+"kind": "distribution_shift",
+"column": "PULocationID",
+"text": "The distribution of PULocationID moved away from its baseline (PSI 0.20)."
+},
+{
+"id": "E5",
+"kind": "volume_change",
+"column": null,
+"text": "2,046 rows arrived; similar batches hold about 23,682."
+},
+{
+"id": "E6",
+"kind": "null_rate_change",
+"column": "VendorID",
+"text": "19.4% of VendorID is missing; 6.9% is normal."
+},
+{
+"id": "E7",
+"kind": "null_rate_change",
+"column": "passenger_count",
+"text": "19.4% of passenger_count is missing; 6.9% is normal."
+},
+{
+"id": "E8",
+"kind": "null_rate_change",
+"column": "RatecodeID",
+"text": "19.4% of RatecodeID is missing; 6.9% is normal."
+},
+{
+"id": "E9",
+"kind": "null_rate_change",
+"column": "store_and_fwd_flag",
+"text": "19.4% of store_and_fwd_flag is missing; 6.9% is normal."
+},
+{
+"id": "E10",
+"kind": "null_rate_change",
+"column": "payment_type",
+"text": "19.4% of payment_type is missing; 6.9% is normal."
+},
+{
+"id": "E11",
+"kind": "unusual_rows",
+"column": "fare_amount",
+"text": "4.9% of trips have an unusual mix of distance, time and fare; 1.3% is normal."
+},
+{
+"id": "E12",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 1.07x normal (largest gap between columns 21%); average distance is 1.20x normal.",
+"factor": 1.070623993812676,
+"spread": 0.1928440012112154,
+"distance": 1.1959843880463696
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:10.123+00:00",
+"resolved_at": "2026-12-16T23:16:10.400+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "released",
+"note": "Checked against weather and news: the data is genuine.",
+"verification": {
+"dt": "2021-02-01",
+"version": 3,
+"passes": 1,
+"windows": [
+0,
+1,
+2
+],
+"complete": false,
+"validated_rows": 5702,
+"rows_recorded_at_publish": 5702,
+"mart_trips": 5702,
+"demand_trips": 5702,
+"validated_revenue_cents": 10606549,
+"mart_revenue_cents": 10606549,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Missing values in 2021-02-01-w2",
+"at": "2026-12-16T23:16:10.131+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "release requested",
+"note": "Checked against weather and news: the data is genuine.",
+"at": "2026-12-16T23:16:10.300+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "released",
+"note": "Checked against weather and news: the data is genuine.",
+"at": "2026-12-16T23:16:10.405+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-02-01-w1-d51bab0c",
+"batch_id": "2021-02-01-w1",
+"claim_id": "d51bab0c570c20eb0fa75104",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Demand change in 2021-02-01-w1",
+"cause": "demand_change",
+"causes": [
+{
+"cause": "demand_change",
+"strength": 0.6,
+"evidence": [
+"E3"
+],
+"meaning": "Volume changed but the file looks complete. This may be a real event.",
+"action": "Check for a real-world reason, then release or dismiss.",
+"automatic": false
+},
+{
+"cause": "input_drift",
+"strength": 0.5,
+"evidence": [
+"E1",
+"E2"
+],
+"meaning": "The data is valid but its mix has changed. Models may be less accurate.",
+"action": "Review the affected models.",
+"automatic": false
+},
+{
+"cause": "misjoined_records",
+"strength": 0.4,
+"evidence": [
+"E4",
+"E5"
+],
+"meaning": "Amounts are attached to the wrong trips, as after a join on a bad key.",
+"action": "Check the producer's join, then upload a corrected file.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "distribution_shift",
+"column": "tip_amount",
+"text": "The distribution of tip_amount moved away from its baseline (PSI 0.12)."
+},
+{
+"id": "E2",
+"kind": "distribution_shift",
+"column": "window_position",
+"text": "The distribution of window_position moved away from its baseline (PSI 0.13)."
+},
+{
+"id": "E3",
+"kind": "volume_change",
+"column": null,
+"text": "3,032 rows arrived; similar batches hold about 16,235."
+},
+{
+"id": "E4",
+"kind": "unusual_rows",
+"column": "fare_amount",
+"text": "2.9% of trips have an unusual mix of distance, time and fare; 1.5% is normal."
+},
+{
+"id": "E5",
+"kind": "money_ratio",
+"column": null,
+"text": "Average amounts are 0.97x normal (largest gap between columns 17%); average distance is 1.04x normal.",
+"factor": 0.9739850553724384,
+"spread": 0.15714716102032042,
+"distance": 1.0370284611673901
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "marts.zone_demand",
+"via_columns": [],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.fare_estimator",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.operations",
+"via_columns": [],
+"type": "dashboard",
+"owner": "operations",
+"effect": "waiting for this batch"
+},
+{
+"name": "model.demand_forecaster",
+"via_columns": [],
+"type": "ml_model",
+"owner": "data-science",
+"effect": "waiting for this batch"
+}
+],
+"action": "Check for a real-world reason, then release or dismiss.",
+"releasable": true,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:09.741+00:00",
+"resolved_at": "2026-12-16T23:16:09.942+00:00",
+"resolution": {
+"by": "arn:aws:iam::123456789012:user/scripted-operator",
+"how": "released",
+"note": "Checked against weather and news: the data is genuine.",
+"verification": {
+"dt": "2021-02-01",
+"version": 2,
+"passes": 1,
+"windows": [
+0,
+1
+],
+"complete": false,
+"validated_rows": 3656,
+"rows_recorded_at_publish": 3656,
+"mart_trips": 3656,
+"demand_trips": 3656,
+"validated_revenue_cents": 6515315,
+"mart_revenue_cents": 6515315,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Demand change in 2021-02-01-w1",
+"at": "2026-12-16T23:16:09.746+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "release requested",
+"note": "Checked against weather and news: the data is genuine.",
+"at": "2026-12-16T23:16:09.859+00:00"
+},
+{
+"actor": "arn:aws:iam::123456789012:user/scripted-operator",
+"action": "released",
+"note": "Checked against weather and news: the data is genuine.",
+"at": "2026-12-16T23:16:09.948+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-01-27-w1-cbaeaa11",
+"batch_id": "2021-01-27-w1",
+"claim_id": "cbaeaa11f7dc6bc455b42afd",
+"severity": "critical",
+"decision": "QUARANTINE",
+"title": "Schema change in 2021-01-27-w1",
+"cause": "schema_change",
+"causes": [
+{
+"cause": "schema_change",
+"strength": 0.98,
+"evidence": [
+"E1"
+],
+"meaning": "The producer changed the file layout.",
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"automatic": false
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "missing_column",
+"column": "total_amount",
+"text": "Required column total_amount is missing."
+}
+],
+"impact": [
+{
+"name": "marts.daily_revenue",
+"via_columns": [
+"total_amount"
+],
+"type": "table",
+"owner": "data-engineering",
+"effect": "waiting for this batch"
+},
+{
+"name": "dashboard.revenue",
+"via_columns": [],
+"type": "dashboard",
+"owner": "finance",
+"effect": "waiting for this batch"
+},
+{
+"name": "report.monthly_finance",
+"via_columns": [],
+"type": "report",
+"owner": "finance",
+"effect": "waiting for this batch"
+}
+],
+"action": "Ask the producer for a corrected file. It is replayed on arrival.",
+"releasable": false,
+"ai_explanation": null,
+"opened_at": "2026-12-16T23:16:02.801+00:00",
+"resolved_at": "2026-12-16T23:16:03.729+00:00",
+"resolution": {
+"by": "platform",
+"how": "recovered",
+"note": "",
+"verification": {
+"dt": "2021-01-27",
+"version": 4,
+"passes": 1,
+"windows": [
+0,
+1,
+2,
+3
+],
+"complete": true,
+"validated_rows": 52499,
+"rows_recorded_at_publish": 52499,
+"mart_trips": 52499,
+"demand_trips": 52499,
+"validated_revenue_cents": 89046461,
+"mart_revenue_cents": 89046461,
+"passed": true
+}
+},
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Schema change in 2021-01-27-w1",
+"at": "2026-12-16T23:16:02.804+00:00"
+},
+{
+"actor": "platform",
+"action": "recovered",
+"note": "",
+"at": "2026-12-16T23:16:03.733+00:00"
+}
+]
+},
+{
+"status": "RESOLVED",
+"incident_id": "2021-01-19-w2-f2ce7dbd",
+"batch_id": "2021-01-19-w2",
+"claim_id": "f2ce7dbd3744bef51b3ef0a2",
+"severity": "info",
+"decision": "DUPLICATE",
+"title": "Duplicate delivery in 2021-01-19-w2",
+"cause": "duplicate_delivery",
+"causes": [
+{
+"cause": "duplicate_delivery",
+"strength": 1,
+"evidence": [
+"E1"
+],
+"meaning": "The same rows were delivered before.",
+"action": "Ignore the copy. Nothing was published twice.",
+"automatic": true
+}
+],
+"evidence": [
+{
+"id": "E1",
+"kind": "same_content",
+"column": null,
+"text": "These 23,624 rows were already delivered as 2021-01-19-w2 at 2026-12-16T23:15:52Z (content hash 5528dc0ba9c3)."
+}
+],
+"impact": [],
+"action": "Ignore the copy. Nothing was published twice.",
+"releasable": false,
+"ai_explanation": null,
+"resolution": {
+"by": "platform",
+"how": "contained",
+"note": "No copy of these rows was published."
+},
+"opened_at": "2026-12-16T23:15:53.222+00:00",
+"resolved_at": "2026-12-16T23:15:53.222+00:00",
+"events": [
+{
+"actor": "platform",
+"action": "opened",
+"note": "Duplicate delivery in 2021-01-19-w2",
+"at": "2026-12-16T23:15:53.230+00:00"
+}
+]
+}
+]
+}

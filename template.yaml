@@ -1,0 +1,499 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: SentinelData - batch data reliability with controlled recovery
+
+Parameters:
+  Stage: {Type: String, Default: dev, AllowedPattern: "[a-z0-9]{2,8}"}
+  AlertEmail: {Type: String, Description: Receives incident notifications (confirm the subscription email)}
+  ImageUri: {Type: String, Description: "Container image for all functions, pushed by scripts/deploy.sh"}
+  ModelVersion: {Type: String, Default: v1}
+  BedrockModelId:
+    Type: String
+    Default: ""
+    Description: Optional. Model or inference profile id for written explanations. Empty turns the feature off.
+  MonthlyBudgetUsd: {Type: Number, Default: 20}
+
+Conditions:
+  UseBedrock: !Not [!Equals [!Ref BedrockModelId, ""]]
+
+Globals:
+  Function:
+    Architectures: [x86_64]
+    Timeout: 60
+    MemorySize: 1024
+    Tracing: Active
+    Environment:
+      Variables:
+        STAGE: !Ref Stage
+        LAKE_BUCKET: !Sub "sentineldata-${Stage}-${AWS::AccountId}-${AWS::Region}"
+        STATE_TABLE: !Ref StateTable
+        MODEL_VERSION: !Ref ModelVersion
+        BEDROCK_MODEL_ID: !Ref BedrockModelId
+
+Resources:
+  # ---------------------------------------------------------------- storage
+  LakeBucket:
+    Type: AWS::S3::Bucket
+    DependsOn: IngestQueuePolicy
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketName: !Sub "sentineldata-${Stage}-${AWS::AccountId}-${AWS::Region}"
+      VersioningConfiguration: {Status: Enabled}
+      BucketEncryption: {ServerSideEncryptionConfiguration: [{ServerSideEncryptionByDefault: {SSEAlgorithm: AES256}}]}
+      PublicAccessBlockConfiguration: {BlockPublicAcls: true, BlockPublicPolicy: true, IgnorePublicAcls: true, RestrictPublicBuckets: true}
+      NotificationConfiguration:
+        QueueConfigurations:
+          - Event: s3:ObjectCreated:*
+            Queue: !GetAtt IngestQueue.Arn
+            Filter: {S3Key: {Rules: [{Name: prefix, Value: raw/}]}}
+      LifecycleConfiguration:
+        Rules:
+          - {Id: staging, Status: Enabled, Prefix: staging/, ExpirationInDays: 30, NoncurrentVersionExpiration: {NoncurrentDays: 1}}
+          - {Id: athena-results, Status: Enabled, Prefix: athena-results/, ExpirationInDays: 7, NoncurrentVersionExpiration: {NoncurrentDays: 1}}
+          - {Id: old-versions, Status: Enabled, NoncurrentVersionExpiration: {NoncurrentDays: 30}, AbortIncompleteMultipartUpload: {DaysAfterInitiation: 2}}
+
+  LakeBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref LakeBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: RequireTls
+            Effect: Deny
+            Principal: "*"
+            Action: s3:*
+            Resource: [!GetAtt LakeBucket.Arn, !Sub "${LakeBucket.Arn}/*"]
+            Condition: {Bool: {"aws:SecureTransport": "false"}}
+
+  StateTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      SSESpecification: {SSEEnabled: true}
+      PointInTimeRecoverySpecification: {PointInTimeRecoveryEnabled: true}
+      AttributeDefinitions:
+        - {AttributeName: pk, AttributeType: S}
+        - {AttributeName: sk, AttributeType: S}
+        - {AttributeName: gsi1pk, AttributeType: S}
+        - {AttributeName: gsi1sk, AttributeType: S}
+      KeySchema: [{AttributeName: pk, KeyType: HASH}, {AttributeName: sk, KeyType: RANGE}]
+      GlobalSecondaryIndexes:
+        - IndexName: gsi1
+          KeySchema: [{AttributeName: gsi1pk, KeyType: HASH}, {AttributeName: gsi1sk, KeyType: RANGE}]
+          Projection: {ProjectionType: ALL}
+
+  # ---------------------------------------------------------------- ingestion
+  IngestDlq:
+    Type: AWS::SQS::Queue
+    Properties: {MessageRetentionPeriod: 1209600, SqsManagedSseEnabled: true}
+
+  IngestQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      VisibilityTimeout: 360
+      SqsManagedSseEnabled: true
+      RedrivePolicy: {deadLetterTargetArn: !GetAtt IngestDlq.Arn, maxReceiveCount: 3}
+
+  IngestQueuePolicy:
+    Type: AWS::SQS::QueuePolicy
+    Properties:
+      Queues: [!Ref IngestQueue]
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: {Service: s3.amazonaws.com}
+            Action: sqs:SendMessage
+            Resource: !GetAtt IngestQueue.Arn
+            Condition:
+              StringEquals: {"aws:SourceAccount": !Ref AWS::AccountId}
+              ArnLike: {"aws:SourceArn": !Sub "arn:${AWS::Partition}:s3:::sentineldata-${Stage}-${AWS::AccountId}-${AWS::Region}"}
+
+  IngestFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.ingest.handler]}
+      MemorySize: 512
+      Environment: {Variables: {STATE_MACHINE_ARN: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:sentineldata-${Stage}"}}
+      Events:
+        Queue:
+          Type: SQS
+          Properties:
+            Queue: !GetAtt IngestQueue.Arn
+            BatchSize: 10
+            FunctionResponseTypes: [ReportBatchItemFailures]
+            ScalingConfig: {MaximumConcurrency: 2}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: [dynamodb:PutItem, dynamodb:UpdateItem], Resource: !GetAtt StateTable.Arn}
+            - {Effect: Allow, Action: states:StartExecution, Resource: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:sentineldata-${Stage}"}
+
+  # ---------------------------------------------------------------- workflow
+  BatchWorkflow:
+    Type: AWS::Serverless::StateMachine
+    Properties:
+      Name: !Sub "sentineldata-${Stage}"
+      Type: STANDARD
+      DefinitionUri: statemachine/batch.asl.json
+      DefinitionSubstitutions:
+        ValidateFunctionArn: !GetAtt ValidateFunction.Arn
+        DetectFunctionArn: !GetAtt DetectFunction.Arn
+        PublishFunctionArn: !GetAtt PublishFunction.Arn
+        QuarantineFunctionArn: !GetAtt QuarantineFunction.Arn
+        RecallFunctionArn: !GetAtt RecallFunction.Arn
+        RebuildFunctionArn: !GetAtt RebuildFunction.Arn
+        CloseFunctionArn: !GetAtt CloseFunction.Arn
+        InvestigateFunctionArn: !GetAtt InvestigateFunction.Arn
+        RecordFailureFunctionArn: !GetAtt RecordFailureFunction.Arn
+        AlertTopicArn: !Ref AlertTopic
+      Tracing: {Enabled: true}
+      Policies:
+        - LambdaInvokePolicy: {FunctionName: !Ref ValidateFunction}
+        - LambdaInvokePolicy: {FunctionName: !Ref DetectFunction}
+        - LambdaInvokePolicy: {FunctionName: !Ref PublishFunction}
+        - LambdaInvokePolicy: {FunctionName: !Ref QuarantineFunction}
+        - LambdaInvokePolicy: {FunctionName: !Ref RecallFunction}
+        - LambdaInvokePolicy: {FunctionName: !Ref RebuildFunction}
+        - LambdaInvokePolicy: {FunctionName: !Ref CloseFunction}
+        - LambdaInvokePolicy: {FunctionName: !Ref InvestigateFunction}
+        - LambdaInvokePolicy: {FunctionName: !Ref RecordFailureFunction}
+        - SNSPublishMessagePolicy: {TopicName: !GetAtt AlertTopic.TopicName}
+
+  ValidateFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.validate]}
+      MemorySize: 2048
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: s3:GetObject, Resource: !Sub "${LakeBucket.Arn}/raw/*"}
+            - {Effect: Allow, Action: s3:PutObject, Resource: [!Sub "${LakeBucket.Arn}/staging/*", !Sub "${LakeBucket.Arn}/rejected/*", !Sub "${LakeBucket.Arn}/evidence/*"]}
+            - {Effect: Allow, Action: [dynamodb:GetItem, dynamodb:PutItem], Resource: !GetAtt StateTable.Arn}
+
+  DetectFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.detect_anomalies]}
+      MemorySize: 2048
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: s3:GetObject, Resource: [!Sub "${LakeBucket.Arn}/staging/*", !Sub "${LakeBucket.Arn}/evidence/*", !Sub "${LakeBucket.Arn}/models/*"]}
+            - {Effect: Allow, Action: s3:PutObject, Resource: !Sub "${LakeBucket.Arn}/evidence/*"}
+            - {Effect: Allow, Action: [dynamodb:Query, dynamodb:GetItem, dynamodb:PutItem], Resource: !GetAtt StateTable.Arn}
+
+  PublishFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.publish]}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: s3:GetObject, Resource: [!Sub "${LakeBucket.Arn}/staging/*", !Sub "${LakeBucket.Arn}/evidence/*"]}
+            - {Effect: Allow, Action: s3:PutObject, Resource: !Sub "${LakeBucket.Arn}/validated/*"}
+            - {Effect: Allow, Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:UpdateItem], Resource: !GetAtt StateTable.Arn}
+
+  QuarantineFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.quarantine]}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: s3:GetObject, Resource: !Sub "${LakeBucket.Arn}/raw/*"}
+            - {Effect: Allow, Action: s3:PutObject, Resource: !Sub "${LakeBucket.Arn}/quarantine/*"}
+            - {Effect: Allow, Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:UpdateItem], Resource: !GetAtt StateTable.Arn}
+
+  # The only function that may delete data, and only the live copy of a recalled batch.
+  RecallFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.recall]}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: [s3:GetObject, s3:DeleteObject], Resource: !Sub "${LakeBucket.Arn}/validated/*"}
+            - {Effect: Allow, Action: s3:PutObject, Resource: [!Sub "${LakeBucket.Arn}/quarantine/*", !Sub "${LakeBucket.Arn}/evidence/*"]}
+            - {Effect: Allow, Action: s3:ListBucket, Resource: !GetAtt LakeBucket.Arn}
+            - {Effect: Allow, Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:UpdateItem, dynamodb:DeleteItem], Resource: !GetAtt StateTable.Arn}
+
+  RebuildFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.rebuild_marts]}
+      MemorySize: 2048
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: s3:GetObject, Resource: !Sub "${LakeBucket.Arn}/validated/*"}
+            - {Effect: Allow, Action: s3:PutObject, Resource: !Sub "${LakeBucket.Arn}/marts/*"}
+            - {Effect: Allow, Action: s3:ListBucket, Resource: !GetAtt LakeBucket.Arn}
+            - {Effect: Allow, Action: dynamodb:GetItem, Resource: !GetAtt StateTable.Arn}
+
+  CloseFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.close_incidents]}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: [dynamodb:GetItem, dynamodb:Query, dynamodb:PutItem, dynamodb:UpdateItem], Resource: !GetAtt StateTable.Arn}
+
+  InvestigateFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.investigate]}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: s3:GetObject, Resource: [!Sub "${LakeBucket.Arn}/evidence/*", !Sub "${LakeBucket.Arn}/staging/*"]}
+            - {Effect: Allow, Action: s3:ListBucket, Resource: !GetAtt LakeBucket.Arn}
+            - {Effect: Allow, Action: dynamodb:PutItem, Resource: !GetAtt StateTable.Arn}
+        - !If
+          - UseBedrock
+          - Statement:
+              - Effect: Allow
+                Action: bedrock:InvokeModel
+                Resource: [!Sub "arn:${AWS::Partition}:bedrock:*::foundation-model/*", !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/*"]
+          - !Ref AWS::NoValue
+
+  RecordFailureFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.workflow.record_failure]}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:UpdateItem], Resource: !GetAtt StateTable.Arn}
+
+  FreshnessFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.freshness.handler]}
+      MemorySize: 512
+      Environment: {Variables: {ALERT_TOPIC_ARN: !Ref AlertTopic}}
+      Events:
+        Every30Minutes: {Type: ScheduleV2, Properties: {ScheduleExpression: rate(30 minutes), FlexibleTimeWindow: {Mode: "OFF"}}}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: [dynamodb:GetItem, dynamodb:Query, dynamodb:PutItem], Resource: !GetAtt StateTable.Arn}
+            - {Effect: Allow, Action: sns:Publish, Resource: !Ref AlertTopic}
+
+  # ---------------------------------------------------------------- API
+  Api:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: !Ref Stage
+      Auth: {EnableIamAuthorizer: true, DefaultAuthorizer: AWS_IAM}
+      DefaultRouteSettings: {ThrottlingBurstLimit: 20, ThrottlingRateLimit: 10}
+
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Ref ImageUri
+      ImageConfig: {Command: [sentineldata.handlers.api.handler]}
+      MemorySize: 512
+      Timeout: 20
+      Environment: {Variables: {STATE_MACHINE_ARN: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:sentineldata-${Stage}"}}
+      Events:
+        Overview: {Type: HttpApi, Properties: {ApiId: !Ref Api, Method: GET, Path: /overview}}
+        Batches: {Type: HttpApi, Properties: {ApiId: !Ref Api, Method: GET, Path: /batches}}
+        Batch: {Type: HttpApi, Properties: {ApiId: !Ref Api, Method: GET, Path: "/batches/{id}"}}
+        Incidents: {Type: HttpApi, Properties: {ApiId: !Ref Api, Method: GET, Path: /incidents}}
+        Incident: {Type: HttpApi, Properties: {ApiId: !Ref Api, Method: GET, Path: "/incidents/{id}"}}
+        Lineage: {Type: HttpApi, Properties: {ApiId: !Ref Api, Method: GET, Path: /lineage}}
+        IncidentAction: {Type: HttpApi, Properties: {ApiId: !Ref Api, Method: POST, Path: "/incidents/{id}/actions"}}
+        Recall: {Type: HttpApi, Properties: {ApiId: !Ref Api, Method: POST, Path: "/batches/{id}/recall"}}
+      Policies:
+        - Statement:
+            - {Effect: Allow, Action: [dynamodb:GetItem, dynamodb:Query, dynamodb:PutItem, dynamodb:UpdateItem], Resource: [!GetAtt StateTable.Arn, !Sub "${StateTable.Arn}/index/gsi1"]}
+            - {Effect: Allow, Action: s3:GetObject, Resource: !Sub "${LakeBucket.Arn}/staging/*"}
+            - {Effect: Allow, Action: s3:ListBucket, Resource: !GetAtt LakeBucket.Arn}
+            - {Effect: Allow, Action: states:StartExecution, Resource: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:sentineldata-${Stage}"}
+
+  # Attach this to the people who may open the dashboard.
+  DashboardUserPolicy:
+    Type: AWS::IAM::ManagedPolicy
+    Properties:
+      Description: Call the SentinelData API
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - {Effect: Allow, Action: execute-api:Invoke, Resource: !Sub "arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/${Stage}/*"}
+
+  # ---------------------------------------------------------------- analytics (no crawlers: partitions are computed)
+  Database:
+    Type: AWS::Glue::Database
+    Properties: {CatalogId: !Ref AWS::AccountId, DatabaseInput: {Name: !Sub "sentineldata_${Stage}"}}
+
+  DailyRevenueTable:
+    Type: AWS::Glue::Table
+    Properties:
+      CatalogId: !Ref AWS::AccountId
+      DatabaseName: !Ref Database
+      TableInput:
+        Name: daily_revenue
+        TableType: EXTERNAL_TABLE
+        PartitionKeys: [{Name: dt, Type: string}]
+        Parameters: &daily
+          classification: parquet
+          projection.enabled: "true"
+          projection.dt.type: date
+          projection.dt.format: yyyy-MM-dd
+          projection.dt.range: 2021-01-01,NOW
+        StorageDescriptor:
+          Location: !Sub "s3://${LakeBucket}/marts/daily_revenue/"
+          InputFormat: org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat
+          OutputFormat: org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat
+          SerdeInfo: {SerializationLibrary: org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe}
+          Columns:
+            - {Name: payment_type, Type: bigint}
+            - {Name: trips, Type: bigint}
+            - {Name: fare_cents, Type: bigint}
+            - {Name: tip_cents, Type: bigint}
+            - {Name: revenue_cents, Type: bigint}
+
+  ZoneDemandTable:
+    Type: AWS::Glue::Table
+    Properties:
+      CatalogId: !Ref AWS::AccountId
+      DatabaseName: !Ref Database
+      TableInput:
+        Name: zone_demand
+        TableType: EXTERNAL_TABLE
+        PartitionKeys: [{Name: dt, Type: string}]
+        Parameters: *daily
+        StorageDescriptor:
+          Location: !Sub "s3://${LakeBucket}/marts/zone_demand/"
+          InputFormat: org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat
+          OutputFormat: org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat
+          SerdeInfo: {SerializationLibrary: org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe}
+          Columns:
+            - {Name: hour, Type: bigint}
+            - {Name: zone_id, Type: bigint}
+            - {Name: trips, Type: bigint}
+
+  ValidatedTripsTable:
+    Type: AWS::Glue::Table
+    Properties:
+      CatalogId: !Ref AWS::AccountId
+      DatabaseName: !Ref Database
+      TableInput:
+        Name: yellow_trips
+        TableType: EXTERNAL_TABLE
+        PartitionKeys: [{Name: dt, Type: string}, {Name: window, Type: int}]
+        Parameters:
+          classification: parquet
+          projection.enabled: "true"
+          projection.dt.type: date
+          projection.dt.format: yyyy-MM-dd
+          projection.dt.range: 2021-01-01,NOW
+          projection.window.type: integer
+          projection.window.range: 0,3
+        StorageDescriptor:
+          Location: !Sub "s3://${LakeBucket}/validated/yellow_trips/"
+          InputFormat: org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat
+          OutputFormat: org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat
+          SerdeInfo: {SerializationLibrary: org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe}
+          Columns:
+            - {Name: vendorid, Type: bigint}
+            - {Name: tpep_pickup_datetime, Type: timestamp}
+            - {Name: tpep_dropoff_datetime, Type: timestamp}
+            - {Name: passenger_count, Type: bigint}
+            - {Name: trip_distance, Type: double}
+            - {Name: ratecodeid, Type: bigint}
+            - {Name: store_and_fwd_flag, Type: string}
+            - {Name: pulocationid, Type: bigint}
+            - {Name: dolocationid, Type: bigint}
+            - {Name: payment_type, Type: bigint}
+            - {Name: fare_amount, Type: double}
+            - {Name: extra, Type: double}
+            - {Name: mta_tax, Type: double}
+            - {Name: tip_amount, Type: double}
+            - {Name: tolls_amount, Type: double}
+            - {Name: improvement_surcharge, Type: double}
+            - {Name: total_amount, Type: double}
+            - {Name: congestion_surcharge, Type: double}
+
+  AnalyticsWorkgroup:
+    Type: AWS::Athena::WorkGroup
+    Properties:
+      Name: !Sub "sentineldata-${Stage}"
+      RecursiveDeleteOption: true
+      WorkGroupConfiguration:
+        EnforceWorkGroupConfiguration: true
+        BytesScannedCutoffPerQuery: 1073741824      # 1 GB: a runaway query is stopped
+        ResultConfiguration: {OutputLocation: !Sub "s3://${LakeBucket}/athena-results/"}
+
+  # ---------------------------------------------------------------- operations
+  AlertTopic:
+    Type: AWS::SNS::Topic
+    Properties: {Subscription: [{Protocol: email, Endpoint: !Ref AlertEmail}]}
+
+  DlqAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: An upload could not be processed and waits in the dead-letter queue
+      Namespace: AWS/SQS
+      MetricName: ApproximateNumberOfMessagesVisible
+      Dimensions: [{Name: QueueName, Value: !GetAtt IngestDlq.QueueName}]
+      Statistic: Maximum
+      Period: 60
+      EvaluationPeriods: 1
+      Threshold: 0
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: [!Ref AlertTopic]
+
+  WorkflowAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: A batch workflow failed after all retries
+      Namespace: AWS/States
+      MetricName: ExecutionsFailed
+      Dimensions: [{Name: StateMachineArn, Value: !Ref BatchWorkflow}]
+      Statistic: Sum
+      Period: 60
+      EvaluationPeriods: 1
+      Threshold: 0
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: [!Ref AlertTopic]
+
+  Budget:
+    Type: AWS::Budgets::Budget
+    Properties:
+      Budget: {BudgetType: COST, TimeUnit: MONTHLY, BudgetLimit: {Amount: !Ref MonthlyBudgetUsd, Unit: USD}}
+      NotificationsWithSubscribers:
+        - Notification: {NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 50}
+          Subscribers: [{SubscriptionType: EMAIL, Address: !Ref AlertEmail}]
+        - Notification: {NotificationType: FORECASTED, ComparisonOperator: GREATER_THAN, Threshold: 100}
+          Subscribers: [{SubscriptionType: EMAIL, Address: !Ref AlertEmail}]
+
+Outputs:
+  BucketName: {Value: !Ref LakeBucket}
+  TableName: {Value: !Ref StateTable}
+  ApiUrl: {Value: !Sub "https://${Api}.execute-api.${AWS::Region}.${AWS::URLSuffix}/${Stage}"}
+  StateMachineArn: {Value: !Ref BatchWorkflow}
+  Workgroup: {Value: !Ref AnalyticsWorkgroup}
+  DatabaseName: {Value: !Ref Database}
+  DashboardPolicyArn: {Value: !Ref DashboardUserPolicy}

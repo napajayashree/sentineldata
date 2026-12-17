@@ -1,0 +1,443 @@
+{
+ "version": "v1",
+ "forest_sha256": "939fb09cb4ba886ed4c49d3bf1fa84ae853a7f30c3c8196cf2ee1dc59f7483c0",
+ "bins": {
+  "fare_amount": [
+   4.5,
+   5.5,
+   6.5,
+   7.5,
+   9.0,
+   10.5,
+   12.5,
+   17.0,
+   27.0
+  ],
+  "total_amount": [
+   8.8,
+   10.3,
+   11.3,
+   12.74,
+   14.13,
+   15.8,
+   18.3,
+   22.56,
+   33.797
+  ],
+  "tip_amount": [
+   0.0,
+   1.36,
+   1.86,
+   2.16,
+   2.6,
+   2.96,
+   4.0
+  ],
+  "trip_distance": [
+   0.65,
+   0.9,
+   1.18,
+   1.46,
+   1.8,
+   2.23,
+   2.9,
+   4.1,
+   7.71
+  ],
+  "duration_min": [
+   3.4333,
+   4.8167,
+   6.1,
+   7.4833,
+   9.0333,
+   10.8833,
+   13.25,
+   16.7167,
+   23.3167
+  ],
+  "passenger_count": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   0,
+   4,
+   7
+  ],
+  "payment_type": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "PULocationID": [
+   237,
+   236,
+   186,
+   132,
+   141,
+   239,
+   170,
+   48,
+   238,
+   142,
+   140,
+   161,
+   162,
+   263,
+   68,
+   234,
+   107,
+   229,
+   137,
+   163
+  ],
+  "DOLocationID": [
+   236,
+   237,
+   141,
+   239,
+   238,
+   170,
+   142,
+   140,
+   161,
+   263,
+   48,
+   75,
+   229,
+   162,
+   68,
+   234,
+   107,
+   137,
+   262,
+   79
+  ],
+  "window_position": [
+   0,
+   1,
+   11,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   6
+  ]
+ },
+ "drift_limits": {
+  "0": {
+   "psi:fare_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:total_amount": {
+    "warn": 0.1115,
+    "block": 0.25
+   },
+   "psi:tip_amount": {
+    "warn": 0.1968,
+    "block": 0.3936
+   },
+   "psi:trip_distance": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:duration_min": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:passenger_count": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:payment_type": {
+    "warn": 0.1062,
+    "block": 0.25
+   },
+   "psi:PULocationID": {
+    "warn": 0.1375,
+    "block": 0.275
+   },
+   "psi:DOLocationID": {
+    "warn": 0.1286,
+    "block": 0.2572
+   },
+   "psi:window_position": {
+    "warn": 0.5908,
+    "block": 1.1816
+   },
+   "volume": {
+    "warn": 0.4,
+    "block": 0.7241
+   },
+   "nulls:VendorID": {
+    "warn": 0.0902,
+    "block": 0.1804
+   },
+   "nulls:passenger_count": {
+    "warn": 0.0902,
+    "block": 0.1804
+   },
+   "nulls:RatecodeID": {
+    "warn": 0.0902,
+    "block": 0.1804
+   },
+   "nulls:store_and_fwd_flag": {
+    "warn": 0.0902,
+    "block": 0.1804
+   },
+   "nulls:payment_type": {
+    "warn": 0.0902,
+    "block": 0.1804
+   },
+   "nulls:congestion_surcharge": {
+    "warn": 0.05,
+    "block": 0.15
+   }
+  },
+  "1": {
+   "psi:fare_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:total_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:tip_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:trip_distance": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:duration_min": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:passenger_count": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:payment_type": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:PULocationID": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:DOLocationID": {
+    "warn": 0.1033,
+    "block": 0.25
+   },
+   "psi:window_position": {
+    "warn": 0.1282,
+    "block": 0.2564
+   },
+   "volume": {
+    "warn": 0.7962,
+    "block": 1.5924
+   },
+   "nulls:VendorID": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:passenger_count": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:RatecodeID": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:store_and_fwd_flag": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:payment_type": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:congestion_surcharge": {
+    "warn": 0.05,
+    "block": 0.15
+   }
+  },
+  "2": {
+   "psi:fare_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:total_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:tip_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:trip_distance": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:duration_min": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:passenger_count": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:payment_type": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:PULocationID": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:DOLocationID": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:window_position": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "volume": {
+    "warn": 0.4,
+    "block": 0.7
+   },
+   "nulls:VendorID": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:passenger_count": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:RatecodeID": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:store_and_fwd_flag": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:payment_type": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:congestion_surcharge": {
+    "warn": 0.05,
+    "block": 0.15
+   }
+  },
+  "3": {
+   "psi:fare_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:total_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:tip_amount": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:trip_distance": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:duration_min": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:passenger_count": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:payment_type": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:PULocationID": {
+    "warn": 0.1375,
+    "block": 0.2751
+   },
+   "psi:DOLocationID": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "psi:window_position": {
+    "warn": 0.1,
+    "block": 0.25
+   },
+   "volume": {
+    "warn": 0.5494,
+    "block": 1.0987
+   },
+   "nulls:VendorID": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:passenger_count": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:RatecodeID": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:store_and_fwd_flag": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:payment_type": {
+    "warn": 0.05,
+    "block": 0.15
+   },
+   "nulls:congestion_surcharge": {
+    "warn": 0.05,
+    "block": 0.15
+   }
+  }
+ },
+ "anomaly_limits": {
+  "0": {
+   "typical": 0.0353,
+   "warn": 0.0601,
+   "block": 0.1002
+  },
+  "1": {
+   "typical": 0.0146,
+   "warn": 0.0259,
+   "block": 0.0431
+  },
+  "2": {
+   "typical": 0.0126,
+   "warn": 0.0319,
+   "block": 0.0531
+  },
+  "3": {
+   "typical": 0.0151,
+   "warn": 0.0326,
+   "block": 0.0544
+  }
+ },
+ "metadata": {
+  "train": "2021-01-01..2021-01-21",
+  "calibrate": "2021-01-08..2021-01-31",
+  "rows_seen": 1364052,
+  "scikit_learn": "1.9.1"
+ }
+}

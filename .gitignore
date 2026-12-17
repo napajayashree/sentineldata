@@ -1,0 +1,11 @@
+data/*
+!data/sample/
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.aws-sam/
+samconfig.toml
+.env
+.DS_Store

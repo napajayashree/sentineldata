@@ -1,0 +1,238 @@
+{
+ "batches": 360,
+ "rows_delivered": 4865742,
+ "rows_published": 4647968,
+ "rows_set_aside": 18569,
+ "days": 90,
+ "days_equal_to_reference": 90,
+ "days_different": [],
+ "workflows": 374,
+ "workflow_ms": {
+  "p50": 210.7,
+  "p95": 277.5,
+  "max": 397.5
+ },
+ "seconds": 130.6,
+ "detection_seconds": {
+  "median": 0.163,
+  "max": 0.212
+ },
+ "recovery_seconds": {
+  "median": 0.276,
+  "max": 0.356
+ },
+ "incidents": 24,
+ "incidents_by_cause": {
+  "truncated_delivery": 1,
+  "input_drift": 6,
+  "schema_change": 2,
+  "duplicate_delivery": 2,
+  "currency_error": 1,
+  "duplicate_rows": 1,
+  "demand_change": 4,
+  "timezone_shift": 1,
+  "missing_values": 4,
+  "late_batch": 1,
+  "unit_error": 1
+ },
+ "open_at_end": 0,
+ "task_ms": {
+  "Close": {
+   "calls": 360,
+   "mean": 10.8,
+   "p95": 20.9
+  },
+  "Detect": {
+   "calls": 366,
+   "mean": 80.5,
+   "p95": 109.0
+  },
+  "Ingest": {
+   "calls": 370,
+   "mean": 5.8,
+   "p95": 7.7
+  },
+  "Investigate": {
+   "calls": 23,
+   "mean": 10.8,
+   "p95": 15.2
+  },
+  "Publish": {
+   "calls": 360,
+   "mean": 21.7,
+   "p95": 26.6
+  },
+  "Quarantine": {
+   "calls": 12,
+   "mean": 11.5,
+   "p95": 14.1
+  },
+  "Rebuild": {
+   "calls": 360,
+   "mean": 43.0,
+   "p95": 63.9
+  },
+  "Validate": {
+   "calls": 370,
+   "mean": 53.6,
+   "p95": 80.2
+  }
+ },
+ "usage": {
+  "dynamodb:GetItem": 6519,
+  "states:transitions": 4082,
+  "dynamodb:Query": 3746,
+  "s3:GetObject": 2766,
+  "dynamodb:PutItem": 2306,
+  "lambda:Invoke": 2225,
+  "s3:PutObject": 2188,
+  "dynamodb:UpdateItem": 1124,
+  "stepfunctions:StartExecution": 374,
+  "s3:CopyObject": 372,
+  "sqs:messages": 371,
+  "s3:ListObjectsV2": 360,
+  "sns:Publish": 24,
+  "s3:HeadObject": 16
+ },
+ "log": [
+  {
+   "batch": "2021-01-27-w1",
+   "injected": "missing_column",
+   "cause": "schema_change",
+   "severity": "critical"
+  },
+  {
+   "batch": "2021-02-01-w1",
+   "injected": null,
+   "cause": "demand_change",
+   "severity": "critical",
+   "operator": "released"
+  },
+  {
+   "batch": "2021-02-01-w2",
+   "injected": null,
+   "cause": "missing_values",
+   "severity": "critical",
+   "operator": "released"
+  },
+  {
+   "batch": "2021-02-01-w3",
+   "injected": null,
+   "cause": "missing_values",
+   "severity": "critical",
+   "operator": "released"
+  },
+  {
+   "batch": "2021-02-02-w0",
+   "injected": null,
+   "cause": "missing_values",
+   "severity": "critical",
+   "operator": "released"
+  },
+  {
+   "batch": "2021-02-02-w2",
+   "injected": null,
+   "cause": "demand_change",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-02-03-w1",
+   "injected": null,
+   "cause": "input_drift",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-02-04-w1",
+   "injected": null,
+   "cause": "input_drift",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-02-04-w2",
+   "injected": null,
+   "cause": "input_drift",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-02-06-w3",
+   "injected": "unit_error",
+   "cause": "unit_error",
+   "severity": "critical"
+  },
+  {
+   "batch": "2021-02-07-w3",
+   "injected": null,
+   "cause": "input_drift",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-02-13-w2",
+   "injected": "null_burst",
+   "cause": "missing_values",
+   "severity": "critical"
+  },
+  {
+   "batch": "2021-02-16-w0",
+   "injected": null,
+   "cause": "input_drift",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-02-18-w2",
+   "injected": null,
+   "cause": "demand_change",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-02-19-w2",
+   "injected": "timezone_shift",
+   "cause": "timezone_shift",
+   "severity": "critical"
+  },
+  {
+   "batch": "2021-02-21-w0",
+   "injected": null,
+   "cause": "demand_change",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-02-24-w3",
+   "injected": "duplicate_rows",
+   "cause": "duplicate_rows",
+   "severity": "critical"
+  },
+  {
+   "batch": "2021-03-02-w1",
+   "injected": "currency_error",
+   "cause": "currency_error",
+   "severity": "critical"
+  },
+  {
+   "batch": "2021-03-11-w2",
+   "injected": "type_changed",
+   "cause": "schema_change",
+   "severity": "critical"
+  },
+  {
+   "batch": "2021-03-14-w0",
+   "injected": null,
+   "cause": "input_drift",
+   "severity": "warning",
+   "operator": "dismissed"
+  },
+  {
+   "batch": "2021-03-18-w3",
+   "injected": "truncated_file",
+   "cause": "truncated_delivery",
+   "severity": "critical"
+  }
+ ]
+}

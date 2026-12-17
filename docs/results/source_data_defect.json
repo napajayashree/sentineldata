@@ -1,0 +1,24 @@
+{
+ "rows": 4666537,
+ "rows_without_vendor": 324518,
+ "dropoff_before_pickup": 18430,
+ "dropoff_before_pickup_without_vendor": 18427,
+ "backwards_rows_with_both_minutes_equal_to_month": 18427,
+ "both_minutes_equal_month_without_vendor": 38037,
+ "both_minutes_equal_month_without_vendor_rate": 0.11721,
+ "both_minutes_equal_month_with_vendor_rate": 0.00011,
+ "by_month": {
+  "1": {
+   "backwards_rows": 5642,
+   "most_common_pickup_minute": 1
+  },
+  "2": {
+   "backwards_rows": 6358,
+   "most_common_pickup_minute": 2
+  },
+  "3": {
+   "backwards_rows": 6430,
+   "most_common_pickup_minute": 3
+  }
+ }
+}
