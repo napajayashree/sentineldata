@@ -4,7 +4,7 @@
 
 **When a revenue dashboard drops 40% overnight, is the business in trouble or is the data broken?**
 
-SentinelData sits between incoming files and the tables people rely on. It checks every batch, holds back the bad ones, names the likely cause and the affected dashboards, and replays the corrected file with proof that the numbers add up again. It is built for AWS (S3, SQS, Lambda, Step Functions, DynamoDB, Athena) and runs on a laptop without an AWS account.
+SentinelData sits between incoming files and the tables people rely on. It checks every batch, holds back the bad ones, names the likely cause and the affected dashboards, and replays the corrected file with proof that the numbers add up again. It is deployed and tested on AWS (S3, SQS, Lambda, Step Functions, DynamoDB, Athena) and also runs on a laptop without an AWS account.
 
 ![Dashboard](docs/images/dashboard_overview.png)
 
@@ -21,11 +21,48 @@ Measured on 4.67 million real NYC taxi trips from January to March 2021. The mod
 | Precision | above 90% | **97.3%** |
 | False alarms on untouched batches | | **5.5%** (13 of 236) |
 | Right cause ranked first, among detected batches | | **97.8%** |
-| Time from upload to incident | under 60 s | **0.2 s** on a local emulation |
-| Time from corrected file to verified tables | under 5 min | **0.3 s** on a local emulation |
+| Bad file held and incident opened, on AWS | under 60 s | **9.4 s** |
+| Corrected file published and verified, on AWS | under 5 min | **3.3 s** |
+| First batch after a fresh deployment, on AWS | | 75 s (cold start) |
 | Estimated AWS cost of the whole three-month replay | $10 to $30 | **about $0.45** |
 
-> **Please read this with the numbers.** AWS is emulated with [Moto](https://github.com/getmoto/moto): the real handlers, state machine and conditional writes run, but there is no network delay, cold start or IAM enforcement. The stack has not been deployed to a live account yet. The cost is calculated from counted calls and list prices.
+> **What ran where.** The three-month replay, the 14 scenarios and the detection scores come from a local emulation of AWS ([Moto](https://github.com/getmoto/moto)). The live AWS test covers one day: 64,353 published trips in six deliveries. The cost is calculated from counted calls and list prices, not taken from a bill.
+
+### Live test on AWS
+
+Run on 17 December 2026 in `us-east-1` by `scripts/deploy.sh`:
+
+| Delivery | Rows | Result | Workflow | Upload to finish |
+| --- | --- | --- | --- | --- |
+| Good batch, 00-06 | 1,605 | published | 72.4 s | 75.2 s |
+| Good batch, 06-12 | 18,674 | published | 1.8 s | 3.3 s |
+| Good batch, 18-24 | 15,873 | published | 1.5 s | 3.2 s |
+| Same batch again, new name and row order | 18,674 | duplicate | 5.4 s | 7.3 s |
+| Amounts x 100 | 28,483 | quarantined | 7.6 s | 9.4 s |
+| Corrected file | 28,483 | published | 1.8 s | 3.3 s |
+
+The API reported both incidents as resolved, and Athena returned 64,353 trips and $1,131,611.97, equal to the reference computed from the original files. The first batch is slow because AWS starts every function for the first time.
+
+**The damaged file on its way through Step Functions.** Green is the path it took: validated, flagged, quarantined, investigated, alert sent. It never reached Publish.
+
+![Step Functions run of the damaged file](docs/images/aws_step_functions.png)
+
+**The same day queried in Athena afterwards.** The duplicate and the damaged file left no trace in the total.
+
+```sql
+SELECT dt, sum(trips) AS trips, sum(revenue_cents) / 1e2 AS revenue_usd
+FROM daily_revenue
+WHERE dt = '2021-03-10'
+GROUP BY dt
+```
+
+![Athena result](docs/images/aws_athena.png)
+
+<details><summary><b>The data lake in S3</b></summary>
+
+![S3 folders](docs/images/aws_s3.png)
+
+</details>
 
 ### Each layer catches what the one before cannot
 
