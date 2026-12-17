@@ -126,7 +126,7 @@ def main(api=None, athena=athena_totals, out: Path = Path("docs/results")) -> di
     checks = {
         "every delivery ended as expected": all(s["result"] == s["expected"] for s in steps),
         "API: wrong unit diagnosed, incident resolved": incidents.get("unit_error") == "RESOLVED",
-        "API: duplicate recognised, incident resolved": incidents.get("duplicate_delivery") == "RESOLVED",
+        "API: duplicate recognized, incident resolved": incidents.get("duplicate_delivery") == "RESOLVED",
         "Athena totals equal the reference": found == expected_totals,
     }
     result = {"region": boto3.Session().region_name, "date": store.now()[:10], "steps": steps, "checks": checks,

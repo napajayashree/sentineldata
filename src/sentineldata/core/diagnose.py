@@ -112,14 +112,14 @@ def collect_evidence(signals: list[dict], profile: dict | None, baseline: dict |
         ]
         ratios = {c: max(profile["means"].get(c, 0), 1e-6) / baseline["means"][c] for c in money}
         logs = [math.log(r) for r in ratios.values()]
-        centre = sum(logs) / len(logs)
-        spread = max(abs(x - centre) for x in logs)
+        center = sum(logs) / len(logs)
+        spread = max(abs(x - center) for x in logs)
         distance = profile["means"]["trip_distance"] / max(baseline["means"]["trip_distance"], 0.01)
         add(
             "money_ratio",
-            f"Average amounts are {math.exp(centre):.2f}x normal (largest gap between columns "
+            f"Average amounts are {math.exp(center):.2f}x normal (largest gap between columns "
             f"{math.exp(spread) - 1:.0%}); average distance is {distance:.2f}x normal.",
-            factor=math.exp(centre),
+            factor=math.exp(center),
             spread=spread,
             distance=distance,
         )

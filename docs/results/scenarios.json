@@ -5,7 +5,7 @@
   "seconds": 1.15,
   "checks": [
    {
-    "check": "copy recognised despite new name and row order",
+    "check": "copy recognized despite new name and row order",
     "ok": true
    },
    {

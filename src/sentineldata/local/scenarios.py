@@ -117,7 +117,7 @@ def duplicate_upload(lab: Lab) -> None:
     before = lab.revenue()
     shuffled = lab.original[lab.target].sample(frac=1, random_state=3)
     lab.deliver(lab.target, shuffled, name="export-again.parquet")
-    lab.expect("copy recognised despite new name and row order", lab.incidents()[0]["cause"] == "duplicate_delivery")
+    lab.expect("copy recognized despite new name and row order", lab.incidents()[0]["cause"] == "duplicate_delivery")
     lab.expect("closed without a person", lab.incidents()[0]["status"] == "RESOLVED")
     lab.expect("revenue not counted twice", lab.revenue() == before)
     lab.expect("tables equal the reference", lab.matches_reference())

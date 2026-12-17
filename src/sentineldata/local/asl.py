@@ -86,7 +86,7 @@ def run(definition: dict, payload: dict, invoke: Callable[[str, dict], dict]) ->
             started = time.perf_counter()
             try:
                 argument = _parameters(state["Parameters"], data) if "Parameters" in state else data
-                # Round trip through JSON, as Step Functions does, so nothing unserialisable slips by.
+                # Round trip through JSON, as Step Functions does, so nothing unserializable slips by.
                 result = json.loads(json.dumps(invoke(state["Resource"], json.loads(json.dumps(argument)))))
             except NotImplementedError:
                 raise

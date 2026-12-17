@@ -1,4 +1,4 @@
-"""SentinelData control centre.
+"""SentinelData control center.
 
 streamlit run dashboard/app.py                                   # recorded run
 SENTINEL_API=http://127.0.0.1:8787 streamlit run dashboard/app.py   # local or deployed API
@@ -53,7 +53,7 @@ def batch_frame() -> pd.DataFrame:
 
 
 def overview_page() -> None:
-    st.title("Data reliability control centre")
+    st.title("Data reliability control center")
     if not backend.live:
         st.caption("Recorded run: 4.7 million real NYC taxi trips, January to March 2021, replayed through the platform on "
                    "a local AWS emulation with 12 planted problems.")  # fmt: skip

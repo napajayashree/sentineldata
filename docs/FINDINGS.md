@@ -20,7 +20,7 @@ This is what a format string of `HH:MM:ss` (`MM` is the month) in place of `HH:m
 
 The platform sets the backwards trips aside instead of publishing them. The other affected trips (about 19,600) still look valid, with a wrong minute and a wrong duration. Reproduce with `python scripts/source_defect.py`.
 
-## The blizzard of 1 February 2021
+## The blizzard of February 1, 2021
 
 ![Trips per day](images/real_events.png)
 
@@ -30,4 +30,4 @@ The data was genuine, so in the evaluation these count as false alarms. They als
 
 ## The hour that did not exist
 
-On 14 March the clocks went forward from 2:00 to 3:00. The night batch of that day has no trips in that hour, and the platform warned about a changed spread of pickups within the window.
+On March 14 the clocks went forward from 2:00 to 3:00. The night batch of that day has no trips in that hour, and the platform warned about a changed spread of pickups within the window.

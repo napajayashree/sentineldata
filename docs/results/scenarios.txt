@@ -1,5 +1,5 @@
 PASS  duplicate_upload  (1.15 s)
-      ok  copy recognised despite new name and row order
+      ok  copy recognized despite new name and row order
       ok  closed without a person
       ok  revenue not counted twice
       ok  tables equal the reference

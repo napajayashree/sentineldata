@@ -11,7 +11,7 @@ Run on AWS in us-east-1 on 2026-12-17.
 
 - Passed: every delivery ended as expected
 - Passed: API: wrong unit diagnosed, incident resolved
-- Passed: API: duplicate recognised, incident resolved
+- Passed: API: duplicate recognized, incident resolved
 - Passed: Athena totals equal the reference
 
 Athena: 64,353 trips, $1,131,611.97

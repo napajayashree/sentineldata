@@ -1,6 +1,6 @@
 # Deploy to AWS
 
-The template passes `sam validate --lint` and the test suite compares its IAM policies with the calls the code makes. It was deployed to a live account on 17 December 2026 ([results](results/aws_run.md)).
+The template passes `sam validate --lint` and the test suite compares its IAM policies with the calls the code makes. It was deployed to a live account on December 17, 2026 ([results](results/aws_run.md)).
 
 ## One command, in the browser
 

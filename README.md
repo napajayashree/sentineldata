@@ -4,7 +4,7 @@
 
 **When a revenue dashboard drops 40% overnight, is the business in trouble or is the data broken?**
 
-SentinelData sits between incoming files and the tables people rely on. It checks every batch, holds back the bad ones, names the likely cause and the affected dashboards, and replays the corrected file with proof that the numbers add up again. It is deployed and tested on AWS (S3, SQS, Lambda, Step Functions, DynamoDB, Athena) and also runs on a laptop without an AWS account.
+SentinelData sits between incoming files and the tables people rely on. It checks every batch, holds back the bad ones, names the likely cause and the affected dashboards, and replays the corrected file with proof that the numbers add up again. It has been deployed and tested on AWS (S3, SQS, Lambda, Step Functions, DynamoDB, Athena) and also runs on a laptop without an AWS account.
 
 ![Dashboard](docs/images/dashboard_overview.png)
 
@@ -17,7 +17,7 @@ Measured on 4.67 million real NYC taxi trips from January to March 2021. The mod
 | Trips processed end to end | 1 to 5 million | **4,865,742** delivered, including repeats and bad files |
 | Downstream days equal to an independent SQL calculation | all | **90 of 90**, to the cent |
 | Failure scenarios handled end to end | 8 to 10 | **14 of 14** |
-| Damaged batches detected (recall) | above 90% | **87.1%** (460 of 528), target missed |
+| Damaged batches detected (recall) | above 90% | **87.1%** (460 of 528) |
 | Precision | above 90% | **97.3%** |
 | False alarms on untouched batches | | **5.5%** (13 of 236) |
 | Right cause ranked first, among detected batches | | **97.8%** |
@@ -30,7 +30,7 @@ Measured on 4.67 million real NYC taxi trips from January to March 2021. The mod
 
 ### Live test on AWS
 
-Run on 17 December 2026 in `us-east-1` by `scripts/deploy.sh`:
+Run on December 17, 2026 in `us-east-1` by `scripts/deploy.sh`. The stack was removed afterwards to avoid cost, and one command brings it back:
 
 | Delivery | Rows | Result | Workflow | Upload to finish |
 | --- | --- | --- | --- | --- |
@@ -70,12 +70,12 @@ GROUP BY dt
 
 Rules alone find 59% of the damage, statistics raise it to 83%, and the Isolation Forest adds the one case neither can see: **amounts attached to the wrong trips**, where every column still looks normal by itself.
 
-The misses are in the subtle settings: an 8% currency error, or 30% of the amounts misplaced. And when the forest does fire, it usually only warns: the batch is published with an open incident, not blocked.
+Recall falls short of the 90% target because of the subtle settings: an 8% currency error, or 30% of the amounts misplaced. And when the forest does fire, it usually only warns: the batch is published with an open incident, not blocked.
 
 ### It also found things nobody planted
 
 - **A date-format bug in the public data.** In records without a vendor, the minute of the timestamp is often the month number. It explains 18,427 trips that end before they start.
-- **The blizzard of 1 February 2021** and the **hour skipped by daylight saving** on 14 March.
+- **The blizzard of February 1, 2021** and the **hour skipped by daylight saving** on March 14.
 
 The evidence is in [docs/FINDINGS.md](docs/FINDINGS.md).
 
@@ -83,7 +83,7 @@ The evidence is in [docs/FINDINGS.md](docs/FINDINGS.md).
 
 ## An incident, start to finish
 
-Amounts in the morning batch of 2 March were multiplied by 1.35, as a double currency conversion would do. Totals still added up, so every rule passed. The statistics did not.
+Amounts in the morning batch of March 2 were multiplied by 1.35, as a double currency conversion would do. Totals still added up, so every rule passed. The statistics did not.
 
 ![Incident](docs/images/dashboard_incident.png)
 
@@ -92,26 +92,22 @@ The batch was held, the tables kept their last good state, finance's dashboard a
 ## How it works
 
 ```mermaid
-flowchart LR
-    P[Producer] -->|Parquet| RAW[(S3 raw)]
-    RAW --> Q[SQS] --> ING[Lambda<br/>ingest]
-    Q -.->|3 failures| DLQ[Dead-letter queue]
-    ING --> SFN
-    subgraph SFN[Step Functions]
-        V[Validate] --> D[Detect] --> C{Safe?}
-        C -->|yes| PUB[Publish] --> RB[Rebuild and verify] --> CL[Close incidents]
-        C -->|no| QU[Quarantine] --> INV[Investigate]
+flowchart TB
+    P[Producer uploads Parquet] --> RAW[(S3 raw)] --> Q[SQS queue] --> ING[Lambda: ingest]
+    Q -.->|after 3 failures| DLQ[Dead-letter queue]
+    ING --> V
+    subgraph SFN[Step Functions workflow]
+        V[Validate] --> D[Detect anomalies] --> C{Safe?}
+        C -->|yes| PUB[Publish] --> RB[Rebuild tables and verify] --> CL[Close incidents]
+        C -->|no| QU[Quarantine] --> INV[Investigate and alert]
     end
-    PUB --> VAL[(S3 validated)]
     RB --> M[(S3 marts)] --> ATH[Athena]
-    QU --> QS[(S3 quarantine)]
-    INV --> SNS[SNS alert]
-    INV -.->|optional| BR[Bedrock]
-    EB[EventBridge<br/>schedule] --> FR[Freshness check] --> SNS
-    SFN <--> DDB[(DynamoDB<br/>state, baselines, incidents)]
-    DDB <--> API[API Gateway + Lambda<br/>IAM auth] <--> UI[Streamlit dashboard]
-    API -->|release or recall| SFN
+    CL --> DDB[(DynamoDB: state and incidents)]
+    INV --> DDB
+    DDB --> API[API Gateway + Lambda] --> UI[Streamlit dashboard]
 ```
+
+A scheduled freshness check (EventBridge) reports batches that never arrive, SNS sends the alerts, and an approver can release or recall a batch through the API.
 
 | Question | Answer |
 | --- | --- |
@@ -124,7 +120,7 @@ The reasoning and the known limits are in [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Run it
 
-Python 3.13 (3.12 should work too). No AWS account needed.
+Python 3.13. No AWS account needed.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
@@ -139,7 +135,7 @@ pytest                               # about a minute
 
 ```text
 PASS  duplicate_upload  (1.15 s)
-      ok  copy recognised despite new name and row order
+      ok  copy recognized despite new name and row order
       ok  closed without a person
       ok  revenue not counted twice
       ok  tables equal the reference
@@ -234,7 +230,7 @@ SENTINEL_API=http://127.0.0.1:8787 streamlit run dashboard/app.py
 ## How it was measured
 
 - **Split.** Days 1 to 21 of January fit the model and 8 to 31 set the limits. February and March are the test period.
-- **Detection.** Eleven kinds of damage at 22 settings, each in 24 randomly chosen test batches, plus all 236 untouched batches. Precision depends on this mix, so the false alarm rate is the better guide to daily use. At least 7 of the 13 false alarms fall on the blizzard, the 18 February snowfall or the clock change.
+- **Detection.** Eleven kinds of damage at 22 settings, each in 24 randomly chosen test batches, plus all 236 untouched batches. Precision depends on this mix, so the false alarm rate is the better guide to daily use. At least 7 of the 13 false alarms fall on the blizzard, the February 18 snowfall or the clock change.
 - **Two changes were made after a first look at the test period.** The limit for backwards trips was hand-set and too tight, so it was recalibrated from January. Truncated files were only warned about, so a rule now blocks them. Before that, recall was 87.3% and precision 96.2%.
 - **Integrity.** The reference totals are computed from the source files in DuckDB SQL that shares no code with the pipeline.
 - **The operator in the replay is a script.** It releases the genuine anomalies that a person would have reviewed.

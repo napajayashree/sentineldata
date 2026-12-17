@@ -33,7 +33,7 @@ def content_fingerprint(table: pa.Table) -> str:
     """Hash the rows, not the file.
 
     Summing per-row hashes makes the result independent of row order, file name, compression
-    and column order, so a re-exported copy of a batch is still recognised as the same data.
+    and column order, so a re-exported copy of a batch is still recognized as the same data.
     """
     frame = table.select(sorted(table.column_names)).to_pandas()
     rows = pd.util.hash_pandas_object(frame, index=False).to_numpy(dtype="uint64")

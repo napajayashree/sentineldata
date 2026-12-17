@@ -45,7 +45,7 @@ Glue partition projection in place of crawlers, on-demand DynamoDB, log-based me
 
 ## Known limits
 
-- Two *different* files for the same batch arriving at the same moment are not serialised. Each one is checked, but the last to publish wins.
+- Two *different* files for the same batch arriving at the same moment are not serialized. Each one is checked, but the last to publish wins.
 - Baselines assume batches of one window arrive roughly in order.
 - The demand for a person during a storm or on a holiday is by design, but a calendar or weather feed would reduce it.
 - `GET /overview` reads every batch and incident. That is fine for thousands, not for millions.

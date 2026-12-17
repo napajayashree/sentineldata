@@ -1,7 +1,7 @@
 """Replay three months of real trips through the whole platform, with failures along the way.
 
 Batches arrive in order. Twelve are damaged, delivered twice or delayed. Corrected files follow
-two batches later. Real anomalies, such as the 1 February blizzard, are left as they are; a
+two batches later. Real anomalies, such as the February 1 blizzard, are left as they are; a
 scripted operator releases those that get quarantined, as a person would after reading the news.
 
 At the end every downstream day is compared with totals computed straight from the source files in

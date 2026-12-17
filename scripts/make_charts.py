@@ -69,9 +69,9 @@ def real_events() -> None:
     daily.index = pd.to_datetime(daily.index)
     fig, ax = plt.subplots(figsize=(10, 4))
     ax.plot(daily.index, daily / 1000, color=BLUE, linewidth=2)
-    marks = {"2021-02-01": ("1-2 Feb: blizzard\n4 batches held for review", (8, 4), "left"),
-             "2021-02-18": ("18 Feb: snowfall,\nvolume warning", (6, -26), "left"),
-             "2021-03-14": ("14 Mar: clocks go forward, the hour\nfrom 2:00 does not exist. Warning", (0, -112), "center")}  # fmt: skip
+    marks = {"2021-02-01": ("Feb 1-2: blizzard\n4 batches held for review", (8, 4), "left"),
+             "2021-02-18": ("Feb 18: snowfall,\nvolume warning", (6, -26), "left"),
+             "2021-03-14": ("Mar 14: clocks go forward, the hour\nfrom 2:00 does not exist. Warning", (0, -112), "center")}  # fmt: skip
     for day, (text, offset, align) in marks.items():
         x = pd.Timestamp(day)
         ax.plot(
@@ -91,7 +91,7 @@ def real_events() -> None:
     ax.set_ylim(0)
     ax.grid(axis="y", color=GRID, linewidth=0.8)
     ax.tick_params(length=0)
-    ax.xaxis.set_major_formatter(mdates.DateFormatter("%-d %b"))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %-d"))
     ax.set_ylabel("Trips per day (thousands)")
     ax.set_title("Nobody planted these: real events the platform noticed", pad=12)
     fig.tight_layout()
